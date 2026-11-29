@@ -433,6 +433,22 @@
 .k-pre-list li.att b { color: var(--danger); }
 @keyframes attb { 0%, 100% { border-color: transparent; } 50% { border-color: var(--danger); } }
 @media (prefers-reduced-motion: reduce) { .k-pre-list .hi, .k-pre-list .on, .k-pre-list .off, .k-pre-list li.att { animation: none; background-size: 100% 100%; } }
+.ls-case { position: relative; }
+.ham { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; gap: 12px; padding: 22px 26px; border-radius: 14px; background: #fff; box-shadow: 0 14px 40px rgba(29,33,40,.18); border: 3px solid #d5dae1; }
+.ham-k { display: flex; justify-content: space-between; font-size: 20px; font-weight: 900; color: var(--ink-2); }
+.ham-k span { color: #fff; background: var(--accent); padding: 2px 12px; border-radius: 999px; }
+.ham h4 { font-size: 30px; font-weight: 900; border-bottom: 4px solid var(--accent); padding-bottom: 6px; }
+.ham-s0 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px 14px; border-radius: 12px; background: var(--danger-soft); }
+.ham-s0 b { font-family: var(--f-num); font-weight: 400; font-size: 24px; color: #fff; background: var(--danger); padding: 2px 12px; border-radius: 8px; }
+.ham-s0 span { font-size: 22px; font-weight: 900; color: var(--danger); }
+.ham-s0 span + span::before { content: "→ "; color: var(--ink-2); }
+.ham-q { align-self: center; font-size: 26px; font-weight: 900; padding: 10px 26px; border: 4px solid var(--ink-2); border-radius: 999px; }
+.ham-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; flex: 1; }
+.ham-2 > div { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border-radius: 12px; }
+.ham-2 em { font-style: normal; font-size: 22px; font-weight: 900; color: #fff; padding: 2px 12px; border-radius: 8px; align-self: flex-start; }
+.ham-2 .ng { background: #fdf0d8; } .ham-2 .ng em { background: #b06b00; }
+.ham-2 .ok { background: var(--ok-soft); } .ham-2 .ok em { background: var(--ok); }
+.ham-2 p { font-size: 22px; font-weight: 700; line-height: 1.45; } .ham-2 small { font-size: 20px; font-weight: 900; color: var(--danger); }
 </style>
 
 <div class="deck" data-chapter="第2章　衛生・安全管理" data-accent="green">
@@ -977,7 +993,7 @@ A、冷蔵4℃以下・冷凍-15℃以下。B、冷蔵15℃以下・冷凍-10℃
   </section>
 
   <!-- 09y 労働安全 -->
-  <section class="slide" data-min="2">
+  <section class="slide" data-min="3" id="ls-slide">
     <div class="eyebrow" data-in>労働安全</div>
     <h2 class="title" data-in style="--d:1">機械のけがも、責任者の責任</h2>
     <div class="ls">
@@ -995,6 +1011,16 @@ A、冷蔵4℃以下・冷凍-15℃以下。B、冷蔵15℃以下・冷凍-10℃
             <g><rect x="470" y="150" width="96" height="120" rx="14" fill="#fff" stroke="#4f5661" stroke-width="5"/><rect class="ls-off" x="494" y="176" width="48" height="56" rx="8" fill="#22915c"/><text x="518" y="212" font-size="22" fill="#fff">OFF</text><text x="518" y="138" font-size="20" fill="#17744a">電源を切る</text></g>
           </g>
         </svg>
+        <div class="ham" data-step="4">
+          <p class="ham-k">A4掲示物（縮小）<span>スライサーの近くに貼る</span></p>
+          <h4>生ハムスライサー：安全な清掃の手順</h4>
+          <div class="ham-s0"><b>STEP 0</b><span>プラグを抜く</span><span>厚みダイヤル「0」</span><span>刃が止まってから</span></div>
+          <div class="ham-q">刃のカバーは、外せる？</div>
+          <div class="ham-2">
+            <div class="ng"><em>外せない</em><p><b>防刃手袋</b>をつけ、<br>中心から外へ拭く</p></div>
+            <div class="ok"><em>外せる</em><p><b>リムーバー</b>をはめ、<br>つまみを持って外す</p><small>刃に直接触れない</small></div>
+          </div>
+        </div>
         <div class="ls-hit" data-step="1"><span class="ico danger"><svg class="i"><use href="#i-alert"/></svg></span><p>当社でも、<b>ネギスライサー・生ハムスライサーで、指を切断してしまったスタッフ</b>がいます</p></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:16px">
@@ -1018,6 +1044,7 @@ A、冷蔵4℃以下・冷凍-15℃以下。B、冷蔵15℃以下・冷凍-10℃
 ［クリック］一つ目、使う人全員に、正しい使い方と、安全な清掃の手順を教える。新人は、使い始める前にです。
 二つ目、掃除や刃の清掃は、必ず電源を切り、刃が完全に止まってから。
 ［クリック］三つ目、刃を外せないスライサーは、防刃手袋などを着用させる。
+生ハムスライサーは、安全な使い方と清掃の手順を、A4の1枚にまとめました。 作業の前に、必ず、電源を切ってプラグを抜く。厚みのダイヤルを「0」にする。刃が完全に止まったことを確かめる。そのうえで、刃のカバーを外せない機種は、防刃手袋をつけて、中心から外へ拭きます。外せる機種は、専用のリムーバーを刃にはめて、つまみを持って外します。刃には、直接触れません。 この紙を、スライサーの近くに貼ってください。
 四つ目、機械ごとに、安全なやり方を決めて、見える場所に置く。そして、守られているかを確認する。
 ［クリック］けがをしてから手順を作るのでは、遅いのです。</aside>
   </section>
@@ -1085,8 +1112,8 @@ A、5名以上の同一メニュー提供時に実施。B、全メニューを�
     <ol class="fz">
       <li data-step="1"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><g class="a-ring" style="transform-origin:40px 60px"><rect x="22" y="24" width="38" height="70" rx="9" fill="#fff" stroke="#4f5661" stroke-width="5"/></g><rect x="66" y="40" width="40" height="54" rx="6" fill="#fff" stroke="#22915c" stroke-width="5"/><path d="M74 56h24M74 68h24M74 80h14" stroke="#22915c" stroke-width="4"/></svg></span><b>正確な<span class="bl"><i data-step="2">記録</i></span>と<span class="bl"><i data-step="2">状況</i></span>確認、店舗の<span class="bl"><i data-step="2">状況</i></span>把握</b><div class="fields" data-step="2"><span>発症の日時</span><span>症状</span><span>受診の有無</span><span>来店の日時</span><span>注文内容</span><span>同じものを食べたグループ</span><span>来店された方の情報</span></div></li>
       <li data-step="3"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M20 50L60 22l40 28v52H20z" fill="#fff" stroke="#22915c" stroke-width="5" stroke-linejoin="round"/><rect x="48" y="70" width="24" height="32" fill="#ddf2e7"/><text x="60" y="56" font-size="18" font-weight="900" text-anchor="middle" fill="#17744a" font-family="Zen Kaku Gothic New, sans-serif">本部</text></svg></span><b>店長・責任者への即時報告</b><p>本部（各社の代表・役員）へ速やかに報告し、指示を仰ぐ</p></li>
-      <li data-step="4"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="30" width="76" height="66" rx="8" fill="#e0ebfb" stroke="#2f74d9" stroke-width="5"/><path d="M60 46v34M43 63h34" stroke="#2f74d9" stroke-width="8" stroke-linecap="round"/></svg></span><b>保健所への連絡の要否は、<span class="bl"><i data-step="5">本部の指示</i></span>を確認</b><div class="fz-ng"><span class="oct2">STOP</span><span class="bl"><i data-step="5">自己判断で「大丈夫です」と答えること</i></span></div></li>
-      <li data-step="6"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 40h34l8 10h46v52H16z" fill="#fde8d9" stroke="#e2600f" stroke-width="5" stroke-linejoin="round"/><rect x="34" y="56" width="52" height="32" rx="4" fill="#fff"/><path d="M42 66h36M42 76h24" stroke="#f6c3a3" stroke-width="4"/></svg></span><b>店舗内の証拠確保</b><p>何を確保する？（3つ）</p><ul class="blist"><li><span class="bl"><i data-step="7">調理記録</i></span></li><li><span class="bl"><i data-step="7">温度管理表</i></span></li><li><span class="bl"><i data-step="7">検食</i></span></li></ul><p class="cap" data-step="7">あわせて、仕入伝票も確認</p></li>
+      <li data-step="4"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="30" width="76" height="66" rx="8" fill="#e0ebfb" stroke="#2f74d9" stroke-width="5"/><path d="M60 46v34M43 63h34" stroke="#2f74d9" stroke-width="8" stroke-linecap="round"/></svg></span><b>保健所への連絡の要否は、<span class="bl"><i data-step="5">本部の指示</i></span>を確認</b><div class="fz-ng"><span class="oct2">STOP</span><span class="bl" style="flex:none;min-width:5em"><i data-step="5">自己判断</i></span><span style="font-size:24px;font-weight:900;white-space:nowrap">はしない</span></div><p class="cap" data-step="5" style="margin-top:4px">その場で「大丈夫です」と答えるのも、自己判断</p></li>
+      <li data-step="6"><span class="fz-ic"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 40h34l8 10h46v52H16z" fill="#fde8d9" stroke="#e2600f" stroke-width="5" stroke-linejoin="round"/><rect x="34" y="56" width="52" height="32" rx="4" fill="#fff"/><path d="M42 66h36M42 76h24" stroke="#f6c3a3" stroke-width="4"/></svg></span><b>店舗内の証拠確保</b><p>何を確保する？（3つ）</p><ul class="blist"><li><span class="bl"><i data-step="7">仕込み日の確認</i></span></li><li><span class="bl"><i data-step="7">マキトリの記録</i></span></li><li><span class="bl"><i data-step="7">検食</i></span></li></ul><p class="cap" data-step="7">温度管理もマキトリに／仕入伝票も確認</p></li>
     </ol>
     <div class="fz-stop" data-step="8"><span class="oct2">STOP</span><p><b>独断での<span class="bl"><i data-step="9">隠蔽</i></span>・<span class="bl"><i data-step="9">示談</i></span>は、絶対禁止</b><small data-step="9">本部への報告を怠ると、被害の拡大に直結する</small></p></div>
     <aside class="notes">ここからは、それでも起きてしまった場合の話です。ここは、ちょっとしたテスト形式で進めます。
@@ -1102,11 +1129,11 @@ A、5名以上の同一メニュー提供時に実施。B、全メニューを�
 ［クリック］（③を空欄で表示）
 ［問いかけ］三つ目。保健所への連絡が必要かどうかは、［　］を確認する。そして、ここで絶対にやってはいけないことがあります。何でしょう。
 ［クリック］（答えを表示）三つ目、保健所への連絡が必要かどうかは、本部の指示を確認してください。
-ここで絶対にやってはいけないのが、自己判断で「うちは大丈夫です」と答えてしまうことです。
+ここで大事なのは、自己判断はしないことです。その場で「うちは大丈夫です」と答えてしまうのも、自己判断です。
 ［クリック］（④を空欄で表示）
 ［問いかけ］四つ目、店舗内の証拠確保。何を確保しておくべきでしょう。3つあります。
 ［クリック］（答えを表示）四つ目、店舗内の証拠確保です。
-調理記録、温度管理表、仕入伝票、そして検食があるかどうか。これらを確認してください。
+仕込み日の確認、マキトリの記録、そして検食。 この3つです。温度管理の記録も、マキトリに入っています。あわせて、仕入伝票も確認してください。
 ［クリック］（禁止事項を空欄で表示）
 ［問いかけ］最後に、絶対に禁止のことです。独断での［　］や［　］。何でしょう。
 ［クリック］（答えを表示）そして、独断での隠蔽や示談は絶対に禁止です。本部への報告を怠ることは、被害の拡大に直結します。他にも同じものを食べたお客様がいるかもしれないからです。</aside>
