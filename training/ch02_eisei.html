@@ -449,6 +449,27 @@
 .ham-2 .ng { background: #fdf0d8; } .ham-2 .ng em { background: #b06b00; }
 .ham-2 .ok { background: var(--ok-soft); } .ham-2 .ok em { background: var(--ok); }
 .ham-2 p { font-size: 22px; font-weight: 700; line-height: 1.45; } .ham-2 small { font-size: 20px; font-weight: 900; color: var(--danger); }
+/* B-2 お客様連絡フロー */
+.cf{display:grid;grid-template-columns:230px 44px 1fr 44px 210px 44px 1fr 44px 230px;align-items:center;gap:0;margin-top:8px}
+.cf-n{background:var(--surface);border:3px solid var(--ink-2);border-radius:16px;padding:16px 14px;font-size:24px;font-weight:900;line-height:1.4;text-align:center}
+.cf-n .k{display:block;font-size:34px;color:var(--accent-ink)}
+.cf-n small{display:block;font-size:19px;font-weight:700;color:var(--ink-2);margin-top:4px}
+.cf-a{height:6px;background:var(--ink-2);position:relative;margin:0 4px}
+.cf-a:after{content:"";position:absolute;right:-4px;top:-9px;border:12px solid transparent;border-left:16px solid var(--ink-2);border-right:0}
+.cf-b{display:flex;flex-direction:column;align-items:center;gap:10px}
+.cf-d{width:260px;height:124px;display:grid;place-items:center;position:relative;font-size:23px;font-weight:900;text-align:center;line-height:1.3}
+.cf-d:before,.cf-d:after{content:"";position:absolute;inset:0;background:var(--water);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.cf-d:after{inset:4px 6px;background:var(--water-soft)}
+.cf-d span{position:relative;z-index:1;padding:0 30px}
+.cf-o{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center;width:100%;background:var(--surface-2);border-radius:12px;padding:10px 12px;font-size:20px;line-height:1.4}
+.cf-o em{font-style:normal;font-weight:900;background:var(--water);color:#fff;border-radius:8px;padding:2px 10px;white-space:nowrap}
+.cf-o b{display:block;font-size:22px}
+.cf-note{font-size:22px;font-weight:700;color:var(--ink-2);margin:10px 0 0;text-align:right}
+.cf-bt{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.cf-bt>div{border-radius:14px;padding:12px 18px;font-size:21px;line-height:1.45;background:var(--surface-2);border:2px solid var(--line)}
+.cf-bt>div b{display:block;font-size:22px}
+.cf-bt .cf-119{grid-column:1/-1;background:var(--danger-soft);border:3px solid var(--danger);font-size:24px;font-weight:700}
+.cf-bt .cf-119 b{display:inline;color:var(--danger);font-size:28px}
 </style>
 
 <div class="deck" data-chapter="第2章　衛生・安全管理" data-accent="green">
@@ -1102,7 +1123,8 @@ A、5名以上の同一メニュー提供時に実施。B、全メニューを�
 ここで、冒頭の投票を思い出してください。「マキトリで日々の記録ができていますか」という質問に、「いいえ」と答えた方も、いらっしゃいました。
 ［クリック］記録がなければ、「やっていた」ことの証明になりません。
 ［クリック］そしてもう一つ、重要なことがあります。事後にまとめて記載する行為は、保健所の立入検査で即座に見破られます。マキトリは、入力時刻がログに残ります。
-そして、それが発覚した場合、悪質な隠蔽として、行政処分や刑事ペナルティが劇的に重くなります。記録を忘れたことより、後から取り繕ったことの方が、はるかに重く扱われるということです。</aside>
+そして、それが発覚した場合、悪質な隠蔽として、行政処分や刑事ペナルティが劇的に重くなります。記録を忘れたことより、後から取り繕ったことの方が、はるかに重く扱われるということです。
+検便は、キットの在庫を見る人と、提出を確認する人を、別にしておいてください。1人に任せていると、その人が休みのときに止まります。回収箱は、お客様の目に触れない場所に置いてください。</aside>
   </section>
 
   <!-- 11 初動対応 -->
@@ -1127,7 +1149,7 @@ A、5名以上の同一メニュー提供時に実施。B、全メニューを�
 ［クリック］（②を表示。空欄なし。そのまま読む）二つ目、店長・責任者への即時報告です。
 本部、各社の代表や役員へ速やかに報告し、指示を仰いでください。
 ［クリック］（③を空欄で表示）
-［問いかけ］三つ目。保健所への連絡が必要かどうかは、［　］を確認する。そして、ここで絶対にやってはいけないことがあります。何でしょう。
+［問いかけ］三つ目。保健所への連絡が必要かどうかは、［　］を確認する。そして、［　］はしない。空欄に入る言葉は、何でしょう。
 ［クリック］（答えを表示）三つ目、保健所への連絡が必要かどうかは、本部の指示を確認してください。
 ここで大事なのは、自己判断はしないことです。その場で「うちは大丈夫です」と答えてしまうのも、自己判断です。
 ［クリック］（④を空欄で表示）
@@ -1137,6 +1159,44 @@ A、5名以上の同一メニュー提供時に実施。B、全メニューを�
 ［クリック］（禁止事項を空欄で表示）
 ［問いかけ］最後に、絶対に禁止のことです。独断での［　］や［　］。何でしょう。
 ［クリック］（答えを表示）そして、独断での隠蔽や示談は絶対に禁止です。本部への報告を怠ることは、被害の拡大に直結します。他にも同じものを食べたお客様がいるかもしれないからです。</aside>
+  </section>
+
+  <!-- 11-2 お客様連絡フロー（例） -->
+  <section class="slide" data-min="2" id="cflow-slide">
+    <div class="eyebrow" data-in>フロー例（仮）</div>
+    <h2 class="title" data-in style="--d:1">お客様から連絡があったとき（予約・問い合わせ以外）</h2>
+    <div class="cf" data-in style="--d:2">
+      <div class="cf-n"><span class="k">①</span>お客様から連絡<small>例：食事のあと体調が悪くなった</small></div>
+      <i class="cf-a"></i>
+      <div class="cf-b">
+        <div class="cf-d"><span>店長は<br>店にいる？</span></div>
+        <div class="cf-o"><em>いる</em><span><b>店長が対応</b>内容を聞き取り、記録する</span></div>
+        <div class="cf-o"><em>いない</em><span><b>スタッフが対応</b>受けた人が聞き取り・記録し、すぐ店長へ電話する</span></div>
+      </div>
+      <i class="cf-a"></i>
+      <div class="cf-n"><span class="k">②</span>店長から<br>担当役員へ電話</div>
+      <i class="cf-a"></i>
+      <div class="cf-b">
+        <div class="cf-d"><span>役員と連絡が<br>取れる？</span></div>
+        <div class="cf-o"><em>取れる</em><span><b>役員から勝間さんへ連絡</b></span></div>
+        <div class="cf-o"><em>取れない</em><span><b>店長が報告</b>役員へメール・チャットで報告を残し、勝間さんへ連絡する</span></div>
+      </div>
+      <i class="cf-a"></i>
+      <div class="cf-n"><span class="k">③</span>役員・<br>勝間さんから<br>各社代表へ報告</div>
+    </div>
+    <p class="cf-note" data-in style="--d:3">※本部への連絡は、店長か役員から行う</p>
+    <div class="cf-bt" data-in style="--d:3">
+      <div class="cf-119"><b>救急が必要なときは、すぐ119番</b>（息が苦しい・意識がはっきりしない・じんましんが全身に出ている など）</div>
+      <div><b>店舗でやること（どのルートでも）</b>聞き取った内容を記録する（日時・メニュー・症状・連絡先）／検食・食材・マキトリの記録を捨てずに残す／店舗だけで判断・約束しない</div>
+      <div><b>店舗で決めておくこと</b>店長・担当役員・勝間さんの連絡先を、スタッフ全員が見える場所に貼る</div>
+    </div>
+    <aside class="notes">ここで、1つ、例をお見せします。お客様から、予約や問い合わせ以外の連絡、たとえば「食事のあと、体調が悪くなった」という連絡があったときの流れです。
+前回この研修を受けた方の修了レポートでは、「体調に異変が出たときの連絡方法が決まっていない」という店舗が、4店舗に1店舗ありました。「そのフローは全く知らなかった」という声もありました。
+まず、店長が店にいるかどうかで分かれます。店長がいれば、店長が対応して、内容を聞き取り、記録します。店長がいなければ、受けたスタッフが聞き取って記録し、すぐに店長へ電話します。
+次に、店長から担当役員へ電話します。役員と連絡が取れれば、役員から勝間さんへ連絡します。取れなければ、店長が役員へメールやチャットで報告を残したうえで、勝間さんへ連絡します。
+そのあと、役員、勝間さんから、各社の代表へ報告がいきます。本部への連絡は、店長か役員から行います。
+どのルートでも、聞き取った内容は記録して、検食や食材、マキトリの記録は捨てずに残してください。店舗だけで判断したり、何かを約束したりはしません。そして、息が苦しい、意識がはっきりしない、といったときは、迷わず119番です。
+大事なのは、この流れを、責任者だけが知っていても意味がない、ということです。最初に連絡を受けるのは、アルバイトさんかもしれません。店長、担当役員、勝間さんの連絡先を、スタッフ全員が見える場所に貼って、誰が受けても同じように動ける状態にしておいてください。</aside>
   </section>
 
   <!-- 12 事後対応 -->
