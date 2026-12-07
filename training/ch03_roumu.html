@@ -253,6 +253,58 @@
   .on .h-pen, .on .h-out, .on .h-in, .on .h-shk, .on .tl-bar, .on .tl-pt, .on .tl-flag, .on .tl-bub, .on .tr-move { animation: none; opacity: 1; transform: none; }
   .on .h-out { opacity: 0; } .on .h-pen { transform: translate(106px, 80px); }
 }
+/* 健康チェックシート・面接で伝える・10P統合 */
+#hcs-slide .phase, #tell-slide .phase { top: 300px; gap: 24px; justify-content: center; }
+#hcs-slide .card .cap, #tell-slide .card .cap { margin-top: 0; font-weight: 900; color: var(--accent-ink); }
+#hcs-slide .card h3, #tell-slide .card h3 { font-size: 34px; line-height: 1.35; }
+#hcs-slide .title, #tell-slide .title { font-size: 60px; }
+.hcs-row { display: grid; grid-template-columns: 1fr 180px 1fr; gap: 20px; align-items: center; }
+.hcs-row .chips span { font-size: 28px; font-weight: 700; color: var(--ink); }
+.hcs-arw { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 24px; font-weight: 900; color: var(--accent-ink); }
+.hcs-arw .ill { width: 120px; height: 60px; }
+.hcs-ck { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 700; }
+.hcs-ck i { width: 34px; height: 34px; border: 4px solid var(--ink-2); border-radius: 6px; flex: none; }
+.hcs-steps { display: grid; grid-template-columns: 1fr 60px 1fr 60px 1fr; gap: 16px; align-items: stretch; }
+.hcs-steps .st-arw { align-self: center; }
+.hcs-steps .card { gap: 8px; } .hcs-steps .badge { font-size: 56px; }
+.st-arw { width: 60px; height: 60px; }
+.hcs-steps > * { opacity: 0; }
+.on .hcs-steps > * { animation: fdrop .4s ease both; animation-delay: calc(var(--k) * .3s + .2s); }
+.ok-card { border-color: var(--ok); } .ng-card { border-color: var(--danger); }
+.mk { display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; color: #fff; font-size: 32px; margin-right: 14px; vertical-align: middle; }
+.mk.ok { background: var(--ok); } .mk.ng { background: var(--danger); }
+.hcs-lead { font-size: 34px; font-weight: 900; line-height: 1.4; }
+.ok-card .hcs-lead { color: var(--ok); } .ng-card .hcs-lead { color: var(--danger); }
+.tell-list { display: flex; flex-direction: column; gap: 18px; }
+.tell-list > li { display: flex; gap: 22px; align-items: flex-start; font-size: 34px; line-height: 1.45; opacity: 0; }
+.on .tell-list > li { animation: fdrop .4s ease both; animation-delay: calc(var(--k) * .4s + .2s); }
+.tell-list .n { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; font-family: var(--f-num); font-size: 30px; display: grid; place-items: center; }
+.tell-list > li > div { flex: 1; } .tell-list .hc-sub { margin-left: 8px; }
+.tell-box { margin-top: 14px; gap: 20px; } .tell-box .card { padding: 18px 26px; gap: 4px; } .tell-box .card p:last-child { font-size: 30px; font-weight: 700; }
+.tell-ot { display: grid; grid-template-columns: 200px 1fr 60px 1fr; gap: 24px; align-items: stretch; }
+.tell-ot > .ill { align-self: center; }
+.pay-st { width: 200px; height: 272px; }
+.pb { opacity: 0; transform-box: fill-box; transform-origin: bottom; }
+.on .pb { animation: pbup .4s ease both; animation-delay: calc(var(--k) * .4s + .3s); }
+@keyframes pbup { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+.ot-arw { width: 60px; height: 60px; }
+.tell-ot .card { gap: 10px; }
+.tag-b { align-self: flex-start; font-size: 24px; font-weight: 900; padding: 6px 18px; border-radius: 999px; background: var(--accent); color: #fff; }
+.tag-b.sub { background: var(--accent-soft); color: var(--accent-ink); }
+.st3 > .card { opacity: 0; }
+.on .st3 > .card { animation: fdrop .4s ease both; animation-delay: calc(var(--k) * .3s + .1s); }
+#hire2-slide .hc3 { gap: 12px; padding: 28px 30px; }
+.hc3-h { display: flex; align-items: center; gap: 16px; } .hc3 .tr-ill { width: 80px; height: 80px; }
+#hire2-slide .hc3 h3 { font-size: 34px; }
+#hire2-slide .hc3 .points li > div { font-size: 23px; line-height: 1.45; }
+#hire2-slide .hc3 > .cap.sm { font-weight: 400; color: var(--ink-2); font-size: 23px; margin-top: 0; }
+#hcs-slide .alert.ng-al { font-size: 27px; }
+.ng-line { font-size: 28px; font-weight: 900; color: var(--danger); }
+#hire2-slide .hc3 .badge { font-size: 48px; }
+#hire2-slide .hc3 .lead2 { font-size: 34px; }
+@media (prefers-reduced-motion: reduce) {
+  .on .hcs-steps > *, .on .tell-list > li, .on .pb, .on .st3 > .card { animation: none; opacity: 1; transform: none; }
+}
 </style>
 
 <div class="deck" data-chapter="第3章　労務管理" data-accent="violet">
@@ -502,16 +554,109 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
     <h2 class="title" data-in style="--d:1">面接〜内定：口約束にしない</h2>
     <div class="cols cols-3" style="flex:1">
       <div class="card hc" data-step="1"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="健康チェックシートに、ペンでチェックが入る"><rect class="sf bd" x="70" y="4" width="120" height="122" rx="8"/><rect class="ac" x="104" y="0" width="52" height="14" rx="5"/><rect class="sf bd" x="86" y="32" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:0" d="M90 43l5 6 9-11"/><path d="M118 43h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><rect class="sf bd" x="86" y="66" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:1" d="M90 77l5 6 9-11"/><path d="M118 77h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><path d="M86 108h88" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><g class="h-pen"><g transform="rotate(35 0 0)"><rect class="ac" x="-6" y="-48" width="12" height="40" rx="3"/><polygon class="ink" points="-6,-8 6,-8 0,4"/></g></g></svg>
-        <p class="cap">面接</p><h3>健康チェックシートを記入してもらう</h3><p class="hc-sub">本部の書式。項目は変えない。配慮と安全管理にだけ使う／家族・出身は聞かない</p></div>
+        <p class="cap">面接</p><h3>健康チェックシートを記入してもらう</h3><p class="hc-sub">原本は、ガイドブック（03-3 求人・採用ルール）にあります。項目は変えない。配慮と安全管理にだけ使う／家族・出身は聞かない</p></div>
       <div class="card hc" data-step="2"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="口約束の吹き出しに✕、メールの封筒に✓"><g class="h-out"><path class="sf bd" d="M96 14h108a14 14 0 0 1 14 14v52a14 14 0 0 1-14 14h-62l-22 20v-20h-24a14 14 0 0 1-14-14v-52a14 14 0 0 1 14-14z"/><path d="M128 36l44 36m0-36l-44 36" style="stroke:var(--danger);stroke-width:9;stroke-linecap:round"/></g><g class="h-in"><rect class="sf bda" x="86" y="24" width="128" height="86" rx="9"/><path d="M90 30l60 44 60-44" style="fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><circle class="okf" cx="214" cy="104" r="22"/><path d="M203 104l8 8 14-16" style="fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/></g></svg>
         <p class="cap">条件の伝え方</p><h3>内定や条件は、文字で残す</h3><p class="hc-sub">入社日・雇用区分・勤務地・時給・シフトの目安。「月◯万円稼げる」「すぐ社員」は言わない</p></div>
       <div class="card hc is-accent" data-step="3"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="握手に鍵がかかる"><path class="acs" d="M30 70l40-30h34l26 18-28 30z" style="stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><path class="sf" d="M190 70l-40-30h-30l-24 22 32 36 22-6z" style="stroke:var(--ink-2);stroke-width:4;stroke-linejoin:round"/><path class="ln" d="M112 78l14 12m-2-22 14 12m-2-22 14 12"/><g transform="translate(212 34)"><path class="h-shk" d="M14 34v-14a18 18 0 0 1 36 0v14" style="fill:none;stroke:var(--accent);stroke-width:8;stroke-linecap:round"/><rect class="ac" x="4" y="34" width="56" height="48" rx="9"/><circle class="wt" cx="32" cy="54" r="7"/><rect class="wt" x="29" y="56" width="6" height="14" rx="3"/></g></svg>
         <p class="cap">内定</p><h3>内定は、店舗の都合で取り消せない</h3><p class="hc-sub">アルバイト＝店長以上／社員＝SV・HC以上が出せる。迷ったら、伝える前にLRへ</p></div>
     </div>
     <aside class="notes">ここからは、採用の前後で起きやすいトラブルの話です。面接で言ったことと、契約に書いたことがずれる。ここで揉めることが、とても多いのです。
-［クリック］一つ目、面接。面接では、本部の健康チェックシートを記入してもらってください。社労士の確認済みの書式です。項目を足したり、変えたりはしません。目的は、安心・安全に働けるよう、業務上必要な配慮があるかを確認することです。書いてもらった内容は、就業上の配慮と安全管理にだけ使います。そして、家族のことや出身地など、仕事に関係のないことは聞きません。
+［クリック］一つ目、面接。面接では、本部の健康チェックシートを記入してもらってください。社労士の確認済みの書式です。項目を足したり、変えたりはしません。目的は、安心・安全に働けるよう、業務上必要な配慮があるかを確認することです。書いてもらった内容は、就業上の配慮と安全管理にだけ使います。そして、家族のことや出身地など、仕事に関係のないことは聞きません。健康チェックシートの原本は、ガイドブックの「求人・採用ルール」に置いてあります。そこから印刷して使ってください。
 ［クリック］二つ目、条件の伝え方。内定や条件は、口約束にしないでください。入社日、雇用区分、勤務地、時給、シフトの目安。これらは、メールなど、文字で残る形でやり取りします。「月◯万円は稼げるよ」「すぐ社員になれるよ」。善意の一言が、あとで「言った・言わない」になります。
 ［クリック］三つ目、内定。内定を出せるのは、アルバイトは店長以上、社員はSV・HC以上です。内定を伝えた時点で、労働契約が成立したとみなされることがあります。「やっぱり別の人にしたい」「人が足りた」といった、店舗の都合では取り消せません。迷ったら、伝える前にLRへ相談してください。</aside>
+  </section>
+
+  <!-- 採用前後：健康チェックシート -->
+  <section class="slide" data-min="3" id="hcs-slide">
+    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接の前に</div>
+    <h2 class="title" data-in style="--d:1;margin-top:18px">健康チェックシート：合否ではなく「配慮」を確認する</h2>
+    <div class="phase" data-step="1" data-until="1">
+      <div class="alert ng-al"><svg class="i"><use href="#i-alert"/></svg><div><b>チェックの有無で、即座に合否を決めない</b>／配慮の内容を確認し、業務を進められるか・どう配慮するかを検討する</div></div>
+      <div class="hcs-row">
+        <div class="card"><p class="cap">① 業務内容の説明</p><div class="chips"><span>立ち仕事</span><span>10kg程度の運搬</span><span>幅広い年齢層との協働</span><span>アレルギー物質を含む食材</span></div></div>
+        <div class="hcs-arw"><svg class="ill" viewBox="0 0 120 60" aria-hidden="true"><path class="ln" d="M8 30h96m-16-14 16 14-16 14" style="stroke:var(--accent);stroke-width:6"/></svg><span>業務に対して</span></div>
+        <div class="card is-accent"><p class="cap">② 配慮が必要な点があるか</p><p class="hcs-ck"><i></i>はい（問題なく遂行できる）</p><p class="hcs-ck"><i></i>配慮が必要（内容を記入）</p></div>
+      </div>
+      <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>健康状態を直接聞かず、業務に対する配慮を尋ねる</b></div></div>
+    </div>
+    <div class="phase" data-step="2" data-until="2">
+      <div class="hcs-steps">
+        <div class="card st" style="--k:0"><span class="badge">1</span><p class="cap">候補者</p><h3>面接前にシート記入</h3></div>
+        <svg class="ill st-arw" style="--k:1" viewBox="0 0 60 60" aria-hidden="true"><path class="ln" d="M6 30h44m-14-14 14 14-14 14" style="stroke:var(--accent);stroke-width:6"/></svg>
+        <div class="card st" style="--k:2"><span class="badge">2</span><p class="cap">面接担当者</p><h3>面接前にシート確認</h3><p class="hc-sub">「配慮が必要」のチェック有無</p></div>
+        <svg class="ill st-arw" style="--k:3" viewBox="0 0 60 60" aria-hidden="true"><path class="ln" d="M6 30h44m-14-14 14 14-14 14" style="stroke:var(--accent);stroke-width:6"/></svg>
+        <div class="card st is-accent" style="--k:4"><span class="badge">3</span><p class="cap">面接担当者</p><h3>チェックがあれば、どんな配慮が必要かをヒアリング</h3></div>
+      </div>
+      <div class="alert"><svg class="i"><use href="#i-alert"/></svg><div><b>チェックがない方には、面接中に触れない</b></div></div>
+      <p class="cap">採用時は、履歴書と一緒に総務の人事メールへ</p>
+    </div>
+    <div class="phase" data-step="3">
+      <div class="cols cols-2">
+        <div class="card ok-card"><h3><span class="mk ok">○</span>聞くこと</h3><p class="hcs-lead">どのような配慮があれば、業務を進めやすいか</p><p class="hc-sub">例：「重い物の運搬は、何kg程度までなら問題ないですか？」<br>「立ち仕事は、何時間程度なら大丈夫ですか？」</p></div>
+        <div class="card ng-card"><h3><span class="mk ng">✕</span>聞かないこと</h3><p class="hcs-lead">健康状態の原因・病名・既往歴</p><p class="hc-sub">例：「ご病気は何ですか？」「いつから症状がありますか？」<br>「過去にかかった病気を教えてください」</p></div>
+      </div>
+      <div class="alert"><svg class="i"><use href="#i-users"/></svg><div><b>迷ったら、その場で結論を出さず、人事に相談</b></div></div>
+      <p class="cap">原本は、ガイドブック（03-3 求人・採用ルール）にあります</p>
+    </div>
+    <aside class="notes">面接のときに書いてもらう、健康チェックシートです。なぜ作ったのか。当社でも、採用した直後に、前職での病気が理由の休職がわかって、入社後すぐにまた休職に入ってしまったケース。体力的に業務を続けるのが難しく、早くに辞めてしまったケースがありました。本人にとっても、現場にとっても、望ましくない結果です。だから、入社の前に業務の内容を正直に伝えて、配慮が必要かどうかを確認します。
+［クリック］まず、大前提です。シートのチェックの有無で、すぐに合否を決めません。健康状態だけで不採用にすると、法的に問題になるおそれがあります。配慮の内容を確認して、業務を進められるか、どう配慮するかを検討する。この流れです。
+シートの構造はシンプルです。最初に、当社で日常的にある業務を、具体的に伝えます。1日数時間の立ち仕事、10kg程度の食材や機材の運搬、幅広い年齢層との協働、アレルギー物質を含む食材の取り扱い。そのうえで、「この業務について、配慮が必要な点はありますか」と聞きます。答えは、「はい、問題なくできる」か、「配慮が必要」か。
+健康状態を直接聞くのではなく、業務に対する配慮を尋ねる。この構造が大事です。
+［クリック］運用の流れです。一つ目、候補者に、面接の前に記入してもらいます。「先にこちらの記入をお願いします」と渡して、その間に履歴書を確認する、という形でかまいません。
+二つ目、面接担当者は、面接の前に、必ずシートに目を通してください。「配慮が必要」にチェックがあるかを確認しておきます。
+三つ目、チェックがあれば、面接の中で、どのような配慮が必要かを丁寧に聞きます。チェックがなければ、面接中にこの話題に触れる必要はありません。
+採用する場合は、履歴書と一緒に、このシートを総務の人事メール宛に送ってください。
+［クリック］チェックがあったときの、聞き方です。聞くのは、「どのような配慮があれば、業務を進めやすいか」。「重い物の運搬は、何kg程度までなら問題ないですか」「立ち仕事は、何時間くらいなら大丈夫ですか」。
+聞かないのは、健康状態の原因、病名、既往歴。「ご病気は何ですか」「いつから症状がありますか」「過去にかかった病気を教えてください」。これは絶対に聞きません。本人から話してくれたときは、聞いてかまいません。
+なお、シートの最後には、「虚偽の申告があった場合は、契約の継続が難しくなることがある」と書いてあります。
+判断に迷うときは、その場で結論を出さずに、人事に相談してください。シートの原本は、ガイドブックの「求人・採用ルール」にあります。</aside>
+  </section>
+
+  <!-- 採用前後：面接で必ず伝える -->
+  <section class="slide" data-min="3" id="tell-slide">
+    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接で</div>
+    <h2 class="title" data-in style="--d:1;margin-top:18px">面接で必ず伝える：契約・時間・給与</h2>
+    <div class="phase" data-step="1" data-until="1">
+      <h3 class="h2-sub">雇用契約</h3>
+      <ol class="tell-list">
+        <li style="--k:0"><span class="n">1</span><div><b>入社時点は、2ヶ月の有期雇用契約から</b><span class="hc-sub">（必ず口頭で。3ヶ月目から正社員も可能）</span></div></li>
+        <li style="--k:1"><span class="n">2</span><div><b>2ヶ月は「お互いのお見合い期間」</b></div></li>
+        <li style="--k:2"><span class="n">3</span><div><b>契約期間中の待遇を明確に</b>
+          <div class="cols cols-2 tell-box"><div class="card is-soft"><p class="cap">契約期間中から</p><p>社会保険・交通費・住宅手当など</p></div><div class="card"><p class="cap">正社員転換後から</p><p>インセンティブ・研修制度など</p></div></div></div></li>
+      </ol>
+    </div>
+    <div class="phase" data-step="2" data-until="2">
+      <h3 class="h2-sub">労働時間・残業</h3>
+      <ol class="tell-list">
+        <li style="--k:0"><span class="n">1</span><div><b>シフトにより労働時間が変動</b><span class="hc-sub">（1ヶ月単位の変形労働時間制。5時間の日も、10時間の日も）</span></div></li>
+        <li style="--k:1"><span class="n">2</span><div><b>残業代は、法定どおり支給</b><span class="hc-sub">（1日8時間・週40時間を超えた分）</span></div></li>
+        <li style="--k:2"><span class="n">3</span><div><b>36協定の特別条項を使う月がある</b><span class="hc-sub">（月45時間超・最大年6回）</span></div></li>
+      </ol>
+      <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>シフトの変動と残業の実態を、隠さず正直に</b></div></div>
+    </div>
+    <div class="phase" data-step="3">
+      <h3 class="h2-sub">見込み残業代</h3>
+      <div class="tell-ot">
+        <svg class="ill pay-st" viewBox="0 0 220 300" role="img" aria-label="給与は、基本給の上に職務給（見込み残業代：所定残業代・深夜手当など）が積み上がる"><g class="pb" style="--k:0"><rect class="s2" x="20" y="170" width="180" height="120" rx="10" style="stroke:var(--ink-2);stroke-width:4"/><text x="110" y="240" font-size="30" text-anchor="middle" style="fill:var(--ink)">基本給</text></g><g class="pb" style="--k:1"><rect class="acs" x="20" y="20" width="180" height="140" rx="10" style="stroke:var(--accent);stroke-width:4"/><text class="ac" x="110" y="56" font-size="26" text-anchor="middle">職務給</text><text class="ac" x="110" y="84" font-size="18" text-anchor="middle">＝見込み残業代</text><rect class="sf" x="36" y="96" width="148" height="26" rx="6"/><text x="110" y="115" font-size="17" text-anchor="middle" style="fill:var(--ink)">所定残業代</text><rect class="sf" x="36" y="126" width="148" height="26" rx="6"/><text x="110" y="145" font-size="17" text-anchor="middle" style="fill:var(--ink)">深夜手当 など</text></g></svg>
+        <div class="card is-accent"><span class="tag-b">先に伝える</span><h3>超えた分は、別に支払います</h3><p class="hc-sub">見込み残業時間を超えた分は、別に残業代を支給。上限なく働かせることはない</p></div>
+        <svg class="ill ot-arw" viewBox="0 0 60 60" aria-hidden="true"><path class="ln" d="M6 30h44m-14-14 14 14-14 14" style="stroke:var(--accent);stroke-width:6"/></svg>
+        <div class="card"><span class="tag-b sub">次に伝える</span><h3>残業がなくても、支払われます</h3><p class="hc-sub">残業が少ない月も支給 → 毎月の手取りが安定</p></div>
+      </div>
+      <p class="cap">「見込み残業時間」は、その時間働いてください、という意味ではない（36協定で働けない）</p>
+      <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>順番が大事。</b>先に「超えた分は別に支払う」で、不安を取り除く</div></div>
+    </div>
+    <aside class="notes">いま、当社は「正社員」として募集しています。だからこそ、面接で実態を丁寧に伝えることが、信頼関係の出発点になります。Indeedの求人の書き方のルールも厳しくなっています。入社してから「聞いていない」とならないよう、伝える中身をそろえます。
+［クリック］一つ目、雇用契約です。入社時点は、2ヶ月の有期雇用契約からスタートします。正社員前提の採用ですが、入社初日は契約社員から。これを必ず口頭で伝えてください。通常は、そのあと6ヶ月の有期雇用契約を経て正社員になりますが、3ヶ月目から正社員での雇用も可能です。
+そして、この2ヶ月は「お互いのお見合い期間」です。候補者も、会社も、お互いを見極める期間。この背景とセットで伝えると、納得感が生まれます。
+契約期間中の待遇も、はっきり伝えます。社会保険、交通費、住宅手当などは、契約期間中から。インセンティブや研修制度などは、正社員になってから。ここを正直に伝えてください。
+［クリック］二つ目、労働時間と残業です。1ヶ月単位の変形労働時間制なので、シフトによって労働時間が変わります。5時間の日もあれば、10時間の日もあります。
+残業代は、法律どおり支給します。1日8時間、週40時間を超えた分です。
+そして、繁忙期などには、36協定の特別条項を使って、月45時間を超える残業が発生する月があります。最大で年6回です。
+シフトの変動と残業の実態を、隠さず正直に伝えてください。
+［クリック］三つ目、見込み残業代です。候補者から、一番質問が多いところです。2つを必ずセットで、この順番で伝えてください。
+先に、「超えた分は、別に支払います」。見込み残業時間を超えて働いた分は、別に残業代を支給します。見込み残業代に含まれているから、上限なく働かせる、ということは一切ありません。先にこれを伝えて、不安をまず取り除きます。
+次に、「残業がなくても、支払われます」。残業が少ない月でも、見込み残業代は支給されます。毎月の手取りが安定するので、生活の安定につながります。
+しくみも、正しく説明できるようにしておいてください。当社の給与は、今、「基本給」と「職務給」で構成されていて、職務給を、見込み残業代として充当しています。所定の残業代や深夜手当などが、ここに充当されます。求人に書いてある「見込み残業時間」は、その時間働いてください、という意味ではありません。そもそも、36協定があるので、その時間は働けません。</aside>
   </section>
 
   <!-- 採用前後② -->
@@ -530,19 +675,15 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
       <svg class="ill tl2" viewBox="0 0 1664 300" role="img" aria-label="最初の契約2ヶ月、6ヶ月で再契約も可能、満了の1ヶ月前に判断して伝える"><rect class="s2" x="20" y="200" width="1624" height="10" rx="5"/><rect class="ac tl-bar" x="20" y="200" width="1624" height="10" rx="5"/><g class="tl-pt" style="--k:0"><circle class="ac" cx="60" cy="205" r="20"/><rect class="acs" x="60" y="232" width="380" height="60" rx="12"/><text class="ac" x="250" y="273" font-size="34" text-anchor="middle">最初の契約 2ヶ月</text></g><g class="tl-pt" style="--k:1"><circle class="ac" cx="520" cy="205" r="20"/><rect class="acs" x="480" y="232" width="520" height="60" rx="12"/><text class="ac" x="740" y="273" font-size="34" text-anchor="middle">6ヶ月で再契約も可能</text></g><g class="tl-pt" style="--k:2"><circle class="dg" cx="1420" cy="205" r="20"/><text class="dg" x="1420" y="273" font-size="34" text-anchor="middle">満了の1ヶ月前</text></g><g class="tl-flag"><path class="ln" d="M1420 190V60"/><polygon class="dg" points="1424,62 1500,84 1424,106"/></g><g class="tl-bub"><rect class="sf bdd" x="920" y="8" width="460" height="130" rx="16" style="fill:var(--surface)"/><text x="1150" y="60" font-size="32" text-anchor="middle" style="fill:var(--ink)">「契約延長」か「正社員」か</text><text x="1150" y="106" font-size="32" text-anchor="middle" style="fill:var(--ink)">を判断し、本人に伝える</text></g></svg>
       <p class="cap">通算5年を超えると、無期雇用への転換を申し込める</p>
     </div>
-    <div class="phase" data-step="3" data-until="3">
-      <div class="card hc2"><svg class="ill tr-ill" viewBox="0 0 160 160" role="img" aria-label="電車"><g class="tr-move"><rect class="ac" x="22" y="18" width="116" height="104" rx="22"/><rect class="wt" x="36" y="34" width="38" height="34" rx="6"/><rect class="wt" x="86" y="34" width="38" height="34" rx="6"/><circle class="wt" cx="48" cy="96" r="9"/><circle class="wt" cx="112" cy="96" r="9"/><path class="ln" d="M46 122l-16 26m84-26 16 26"/></g><path class="ln" d="M10 150h140"/></svg>
-        <div><h3 class="big">交通費は、規定内</h3><ul class="points plain"><li><div>社員＝<b>月3万円まで</b>／アルバイト＝<b>1日1,500円・月3万円まで</b></div></li><li><div>車・バイク通勤は、淡路・出雲・北海道の店舗のみ</div></li></ul></div></div>
-      <div class="alert ng-al"><svg class="i"><use href="#i-x"/></svg><div><b>「全額出ます」と言わない</b></div></div>
-    </div>
-    <div class="phase" data-step="4" data-until="4">
-      <div class="cols cols-2">
-        <div class="card is-accent"><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span><h3 class="big">SmartHRが終わるまで、働かせない</h3></div>
-        <div class="card"><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span><h3 class="big">契約とシフトがずれたら、契約を見直す</h3></div>
+    <div class="phase" data-step="3">
+      <div class="cols cols-3 st3">
+        <div class="card hc3" style="--k:0"><div class="hc3-h"><svg class="ill tr-ill" viewBox="0 0 160 160" aria-hidden="true"><g class="tr-move"><rect class="ac" x="22" y="18" width="116" height="104" rx="22"/><rect class="wt" x="36" y="34" width="38" height="34" rx="6"/><rect class="wt" x="86" y="34" width="38" height="34" rx="6"/><circle class="wt" cx="48" cy="96" r="9"/><circle class="wt" cx="112" cy="96" r="9"/><path class="ln" d="M46 122l-16 26m84-26 16 26"/></g><path class="ln" d="M10 150h140"/></svg><h3>交通費は、規定内</h3></div>
+          <ul class="points plain"><li><div>社員＝<b>月3万円まで</b></div></li><li><div>アルバイト＝<b>1日1,500円・月3万円まで</b></div></li><li><div>車・バイク通勤は、淡路・出雲・北海道の店舗のみ</div></li></ul>
+          <p class="ng-line">「全額出ます」と言わない</p><p class="cap sm">経路・住所の変更は、SmartHRで申請</p></div>
+        <div class="card hc3" style="--k:1"><div class="hc3-h"><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span><h3>入社後</h3></div>
+          <ul class="points plain"><li><div><b>SmartHRが終わるまで、働かせない</b></div></li><li><div><b>契約とシフトがずれたら、契約を見直す</b></div></li></ul></div>
+        <div class="card hc3 is-accent" style="--k:2"><span class="badge">2026.10〜</span><h3>待遇の違いの説明を求められたら</h3><p class="lead2">その場で答えず、<b>LRへ</b></p></div>
       </div>
-    </div>
-    <div class="phase" data-step="5">
-      <div class="card is-accent hc2"><span class="badge">2026.10〜</span><div><h3 class="big">待遇の違いの説明を求められたら</h3><p class="lead2">その場で答えず、<b>LRへ</b></p></div></div>
     </div>
     <aside class="notes">［クリック］まず、言葉の使い分けです。「有期雇用契約」と「試用期間」を、混ぜて使っている方がいます。この2つは、まったく別のものです。
 試用期間は、期間の定めのない契約の中で、適性を見る期間です。試用期間が終わっても、契約は続きます。辞めてもらうには、合理的な理由が必要です。14日を超えて働いていれば、30日前の予告か、予告手当も必要です。
@@ -551,10 +692,10 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
 ［クリック］有期雇用契約の流れです。最初の契約は2ヶ月です。その後、6ヶ月での再契約も可能です。
 そして、契約が満了する1ヶ月前までに、「契約延長」か「正社員」かを判断して、本人に伝えてください。満了の直前や、満了してから伝えるのでは、遅いのです。
 なお、有期雇用契約が通算5年を超えると、本人は無期雇用への転換を申し込めるようになります。
-［クリック］交通費です。社員は月3万円まで。アルバイトは規定内支給で、1日1,500円、月3万円までです。車やバイクでの通勤は、淡路・出雲・北海道の店舗だけです。面接で「交通費は全額出ます」とは言わないでください。
-［クリック］入社後です。SmartHRの手続きが終わるまで、働かせてはいけません。労働条件の明示義務の違反になります。
+［クリック］交通費です。社員は月3万円まで。アルバイトは規定内支給で、1日1,500円、月3万円までです。車やバイクでの通勤は、淡路・出雲・北海道の店舗だけです。面接で「交通費は全額出ます」とは言わないでください。経路や住所が変わったときは、SmartHRで変更を申請してもらいます。
+入社後です。SmartHRの手続きが終わるまで、働かせてはいけません。労働条件の明示義務の違反になります。
 そして、契約とシフトがずれていないか。契約より大幅に少なければ、休業補償を請求されるおそれがあります。多すぎれば、週40時間や社会保険の加入に関わります。ずれたら、契約を見直してください。
-［クリック］最後に、2026年10月から、アルバイトから「正社員との待遇の違い」について説明を求められたら、会社に説明する義務があります。その場で答えずに、LRへつないでください。</aside>
+最後に、2026年10月から、アルバイトから「正社員との待遇の違い」について説明を求められたら、会社に説明する義務があります。その場で答えずに、LRへつないでください。</aside>
   </section>
 
   <!-- クイズ③ -->
