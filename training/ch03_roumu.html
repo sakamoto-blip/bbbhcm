@@ -136,6 +136,7 @@
 @keyframes ccf { to { fill: var(--accent); } }
 /* A-3 契約・手続き・外国人採用 */
 .p2-ill { width: 100%; height: 100px; flex: none; }
+.cols-2 > .card > .p2-ill { height: 150px; }
 .card:has(> .p2-ill) { padding: 24px 28px; gap: 10px; }
 .card:has(> .p2-ill) .points li > div { font-size: 28px; line-height: 1.45; }
 .card:has(> .p2-ill) .points { gap: 8px; }
@@ -310,19 +311,18 @@
 <div class="deck" data-chapter="第3章　労務管理" data-accent="violet">
 
   <!-- 01 タイトル -->
-  <section class="slide glow cover" data-ticks data-min="3" data-no-footer>
+  <section class="slide glow cover" data-ticks data-min="2" data-no-footer>
     <div class="chapter" data-in style="--d:0">第3章</div>
     <h1 data-in style="--d:1">労務管理</h1>
     <p class="sub" data-in style="--d:2">正しく把握、<br>正しく記録</p>
     <aside class="notes">本日はお集まりいただきありがとうございます。第3章、労務管理です。
 店舗責任者である皆さんには、2つの役割があります。1つは従業員の雇用と生活を守る役割、もう1つは労働法を守る役割です。
 労働基準監督署の立ち入り調査で重大な違法行為が発覚した場合、単なる指導や是正勧告では終わりません。書類送検や、企業名の公表に直結します。
-「知らなかった」「うっかりしていた」では済まされず、店舗の営業だけでなく、責任者個人への罰則・前科にもつながります。
 今日はその前提で、話を進めていきます。</aside>
   </section>
 
   <!-- 02 まず、お答えください -->
-  <section class="slide" data-min="8">
+  <section class="slide" data-min="3">
     <div class="eyebrow" data-in>まず、お答えください</div>
     <h2 class="title" data-in style="--d:1">Zoomに表示される質問に答えてください</h2>
     <div class="qa">
@@ -344,16 +344,14 @@
     </div>
     <aside class="notes">早速ですが、これから4つ質問をします。Zoomに表示される質問に答えてください。
 今わかる範囲で、正直にお答えください。
-「わからない」「できていない」「自信がない」と書いていただいて構いません。
-この場は、現状を確認し、気づくための場であって、誰かを責める場ではありません。むしろ、正直に書けることの方が大事です。
+「わからない」「できていない」と書いていただいて構いません。責める場ではありません。
 （進行役：Zoomの投票を起動。質問を読み上げる）
-では、5分ほど時間を取ります。どうぞ。
+では、1分30秒ほど時間を取ります。どうぞ。
 （回答がそろったら）
 （進行役：投票結果を画面共有し、拾って話す）
 ありがとうございます。皆さんの回答を見てみましょう。
 ［Q1・普段から気をつけていること］
-（拾い方の例）「シフト作成時の時間調整、と書かれた方が多いですね」「打刻漏れの確認、休憩をちゃんと取らせること。これも複数いらっしゃいます」「◯◯と書かれた方がいます。そこまで日常的に目配りされているんですね」
-皆さん、日頃から現場で意識して取り組まれていることがよくわかります。
+（1つ拾えば十分）「シフト作成時の時間調整、と書かれた方が多いですね」
 ［Q2・打刻の手修正を行うケース］（件数のみを扱い、個人は特定しない）
 「ピーク時の打刻忘れ、締めの遅れ。◯◯と書かれた方が複数いらっしゃいます」「同じ状況で悩んでいるのは、あなただけではありません」
 ［Q3・36協定特別条項のハイロー管理］
@@ -364,7 +362,7 @@
   </section>
 
   <!-- 04 事例 -->
-  <section class="slide" data-min="5">
+  <section class="slide" data-min="4">
     <div class="phase" data-until="3">
       <div class="eyebrow" data-in>事例｜タイムカード改ざんの結末</div>
       <h2 class="title" data-in style="--d:1">私たちの会社で、実際に起きたことです</h2>
@@ -398,7 +396,7 @@
     <aside class="notes">こちらの事例を見てください。私たちの会社で実際に起きたことです。
 ［クリック］ある店舗のスタッフから、本部の相談窓口に1通のメールが届きました。内容は「店長によってタイムカードが意図的に改ざんされている」という告発です。
 ［クリック］その店舗では慢性的な人手不足が続いていて、36協定の特別条項である「月75時間」という残業上限を、スタッフがどうしても超えてしまう状況になっていました。
-［クリック］「現場が回らない」「人件費がオーバーする」「自分の管理能力のなさが露呈して、評価が下がるのが怖い」。
+［クリック］（画面を見せるだけ。読み上げない）
 ［クリック］追い詰められた店長は、勤怠データの不正修正に手を染め始めます。
 ［クリック］実際にはまったく取っていない架空の休憩時間をシステム上で追加して残業時間を削り、
 ［クリック］さらに実際の退勤時間よりも数時間早く退勤したかのようにデータを手修正して、
@@ -512,7 +510,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 07 プラン -->
-  <section class="slide" data-min="4">
+  <section class="slide" data-min="3">
     <div class="tracker" data-in><span class="on">P</span><em></em><span>K</span><em></em><span>A</span><b>プラン（計画）</b></div>
     <div class="phase" data-until="2" style="top:200px">
       <h2 class="title">シフトは、年間・月間で計画して組む</h2>
@@ -527,11 +525,10 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
       </div>
     </div>
     <div class="phase" data-step="3" style="top:200px">
-      <h2 class="title">雇用契約と、入社前の手続き</h2>
-      <div class="cols cols-3" style="flex:1">
+      <h2 class="title">雇用契約と、外国人採用の確認</h2>
+      <div class="cols cols-2" style="flex:1">
         <div class="card" data-step="3"><h3><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span>アルバイト契約</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="契約書に「週40時間・日8時間以内」のハンコ"><rect class="sf bd" x="76" y="4" width="148" height="122" rx="8"/><path class="ln" d="M96 26h108M96 42h108M96 108h60" style="stroke:var(--line);stroke-width:5"/><g class="stamp-pop"><g transform="rotate(-8 150 76)"><rect class="bdd" x="58" y="52" width="184" height="48" rx="10" style="fill:#fff"/><text class="dg" x="150" y="85" font-size="23" text-anchor="middle">週40h・日8h以内</text></g></g></svg><ul class="points plain"><li><div>「週2日・30時間」のような契約は違法</div></li><li><div>契約より大幅に少ないシフトは、休業補償のリスク</div></li></ul></div>
-        <div class="card" data-step="4"><h3><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span>入社手続き</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="初出勤日までに、ガルフネットとSmartHRにチェック"><rect class="sf bd" x="6" y="30" width="112" height="96" rx="8"/><rect class="ac" x="6" y="30" width="112" height="22" rx="8"/><rect class="ac" x="6" y="44" width="112" height="8"/><text class="ac" x="62" y="98" font-size="20" text-anchor="middle">初出勤日</text><path class="ln" d="M96 4v46"/><polygon class="dg" points="98,6 132,16 98,26"/><rect class="sf bd" x="140" y="30" width="32" height="32" rx="6"/><path class="chk" style="--k:0" d="M147 46l7 8 13-16"/><text x="182" y="55" font-size="22" style="fill:var(--ink)">ガルフネット</text><rect class="sf bd" x="140" y="80" width="32" height="32" rx="6"/><path class="chk" style="--k:1" d="M147 96l7 8 13-16"/><text x="182" y="105" font-size="22" style="fill:var(--ink)">SmartHR</text></svg><ul class="points plain"><li><div>未登録のまま働かせない</div></li></ul></div>
-        <div class="card is-accent" data-step="5"><h3><span class="ico"><svg class="i"><use href="#i-search"/></svg></span>外国人採用の2段階確認</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="在留カードの表と裏を確認し、LRに確認してOK"><g class="flip-f"><rect class="sf bda" x="6" y="24" width="120" height="80" rx="9"/><rect class="acs" x="16" y="36" width="30" height="38" rx="3"/><text x="88" y="54" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留資格</text><text x="88" y="78" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留期間</text></g><g class="flip-b"><rect class="acs bda" x="6" y="24" width="120" height="80" rx="9"/><text x="66" y="62" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">資格外</text><text x="66" y="82" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">活動許可</text></g><path class="ln" d="M136 64h34m-10-10 10 10-10 10"/><circle class="ac" cx="204" cy="64" r="26"/><text class="wt" x="204" y="72" font-size="22" text-anchor="middle">LR</text><g class="stamp-pop" style="--sd:1.8s"><circle class="bdo" cx="268" cy="64" r="25" style="fill:#fff"/><text class="okf" x="268" y="72" font-size="21" text-anchor="middle">OK</text></g></svg>
+        <div class="card is-accent" data-step="4"><h3><span class="ico"><svg class="i"><use href="#i-search"/></svg></span>外国人採用の2段階確認</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="在留カードの表と裏を確認し、LRに確認してOK"><g class="flip-f"><rect class="sf bda" x="6" y="24" width="120" height="80" rx="9"/><rect class="acs" x="16" y="36" width="30" height="38" rx="3"/><text x="88" y="54" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留資格</text><text x="88" y="78" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留期間</text></g><g class="flip-b"><rect class="acs bda" x="6" y="24" width="120" height="80" rx="9"/><text x="66" y="62" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">資格外</text><text x="66" y="82" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">活動許可</text></g><path class="ln" d="M136 64h34m-10-10 10 10-10 10"/><circle class="ac" cx="204" cy="64" r="26"/><text class="wt" x="204" y="72" font-size="22" text-anchor="middle">LR</text><g class="stamp-pop" style="--sd:1.8s"><circle class="bdo" cx="268" cy="64" r="25" style="fill:#fff"/><text class="okf" x="268" y="72" font-size="21" text-anchor="middle">OK</text></g></svg>
           <ol class="points plain"><li><div>面接時に<b>在留カードの現物</b>を確認。他社とのダブルワークも確認</div></li><li><div>内定を伝える前に、パスポート・ビザを添えて<b>LR部へ確認</b></div></li><li><div>LR部の確認を受けて、初めて内定を伝える</div></li></ol></div>
       </div>
     </div>
@@ -543,43 +540,31 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
 ［クリック］次に、雇用契約です。
 アルバイトを採用する際は、「週40時間以内・1日8時間以内」での契約記載を徹底してください。「週2日・30時間勤務」のような、法定基準を超過する契約は違法です。
 また、契約書に書いた日数を大幅に下回るシフトを組むと、店舗都合でのシフト削減とみなされ、休業補償（平均賃金の60%以上）を請求されるリスクがあります。実態に即した条件で契約を結んでください。
-［クリック］入社手続きも事前準備が不可欠です。初出勤日までに、ガルフネット登録とSmartHRの手続きを完了させてください。未登録状態での労働は禁止されています。
 ［クリック］そして、外国人採用の「2段階確認」です。
 面接時に必ず「在留カード」の現物を確認し、他社でのダブルワークがないか確認します。採用を進めたい場合は、本人に内定を伝える前に、必ずパスポートとビザを添えてLR部へ確認を入れてください。LR部の確認を受けて初めて、本人へ内定を伝えることができます。</aside>
   </section>
 
   <!-- 採用前後① -->
-  <section class="slide" data-min="3" id="hire1-slide" style="gap:22px">
+  <section class="slide" data-min="2" id="hire1-slide" style="gap:22px">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ①</div>
     <h2 class="title" data-in style="--d:1">面接〜内定：口約束にしない</h2>
-    <div class="cols cols-3" style="flex:1">
-      <div class="card hc" data-step="1"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="健康チェックシートに、ペンでチェックが入る"><rect class="sf bd" x="70" y="4" width="120" height="122" rx="8"/><rect class="ac" x="104" y="0" width="52" height="14" rx="5"/><rect class="sf bd" x="86" y="32" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:0" d="M90 43l5 6 9-11"/><path d="M118 43h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><rect class="sf bd" x="86" y="66" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:1" d="M90 77l5 6 9-11"/><path d="M118 77h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><path d="M86 108h88" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><g class="h-pen"><g transform="rotate(35 0 0)"><rect class="ac" x="-6" y="-48" width="12" height="40" rx="3"/><polygon class="ink" points="-6,-8 6,-8 0,4"/></g></g></svg>
-        <p class="cap">面接</p><h3>健康チェックシートを記入してもらう</h3><p class="hc-sub">原本は、ガイドブック（03-3 求人・採用ルール）にあります。項目は変えない。配慮と安全管理にだけ使う／家族・出身は聞かない</p></div>
-      <div class="card hc" data-step="2"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="口約束の吹き出しに✕、メールの封筒に✓"><g class="h-out"><path class="sf bd" d="M96 14h108a14 14 0 0 1 14 14v52a14 14 0 0 1-14 14h-62l-22 20v-20h-24a14 14 0 0 1-14-14v-52a14 14 0 0 1 14-14z"/><path d="M128 36l44 36m0-36l-44 36" style="stroke:var(--danger);stroke-width:9;stroke-linecap:round"/></g><g class="h-in"><rect class="sf bda" x="86" y="24" width="128" height="86" rx="9"/><path d="M90 30l60 44 60-44" style="fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><circle class="okf" cx="214" cy="104" r="22"/><path d="M203 104l8 8 14-16" style="fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/></g></svg>
+    <div class="cols cols-2" style="flex:1">
+      <div class="card hc" data-step="1"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="口約束の吹き出しに✕、メールの封筒に✓"><g class="h-out"><path class="sf bd" d="M96 14h108a14 14 0 0 1 14 14v52a14 14 0 0 1-14 14h-62l-22 20v-20h-24a14 14 0 0 1-14-14v-52a14 14 0 0 1 14-14z"/><path d="M128 36l44 36m0-36l-44 36" style="stroke:var(--danger);stroke-width:9;stroke-linecap:round"/></g><g class="h-in"><rect class="sf bda" x="86" y="24" width="128" height="86" rx="9"/><path d="M90 30l60 44 60-44" style="fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><circle class="okf" cx="214" cy="104" r="22"/><path d="M203 104l8 8 14-16" style="fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/></g></svg>
         <p class="cap">条件の伝え方</p><h3>内定や条件は、文字で残す</h3><p class="hc-sub">入社日・雇用区分・勤務地・時給・シフトの目安。「月◯万円稼げる」「すぐ社員」は言わない</p></div>
-      <div class="card hc is-accent" data-step="3"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="握手に鍵がかかる"><path class="acs" d="M30 70l40-30h34l26 18-28 30z" style="stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><path class="sf" d="M190 70l-40-30h-30l-24 22 32 36 22-6z" style="stroke:var(--ink-2);stroke-width:4;stroke-linejoin:round"/><path class="ln" d="M112 78l14 12m-2-22 14 12m-2-22 14 12"/><g transform="translate(212 34)"><path class="h-shk" d="M14 34v-14a18 18 0 0 1 36 0v14" style="fill:none;stroke:var(--accent);stroke-width:8;stroke-linecap:round"/><rect class="ac" x="4" y="34" width="56" height="48" rx="9"/><circle class="wt" cx="32" cy="54" r="7"/><rect class="wt" x="29" y="56" width="6" height="14" rx="3"/></g></svg>
+      <div class="card hc is-accent" data-step="2"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="握手に鍵がかかる"><path class="acs" d="M30 70l40-30h34l26 18-28 30z" style="stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><path class="sf" d="M190 70l-40-30h-30l-24 22 32 36 22-6z" style="stroke:var(--ink-2);stroke-width:4;stroke-linejoin:round"/><path class="ln" d="M112 78l14 12m-2-22 14 12m-2-22 14 12"/><g transform="translate(212 34)"><path class="h-shk" d="M14 34v-14a18 18 0 0 1 36 0v14" style="fill:none;stroke:var(--accent);stroke-width:8;stroke-linecap:round"/><rect class="ac" x="4" y="34" width="56" height="48" rx="9"/><circle class="wt" cx="32" cy="54" r="7"/><rect class="wt" x="29" y="56" width="6" height="14" rx="3"/></g></svg>
         <p class="cap">内定</p><h3>内定は、店舗の都合で取り消せない</h3><p class="hc-sub">アルバイト＝店長以上／社員＝SV・HC以上が出せる。迷ったら、伝える前にLRへ</p></div>
     </div>
     <aside class="notes">ここからは、採用の前後で起きやすいトラブルの話です。面接で言ったことと、契約に書いたことがずれる。ここで揉めることが、とても多いのです。
-［クリック］一つ目、面接。面接では、本部の健康チェックシートを記入してもらってください。社労士の確認済みの書式です。項目を足したり、変えたりはしません。目的は、安心・安全に働けるよう、業務上必要な配慮があるかを確認することです。書いてもらった内容は、就業上の配慮と安全管理にだけ使います。そして、家族のことや出身地など、仕事に関係のないことは聞きません。健康チェックシートの原本は、ガイドブックの「求人・採用ルール」に置いてあります。そこから印刷して使ってください。
-［クリック］二つ目、条件の伝え方。内定や条件は、口約束にしないでください。入社日、雇用区分、勤務地、時給、シフトの目安。これらは、メールなど、文字で残る形でやり取りします。「月◯万円は稼げるよ」「すぐ社員になれるよ」。善意の一言が、あとで「言った・言わない」になります。
-［クリック］三つ目、内定。内定を出せるのは、アルバイトは店長以上、社員はSV・HC以上です。内定を伝えた時点で、労働契約が成立したとみなされることがあります。「やっぱり別の人にしたい」「人が足りた」といった、店舗の都合では取り消せません。迷ったら、伝える前にLRへ相談してください。</aside>
+［クリック］一つ目、条件の伝え方。内定や条件は、口約束にしないでください。入社日、雇用区分、勤務地、時給、シフトの目安。これらは、メールなど、文字で残る形でやり取りします。「月◯万円は稼げるよ」「すぐ社員になれるよ」。善意の一言が、あとで「言った・言わない」になります。
+［クリック］二つ目、内定。内定を出せるのは、アルバイトは店長以上、社員はSV・HC以上です。内定を伝えた時点で、労働契約が成立したとみなされることがあります。「やっぱり別の人にしたい」「人が足りた」といった、店舗の都合では取り消せません。迷ったら、伝える前にLRへ相談してください。</aside>
   </section>
 
   <!-- 採用前後：健康チェックシート -->
-  <section class="slide" data-min="3" id="hcs-slide">
-    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接の前に</div>
+  <section class="slide" data-min="2" id="hcs-slide">
+    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接で</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">健康チェックシート：合否ではなく「配慮」を確認する</h2>
     <div class="phase" data-step="1" data-until="1">
-      <div class="alert ng-al"><svg class="i"><use href="#i-alert"/></svg><div><b>チェックの有無で、即座に合否を決めない</b>／配慮の内容を確認し、業務を進められるか・どう配慮するかを検討する</div></div>
-      <div class="hcs-row">
-        <div class="card"><p class="cap">① 業務内容の説明</p><div class="chips"><span>立ち仕事</span><span>10kg程度の運搬</span><span>幅広い年齢層との協働</span><span>アレルギー物質を含む食材</span></div></div>
-        <div class="hcs-arw"><svg class="ill" viewBox="0 0 120 60" aria-hidden="true"><path class="ln" d="M8 30h96m-16-14 16 14-16 14" style="stroke:var(--accent);stroke-width:6"/></svg><span>業務に対して</span></div>
-        <div class="card is-accent"><p class="cap">② 配慮が必要な点があるか</p><p class="hcs-ck"><i></i>はい（問題なく遂行できる）</p><p class="hcs-ck"><i></i>配慮が必要（内容を記入）</p></div>
-      </div>
-      <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>健康状態を直接聞かず、業務に対する配慮を尋ねる</b></div></div>
-    </div>
-    <div class="phase" data-step="2" data-until="2">
+      <div class="alert ng-al"><svg class="i"><use href="#i-alert"/></svg><div><b>チェックの有無で、即座に合否を決めない</b></div></div>
       <div class="hcs-steps">
         <div class="card st" style="--k:0"><span class="badge">1</span><p class="cap">候補者</p><h3>面接前にシート記入</h3></div>
         <svg class="ill st-arw" style="--k:1" viewBox="0 0 60 60" aria-hidden="true"><path class="ln" d="M6 30h44m-14-14 14 14-14 14" style="stroke:var(--accent);stroke-width:6"/></svg>
@@ -590,25 +575,22 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
       <div class="alert"><svg class="i"><use href="#i-alert"/></svg><div><b>チェックがない方には、面接中に触れない</b></div></div>
       <p class="cap">採用時は、履歴書と一緒に総務の人事メールへ</p>
     </div>
-    <div class="phase" data-step="3">
+    <div class="phase" data-step="2">
       <div class="cols cols-2">
         <div class="card ok-card"><h3><span class="mk ok">○</span>聞くこと</h3><p class="hcs-lead">どのような配慮があれば、業務を進めやすいか</p><p class="hc-sub">例：「重い物の運搬は、何kg程度までなら問題ないですか？」<br>「立ち仕事は、何時間程度なら大丈夫ですか？」</p></div>
-        <div class="card ng-card"><h3><span class="mk ng">✕</span>聞かないこと</h3><p class="hcs-lead">健康状態の原因・病名・既往歴</p><p class="hc-sub">例：「ご病気は何ですか？」「いつから症状がありますか？」<br>「過去にかかった病気を教えてください」</p></div>
+        <div class="card ng-card"><h3><span class="mk ng">✕</span>聞かないこと</h3><p class="hcs-lead">健康状態の原因・病名・既往歴／家族・出身地</p><p class="hc-sub">例：「ご病気は何ですか？」<br>「いつから症状がありますか？」</p></div>
       </div>
       <div class="alert"><svg class="i"><use href="#i-users"/></svg><div><b>迷ったら、その場で結論を出さず、人事に相談</b></div></div>
       <p class="cap">原本は、ガイドブック（03-3 求人・採用ルール）にあります</p>
     </div>
-    <aside class="notes">面接のときに書いてもらう、健康チェックシートです。なぜ作ったのか。当社でも、採用した直後に、前職での病気が理由の休職がわかって、入社後すぐにまた休職に入ってしまったケース。体力的に業務を続けるのが難しく、早くに辞めてしまったケースがありました。本人にとっても、現場にとっても、望ましくない結果です。だから、入社の前に業務の内容を正直に伝えて、配慮が必要かどうかを確認します。
-［クリック］まず、大前提です。シートのチェックの有無で、すぐに合否を決めません。健康状態だけで不採用にすると、法的に問題になるおそれがあります。配慮の内容を確認して、業務を進められるか、どう配慮するかを検討する。この流れです。
-シートの構造はシンプルです。最初に、当社で日常的にある業務を、具体的に伝えます。1日数時間の立ち仕事、10kg程度の食材や機材の運搬、幅広い年齢層との協働、アレルギー物質を含む食材の取り扱い。そのうえで、「この業務について、配慮が必要な点はありますか」と聞きます。答えは、「はい、問題なくできる」か、「配慮が必要」か。
-健康状態を直接聞くのではなく、業務に対する配慮を尋ねる。この構造が大事です。
-［クリック］運用の流れです。一つ目、候補者に、面接の前に記入してもらいます。「先にこちらの記入をお願いします」と渡して、その間に履歴書を確認する、という形でかまいません。
+    <aside class="notes">面接のときに書いてもらう、健康チェックシートの使い方です。
+［クリック］まず、大前提です。シートのチェックの有無で、すぐに合否を決めません。配慮の内容を確認して、業務を進められるか、どう配慮するかを検討します。
+運用の流れです。一つ目、候補者に、面接の前に記入してもらいます。「先にこちらの記入をお願いします」と渡して、その間に履歴書を確認する、という形でかまいません。
 二つ目、面接担当者は、面接の前に、必ずシートに目を通してください。「配慮が必要」にチェックがあるかを確認しておきます。
 三つ目、チェックがあれば、面接の中で、どのような配慮が必要かを丁寧に聞きます。チェックがなければ、面接中にこの話題に触れる必要はありません。
 採用する場合は、履歴書と一緒に、このシートを総務の人事メール宛に送ってください。
 ［クリック］チェックがあったときの、聞き方です。聞くのは、「どのような配慮があれば、業務を進めやすいか」。「重い物の運搬は、何kg程度までなら問題ないですか」「立ち仕事は、何時間くらいなら大丈夫ですか」。
-聞かないのは、健康状態の原因、病名、既往歴。「ご病気は何ですか」「いつから症状がありますか」「過去にかかった病気を教えてください」。これは絶対に聞きません。本人から話してくれたときは、聞いてかまいません。
-なお、シートの最後には、「虚偽の申告があった場合は、契約の継続が難しくなることがある」と書いてあります。
+聞かないのは、健康状態の原因、病名、既往歴。「ご病気は何ですか」「いつから症状がありますか」。これは絶対に聞きません。家族のことや出身地など、仕事に関係のないことも聞きません。本人から話してくれたときは、聞いてかまいません。
 判断に迷うときは、その場で結論を出さずに、人事に相談してください。シートの原本は、ガイドブックの「求人・採用ルール」にあります。</aside>
   </section>
 
@@ -660,7 +642,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 採用前後② -->
-  <section class="slide" data-min="4" id="hire2-slide">
+  <section class="slide" data-min="3" id="hire2-slide">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ②</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">契約〜入社後：言葉と期限を正しく</h2>
     <div class="phase" data-step="1" data-until="1">
@@ -690,7 +672,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
 有期雇用契約は、期間が決まった契約です。期間が満了したら、更新するか、終了するかを判断します。
 「試用期間です」と伝えて有期雇用契約を結んだり、その逆をしたりすると、本人の受け止め方とずれて、トラブルになります。正しい言葉で説明してください。
 ［クリック］有期雇用契約の流れです。最初の契約は2ヶ月です。その後、6ヶ月での再契約も可能です。
-そして、契約が満了する1ヶ月前までに、「契約延長」か「正社員」かを判断して、本人に伝えてください。満了の直前や、満了してから伝えるのでは、遅いのです。
+そして、契約が満了する1ヶ月前までに、「契約延長」か「正社員」かを判断して、本人に伝えてください。
 なお、有期雇用契約が通算5年を超えると、本人は無期雇用への転換を申し込めるようになります。
 ［クリック］交通費です。社員は月3万円まで。アルバイトは規定内支給で、1日1,500円、月3万円までです。車やバイクでの通勤は、淡路・出雲・北海道の店舗だけです。面接で「交通費は全額出ます」とは言わないでください。経路や住所が変わったときは、SmartHRで変更を申請してもらいます。
 入社後です。SmartHRの手続きが終わるまで、働かせてはいけません。労働条件の明示義務の違反になります。
@@ -840,18 +822,16 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
   </section>
 
   <!-- 10 禁忌事項 -->
-  <section class="slide" data-min="5" id="ng-slide">
+  <section class="slide" data-min="3" id="ng-slide">
     <div class="eyebrow" data-in>実務で陥りやすい法的リスクと禁忌事項</div>
-    <h2 class="title" data-in style="--d:1">絶対にやってはいけない、5つのこと</h2>
+    <h2 class="title" data-in style="--d:1">絶対にやってはいけない、3つのこと</h2>
     <div class="row" style="gap:32px;flex:1;align-items:flex-start">
       <ul class="xlist" style="flex:1;gap:10px">
-        <li data-step="1" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="10" y="4" width="34" height="50" rx="4" style="stroke-width:3"/><path class="ln" d="M17 16h20M17 26h20M17 36h14" style="stroke-width:3"/><g transform="rotate(-35 46 46)"><rect class="dgs" x="34" y="38" width="26" height="14" rx="3" style="stroke:var(--danger);stroke-width:3"/></g></svg><span class="x-stamp">×</span></span><div><b>打刻データの恣意的な手修正</b><small>残業隠しや推測での書き換えは「データの改ざん」</small></div></li>
-        <li data-step="2" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="acs bda" x="4" y="14" width="56" height="38" rx="5" style="stroke-width:3"/><rect class="sf" x="10" y="21" width="14" height="20" rx="2"/><path d="M30 25h22M30 33h22M30 41h14" style="stroke:var(--accent);stroke-width:3;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>外国人スタッフの「週28時間」超過</b><small>どこを切り取っても7日間で28時間以内。ダブルワークも合算</small></div></li>
-        <li data-step="3" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="18" y="4" width="28" height="56" rx="6" style="stroke-width:3"/><rect class="acs" x="22" y="12" width="20" height="36" rx="2"/><circle class="ink" cx="32" cy="54" r="2.5"/></svg><span class="x-stamp">×</span></span><div><b>スポットワークの店舗都合キャンセル</b><small>マッチング成立後は、休業補償（平均賃金の60%以上）</small><span class="poll" data-q="Q4" style="font-size:22px;margin-top:6px">確認書を全員からもらえていない <b contenteditable="true">◯</b>%</span></div></li>
-        <li data-step="4" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><path d="M16 32h6M29 32h6M42 32h6M16 44h6M29 44h6M42 44h6" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>本人の同意なき有給の充当</b><small>店都合の休業や欠勤への勝手な有給処理は違法</small></div></li>
-        <li data-step="5" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><text class="ac" x="32" y="51" font-size="26" text-anchor="middle">？</text></svg><span class="x-stamp">×</span></span><div><b>変形労働時間制の思い込み</b><small>現在は「1日8時間・週40時間」超を残業代として支払う運用</small></div></li>
+        <li data-step="1" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="acs bda" x="4" y="14" width="56" height="38" rx="5" style="stroke-width:3"/><rect class="sf" x="10" y="21" width="14" height="20" rx="2"/><path d="M30 25h22M30 33h22M30 41h14" style="stroke:var(--accent);stroke-width:3;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>外国人スタッフの「週28時間」超過</b><small>どこを切り取っても7日間で28時間以内。ダブルワークも合算</small></div></li>
+        <li data-step="2" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="18" y="4" width="28" height="56" rx="6" style="stroke-width:3"/><rect class="acs" x="22" y="12" width="20" height="36" rx="2"/><circle class="ink" cx="32" cy="54" r="2.5"/></svg><span class="x-stamp">×</span></span><div><b>スポットワークの店舗都合キャンセル</b><small>マッチング成立後は、休業補償（平均賃金の60%以上）</small><span class="poll" data-q="Q4" style="font-size:22px;margin-top:6px">確認書を全員からもらえていない <b contenteditable="true">◯</b>%</span></div></li>
+        <li data-step="3" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><text class="ac" x="32" y="51" font-size="26" text-anchor="middle">？</text></svg><span class="x-stamp">×</span></span><div><b>変形労働時間制の思い込み</b><small>現在は「1日8時間・週40時間」超を残業代として支払う運用</small></div></li>
       </ul>
-      <div class="win" id="win" data-step="2" style="width:720px">
+      <div class="win" id="win" data-step="1" style="width:720px">
         <p style="display:flex;align-items:center;gap:12px;font-size:28px;font-weight:900">任意の7日間を切り取る<span class="ex-tag">例</span></p>
         <div class="days" id="days"></div>
         <p class="total">この7日間　<b id="win-sum">28</b> 時間</p>
@@ -859,13 +839,11 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
         <p class="cap">月〜日の区切りでは28時間以内でも、木〜水で切ると超えることがある</p>
       </div>
     </div>
-    <aside class="notes">ここからは、現場で陥りやすい法的リスクと、絶対にやってはいけないことを5つお伝えします。
-［クリック］一つ目、打刻データの恣意的な手修正。残業隠蔽や36協定回避のためのデータ書き換え、推測での勝手な手修正は「データの改ざん」とみなされます。
-［クリック］二つ目、外国人スタッフの「どこを切り取っても週28時間以内」。「留学」等の資格を持つスタッフの労働時間は、カレンダー上のどの7日間を切り取っても、累計28時間を超えてはいけません。店舗の締め枠、月曜から日曜といった区切りだけで管理していると、見落とします。（右の例：枠が1日ずつ動き、ある7日間で28時間を超えた瞬間に赤くなる）他社とのダブルワークも含めて合算管理が必要です。1分の超過も違法です。
-［クリック］三つ目、スポットワークの利用責任。タイミー等でマッチングが成立した後、店舗都合で勝手にキャンセルした場合、休業補償（平均賃金の60%以上）の支払い義務が発生します。「単発だから」と安易にキャンセルすることはできません。
+    <aside class="notes">ここからは、現場で陥りやすい法的リスクと、絶対にやってはいけないことを3つお伝えします。
+［クリック］一つ目、外国人スタッフの「どこを切り取っても週28時間以内」。「留学」等の資格を持つスタッフの労働時間は、カレンダー上のどの7日間を切り取っても、累計28時間を超えてはいけません。店舗の締め枠、月曜から日曜といった区切りだけで管理していると、見落とします。（右の例：枠が1日ずつ動き、ある7日間で28時間を超えた瞬間に赤くなる）他社とのダブルワークも含めて合算管理が必要です。1分の超過も違法です。
+［クリック］二つ目、スポットワークの利用責任。タイミー等でマッチングが成立した後、店舗都合で勝手にキャンセルした場合、休業補償（平均賃金の60%以上）の支払い義務が発生します。「単発だから」と安易にキャンセルすることはできません。
 冒頭の投票で、スポットワークの「就業・営利ルール確認書」を、全員からはもらえていないという回答が◯％ありました（利用していない店舗を除いた割合）。打刻前の署名も含めて、受け入れの手順を確認してください。
-［クリック］四つ目、本人の同意なき有給休暇の勝手な充当。台風での休業日や欠勤日に対し、本人の同意なく独断で有給消化処理をすることは違法です。
-［クリック］五つ目、変形労働時間制の運用実態。本来は1ヶ月分のシフトを事前確定させる必要がありますが、現状は1〜2週間単位での組み立てのため、変形労働時間制が無効と判定されるリスクがあります。
+［クリック］三つ目、変形労働時間制の運用実態。本来は1ヶ月分のシフトを事前確定させる必要がありますが、現状は1〜2週間単位での組み立てのため、変形労働時間制が無効と判定されるリスクがあります。
 そのため会社としては、「1日8時間・週40時間」を超えた分について、原則通り残業代を支払う運用としています。この前提を正しく理解して、日々の残業を管理してください。</aside>
   </section>
 
@@ -925,7 +903,7 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
   </section>
 
   <!-- 13 修了レポート -->
-  <section class="slide light" data-min="3">
+  <section class="slide light" data-min="2">
     <div class="eyebrow" data-in>研修修了レポートについて</div>
     <h2 class="title" data-in style="--d:1">レポートの提出をもって「受講完了」となります</h2>
     <div class="report" data-in style="--d:2">
@@ -944,8 +922,7 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
 （進行役：フォームのURL・QRコードを画面に表示し、チャットにも貼る）
 提出期限は、研修実施日から3日以内です。未提出の場合、受講済みとして記録されませんので、ご注意ください。
 このレポートは、実際に自店の勤怠データを確認しながら記入してください。記憶で書くのではなく、データを見て書いていただくことが大事です。
-36協定の特別条項を、スタッフ一人ひとりが、年度内に何回使っているか。店舗単位ではなく、個人ごとに年6回まで、というお話をしました。直近1ヶ月で、残業が45時間を超えたスタッフがいるか。休憩が取れていない日がなかったか。有給の年5日を取れていないスタッフがいないか。そして、打刻の手修正が、どんな場面で発生しているか。
-あわせて、今日お話しした数字、36協定の上限、休憩時間、外国人スタッフの週28時間なども、書いていただきます。
+特別条項を個人ごとに何回使っているか、残業・休憩・有給の状況、打刻の手修正が起きる場面などを書いていただきます。
 ［クリック］最後に、店に戻って、実際に確認したこと・対応したことを書いていただきます。
 自店に該当しないものは「なし」で構いません。確認して気づいたことがあれば、あわせて書いてください。書き終えたレポートは、そのまま店舗のチェックリストとして使えます。</aside>
   </section>
@@ -966,15 +943,6 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
 ［クリック］この基本を徹底することが、働いているスタッフを守り、店舗を守り、そして責任者である皆さん自身のキャリアを守ることにつながります。
 今日確認した内容を、自店の管理体制の確認・改善に活かしてください。
 本日は以上です。ありがとうございました。</aside>
-  </section>
-
-  <!-- 15 質疑応答 -->
-  <section class="slide center" data-min="0" data-no-footer>
-    <span class="ico pulse" data-in style="width:120px;height:120px;font-size:68px;border-radius:50%"><svg class="i"><use href="#i-chat"/></svg></span>
-    <h2 class="statement" data-in style="--d:1">質疑応答</h2>
-    <p class="lead muted" data-in style="--d:2">ご質問があれば、チャットまたは挙手でお願いします。</p>
-    <aside class="notes">ご質問があれば、チャットまたは挙手でお願いします。
-（進行役：質問がない場合も、10〜15秒は間を取る）</aside>
   </section>
 
 </div>
@@ -1010,7 +978,7 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
   const deck = document.querySelector('.deck');
   deck.addEventListener('slidechange', e => {
     const s = e.detail.slide;
-    run(s.id === 'ng-slide' && e.detail.step >= 2);
+    run(s.id === 'ng-slide' && e.detail.step >= 1);
     const over = s.contains(rest) && e.detail.step >= 5;
     rest.classList.toggle('over', over);
     restLab.textContent = over ? '6:30' : '6:00';
