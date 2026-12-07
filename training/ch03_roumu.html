@@ -208,6 +208,51 @@
   .ev-lens { display: none; } .ev-line { transition: none; }
   .mail-flow { left: 50%; }
 }
+/* 採用前後①② */
+.h-ill { width: 100%; height: 180px; flex: none; }
+#hire1-slide .hc { gap: 10px; padding: 26px 30px; }
+#hire1-slide .hc h3, #hire2-slide .card h3 { font-size: 36px; line-height: 1.35; }
+.hc-sub { font-size: 28px; line-height: 1.5; color: var(--ink-2); }
+.card .cap + h3 { margin-top: -6px; }
+#hire1-slide .card .cap { margin-top: 0; font-weight: 900; color: var(--accent-ink); }
+.h-pen { transform: translate(200px, 50px); }
+.on .h-pen { animation: hpen 1.4s ease .3s both; }
+@keyframes hpen { 0% { transform: translate(200px, 20px); } 40% { transform: translate(106px, 46px); } 55% { transform: translate(106px, 46px); } 90%, 100% { transform: translate(106px, 80px); } }
+.h-in { opacity: 0; }
+.on .h-out { animation: hswap 1s ease 1s both reverse; }
+.on .h-in { animation: hswap .5s ease 1.6s both; }
+@keyframes hswap { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: none; } }
+.h-in, .h-out { transform-box: fill-box; transform-origin: center; }
+.h-shk { transform: translateY(-14px); }
+.on .h-shk { animation: hlock .4s ease 1s both; }
+@keyframes hlock { from { transform: translateY(-14px); } to { transform: none; } }
+#hire2-slide .phase { top: 300px; gap: 28px; justify-content: center; }
+#hire2-slide .phase > .cap { font-size: 30px; }
+.alert.ng-al { background: var(--danger-soft); } .alert.ng-al > .i, .alert.ng-al b { color: var(--danger); }
+#hire2-slide .ico + h3.big { font-size: 44px; line-height: 1.35; }
+#hire2-slide .card .cap { margin-top: 0; font-weight: 900; color: var(--accent-ink); }
+.h2-sub { font-size: 42px; font-weight: 900; }
+.tl2 { width: 100%; height: 300px; }
+.tl-bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); }
+.on .tl-bar { animation: tlg 1.6s ease .2s forwards; }
+@keyframes tlg { to { transform: none; } }
+.tl-pt, .tl-bub { opacity: 0; }
+.on .tl-pt { animation: fdrop .4s ease both; animation-delay: calc(var(--k) * .6s + .3s); }
+.tl-flag { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); }
+.on .tl-flag { animation: tlg .5s cubic-bezier(.3,1.5,.5,1) 1.8s forwards; }
+.on .tl-bub { animation: fdrop .4s ease 2.3s both; }
+.hc2 { flex-direction: row; align-items: center; gap: 40px; padding: 36px 44px; }
+.tr-ill { width: 150px; height: 150px; flex: none; }
+.on .tr-move { animation: trbob 1.6s ease-in-out 3; }
+@keyframes trbob { 50% { transform: translateY(-5px); } }
+#hire2-slide h3.big { font-size: 44px; }
+#hire2-slide .points li > div { font-size: 32px; }
+#hire2-slide .badge { font-size: 56px; white-space: nowrap; }
+#hire2-slide .lead2 { font-size: 44px; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) {
+  .on .h-pen, .on .h-out, .on .h-in, .on .h-shk, .on .tl-bar, .on .tl-pt, .on .tl-flag, .on .tl-bub, .on .tr-move { animation: none; opacity: 1; transform: none; }
+  .on .h-out { opacity: 0; } .on .h-pen { transform: translate(106px, 80px); }
+}
 </style>
 
 <div class="deck" data-chapter="第3章　労務管理" data-accent="violet">
@@ -449,6 +494,67 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
 ［クリック］入社手続きも事前準備が不可欠です。初出勤日までに、ガルフネット登録とSmartHRの手続きを完了させてください。未登録状態での労働は禁止されています。
 ［クリック］そして、外国人採用の「2段階確認」です。
 面接時に必ず「在留カード」の現物を確認し、他社でのダブルワークがないか確認します。採用を進めたい場合は、本人に内定を伝える前に、必ずパスポートとビザを添えてLR部へ確認を入れてください。LR部の確認を受けて初めて、本人へ内定を伝えることができます。</aside>
+  </section>
+
+  <!-- 採用前後① -->
+  <section class="slide" data-min="3" id="hire1-slide" style="gap:22px">
+    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ①</div>
+    <h2 class="title" data-in style="--d:1">面接〜内定：口約束にしない</h2>
+    <div class="cols cols-3" style="flex:1">
+      <div class="card hc" data-step="1"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="健康チェックシートに、ペンでチェックが入る"><rect class="sf bd" x="70" y="4" width="120" height="122" rx="8"/><rect class="ac" x="104" y="0" width="52" height="14" rx="5"/><rect class="sf bd" x="86" y="32" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:0" d="M90 43l5 6 9-11"/><path d="M118 43h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><rect class="sf bd" x="86" y="66" width="22" height="22" rx="4" style="stroke-width:3"/><path class="chk" style="--k:1" d="M90 77l5 6 9-11"/><path d="M118 77h56" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><path d="M86 108h88" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><g class="h-pen"><g transform="rotate(35 0 0)"><rect class="ac" x="-6" y="-48" width="12" height="40" rx="3"/><polygon class="ink" points="-6,-8 6,-8 0,4"/></g></g></svg>
+        <p class="cap">面接</p><h3>健康チェックシートを記入してもらう</h3><p class="hc-sub">本部の書式。項目は変えない。配慮と安全管理にだけ使う／家族・出身は聞かない</p></div>
+      <div class="card hc" data-step="2"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="口約束の吹き出しに✕、メールの封筒に✓"><g class="h-out"><path class="sf bd" d="M96 14h108a14 14 0 0 1 14 14v52a14 14 0 0 1-14 14h-62l-22 20v-20h-24a14 14 0 0 1-14-14v-52a14 14 0 0 1 14-14z"/><path d="M128 36l44 36m0-36l-44 36" style="stroke:var(--danger);stroke-width:9;stroke-linecap:round"/></g><g class="h-in"><rect class="sf bda" x="86" y="24" width="128" height="86" rx="9"/><path d="M90 30l60 44 60-44" style="fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><circle class="okf" cx="214" cy="104" r="22"/><path d="M203 104l8 8 14-16" style="fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round"/></g></svg>
+        <p class="cap">条件の伝え方</p><h3>内定や条件は、文字で残す</h3><p class="hc-sub">入社日・雇用区分・勤務地・時給・シフトの目安。「月◯万円稼げる」「すぐ社員」は言わない</p></div>
+      <div class="card hc is-accent" data-step="3"><svg class="ill h-ill" viewBox="0 0 300 130" role="img" aria-label="握手に鍵がかかる"><path class="acs" d="M30 70l40-30h34l26 18-28 30z" style="stroke:var(--accent);stroke-width:4;stroke-linejoin:round"/><path class="sf" d="M190 70l-40-30h-30l-24 22 32 36 22-6z" style="stroke:var(--ink-2);stroke-width:4;stroke-linejoin:round"/><path class="ln" d="M112 78l14 12m-2-22 14 12m-2-22 14 12"/><g transform="translate(212 34)"><path class="h-shk" d="M14 34v-14a18 18 0 0 1 36 0v14" style="fill:none;stroke:var(--accent);stroke-width:8;stroke-linecap:round"/><rect class="ac" x="4" y="34" width="56" height="48" rx="9"/><circle class="wt" cx="32" cy="54" r="7"/><rect class="wt" x="29" y="56" width="6" height="14" rx="3"/></g></svg>
+        <p class="cap">内定</p><h3>内定は、店舗の都合で取り消せない</h3><p class="hc-sub">アルバイト＝店長以上／社員＝SV・HC以上が出せる。迷ったら、伝える前にLRへ</p></div>
+    </div>
+    <aside class="notes">ここからは、採用の前後で起きやすいトラブルの話です。面接で言ったことと、契約に書いたことがずれる。ここで揉めることが、とても多いのです。
+［クリック］一つ目、面接。面接では、本部の健康チェックシートを記入してもらってください。社労士の確認済みの書式です。項目を足したり、変えたりはしません。目的は、安心・安全に働けるよう、業務上必要な配慮があるかを確認することです。書いてもらった内容は、就業上の配慮と安全管理にだけ使います。そして、家族のことや出身地など、仕事に関係のないことは聞きません。
+［クリック］二つ目、条件の伝え方。内定や条件は、口約束にしないでください。入社日、雇用区分、勤務地、時給、シフトの目安。これらは、メールなど、文字で残る形でやり取りします。「月◯万円は稼げるよ」「すぐ社員になれるよ」。善意の一言が、あとで「言った・言わない」になります。
+［クリック］三つ目、内定。内定を出せるのは、アルバイトは店長以上、社員はSV・HC以上です。内定を伝えた時点で、労働契約が成立したとみなされることがあります。「やっぱり別の人にしたい」「人が足りた」といった、店舗の都合では取り消せません。迷ったら、伝える前にLRへ相談してください。</aside>
+  </section>
+
+  <!-- 採用前後② -->
+  <section class="slide" data-min="4" id="hire2-slide">
+    <div class="eyebrow" data-in>採用前後のトラブルを防ぐ②</div>
+    <h2 class="title" data-in style="--d:1;margin-top:18px">契約〜入社後：言葉と期限を正しく</h2>
+    <div class="phase" data-step="1" data-until="1">
+      <h3 class="h2-sub">「有期雇用契約」と「試用期間」は、別もの</h3>
+      <div class="cols cols-2">
+        <div class="card"><p class="cap">試用期間</p><h3>期間の定めのない契約の中で、適性を見る期間</h3><p class="hc-sub">終わっても契約は続く／辞めてもらうには合理的な理由が必要（14日超は30日前の予告）</p></div>
+        <div class="card is-accent"><p class="cap">有期雇用契約</p><h3>期間が決まった契約</h3><p class="hc-sub">満了時に、延長か終了かを判断する</p></div>
+      </div>
+      <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>正しい言葉で説明する</b></div></div>
+    </div>
+    <div class="phase" data-step="2" data-until="2">
+      <svg class="ill tl2" viewBox="0 0 1664 300" role="img" aria-label="最初の契約2ヶ月、6ヶ月で再契約も可能、満了の1ヶ月前に判断して伝える"><rect class="s2" x="20" y="200" width="1624" height="10" rx="5"/><rect class="ac tl-bar" x="20" y="200" width="1624" height="10" rx="5"/><g class="tl-pt" style="--k:0"><circle class="ac" cx="60" cy="205" r="20"/><rect class="acs" x="60" y="232" width="380" height="60" rx="12"/><text class="ac" x="250" y="273" font-size="34" text-anchor="middle">最初の契約 2ヶ月</text></g><g class="tl-pt" style="--k:1"><circle class="ac" cx="520" cy="205" r="20"/><rect class="acs" x="480" y="232" width="520" height="60" rx="12"/><text class="ac" x="740" y="273" font-size="34" text-anchor="middle">6ヶ月で再契約も可能</text></g><g class="tl-pt" style="--k:2"><circle class="dg" cx="1420" cy="205" r="20"/><text class="dg" x="1420" y="273" font-size="34" text-anchor="middle">満了の1ヶ月前</text></g><g class="tl-flag"><path class="ln" d="M1420 190V60"/><polygon class="dg" points="1424,62 1500,84 1424,106"/></g><g class="tl-bub"><rect class="sf bdd" x="920" y="8" width="460" height="130" rx="16" style="fill:var(--surface)"/><text x="1150" y="60" font-size="32" text-anchor="middle" style="fill:var(--ink)">「契約延長」か「正社員」か</text><text x="1150" y="106" font-size="32" text-anchor="middle" style="fill:var(--ink)">を判断し、本人に伝える</text></g></svg>
+      <p class="cap">通算5年を超えると、無期雇用への転換を申し込める</p>
+    </div>
+    <div class="phase" data-step="3" data-until="3">
+      <div class="card hc2"><svg class="ill tr-ill" viewBox="0 0 160 160" role="img" aria-label="電車"><g class="tr-move"><rect class="ac" x="22" y="18" width="116" height="104" rx="22"/><rect class="wt" x="36" y="34" width="38" height="34" rx="6"/><rect class="wt" x="86" y="34" width="38" height="34" rx="6"/><circle class="wt" cx="48" cy="96" r="9"/><circle class="wt" cx="112" cy="96" r="9"/><path class="ln" d="M46 122l-16 26m84-26 16 26"/></g><path class="ln" d="M10 150h140"/></svg>
+        <div><h3 class="big">交通費は、規定内</h3><ul class="points plain"><li><div>社員＝<b>月3万円まで</b>／アルバイト＝<b>1日1,500円・月3万円まで</b></div></li><li><div>車・バイク通勤は、淡路・出雲・北海道の店舗のみ</div></li></ul></div></div>
+      <div class="alert ng-al"><svg class="i"><use href="#i-x"/></svg><div><b>「全額出ます」と言わない</b></div></div>
+    </div>
+    <div class="phase" data-step="4" data-until="4">
+      <div class="cols cols-2">
+        <div class="card is-accent"><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span><h3 class="big">SmartHRが終わるまで、働かせない</h3></div>
+        <div class="card"><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span><h3 class="big">契約とシフトがずれたら、契約を見直す</h3></div>
+      </div>
+    </div>
+    <div class="phase" data-step="5">
+      <div class="card is-accent hc2"><span class="badge">2026.10〜</span><div><h3 class="big">待遇の違いの説明を求められたら</h3><p class="lead2">その場で答えず、<b>LRへ</b></p></div></div>
+    </div>
+    <aside class="notes">［クリック］まず、言葉の使い分けです。「有期雇用契約」と「試用期間」を、混ぜて使っている方がいます。この2つは、まったく別のものです。
+試用期間は、期間の定めのない契約の中で、適性を見る期間です。試用期間が終わっても、契約は続きます。辞めてもらうには、合理的な理由が必要です。14日を超えて働いていれば、30日前の予告か、予告手当も必要です。
+有期雇用契約は、期間が決まった契約です。期間が満了したら、更新するか、終了するかを判断します。
+「試用期間です」と伝えて有期雇用契約を結んだり、その逆をしたりすると、本人の受け止め方とずれて、トラブルになります。正しい言葉で説明してください。
+［クリック］有期雇用契約の流れです。最初の契約は2ヶ月です。その後、6ヶ月での再契約も可能です。
+そして、契約が満了する1ヶ月前までに、「契約延長」か「正社員」かを判断して、本人に伝えてください。満了の直前や、満了してから伝えるのでは、遅いのです。
+なお、有期雇用契約が通算5年を超えると、本人は無期雇用への転換を申し込めるようになります。
+［クリック］交通費です。社員は月3万円まで。アルバイトは規定内支給で、1日1,500円、月3万円までです。車やバイクでの通勤は、淡路・出雲・北海道の店舗だけです。面接で「交通費は全額出ます」とは言わないでください。
+［クリック］入社後です。SmartHRの手続きが終わるまで、働かせてはいけません。労働条件の明示義務の違反になります。
+そして、契約とシフトがずれていないか。契約より大幅に少なければ、休業補償を請求されるおそれがあります。多すぎれば、週40時間や社会保険の加入に関わります。ずれたら、契約を見直してください。
+［クリック］最後に、2026年10月から、アルバイトから「正社員との待遇の違い」について説明を求められたら、会社に説明する義務があります。その場で答えずに、LRへつないでください。</aside>
   </section>
 
   <!-- クイズ③ -->
