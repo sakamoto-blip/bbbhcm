@@ -97,6 +97,117 @@
 .report-cards .lead { font-size: 40px; }
 .report-qr { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .report-qr .ph { width: 320px; height: 320px; }
+/* 12/7 動きとイラスト（共通） */
+.ill { display: block; overflow: visible; }
+.ill text { font-family: var(--f-body); font-weight: 900; }
+.ill .ac { fill: var(--accent); } .ill .acs { fill: var(--accent-soft); } .ill .dg { fill: var(--danger); } .ill .dgs { fill: var(--danger-soft); }
+.ill .sf { fill: var(--surface); } .ill .s2 { fill: var(--surface-2); } .ill .ink { fill: var(--ink-2); } .ill .okf { fill: var(--ok); } .ill .wt { fill: #fff; }
+.ill .ln { fill: none; stroke: var(--ink-2); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.ill .bd { stroke: var(--ink-2); stroke-width: 4; } .ill .bda { stroke: var(--accent); stroke-width: 4; } .ill .bdd { stroke: var(--danger); stroke-width: 5; fill: none; } .ill .bdo { stroke: var(--ok); stroke-width: 5; fill: none; }
+.stamp-pop { transform-box: fill-box; transform-origin: center; opacity: 0; }
+.on .stamp-pop { animation: stampin .45s cubic-bezier(.3,1.6,.5,1) both; animation-delay: var(--sd, .5s); }
+@keyframes stampin { from { opacity: 0; transform: scale(1.8); } to { opacity: 1; transform: none; } }
+/* A-1 3本の柱 */
+.pillar-roof { width: 100%; height: 164px; margin: -10px 0 -8px; }
+.pillar-roof + .cols .card { padding: 20px 28px !important; gap: 8px; }
+.pillar-roof + .cols .card .ico { width: 72px; height: 72px; font-size: 42px; }
+.pillar-roof + .cols .card h3 { font-size: 40px !important; }
+.pillar-roof .pl[data-step] { opacity: 1; transform: scaleY(0); transform-box: fill-box; transform-origin: 50% 100%; transition: transform .6s cubic-bezier(.3,1.2,.5,1); }
+.pillar-roof .pl[data-step].on { transform: none; }
+.pillar-roof .roof[data-step] { transform: translateY(-40px); transition: opacity .4s ease .55s, transform .5s cubic-bezier(.3,1.3,.5,1) .55s; }
+.pillar-roof .roof[data-step].on { transform: none; }
+.pillar-roof .roof-in { transform-box: view-box; transform-origin: 140px 62px; }
+.pillar-roof:has(.crack.on) .roof-in { animation: rooftilt 1.4s ease-out .3s both; }
+@keyframes rooftilt { 0% { transform: none; } 25% { transform: rotate(2.4deg); } 45% { transform: rotate(1deg); } 65% { transform: rotate(2.4deg); } 82% { transform: rotate(1.4deg); } 100% { transform: rotate(1.8deg); } }
+.pillar-roof .crack { fill: none; stroke: var(--danger); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+/* A-2 ドミノ・2枚のカード */
+.domino { width: 100%; height: 190px; }
+.domino .dom { transform-box: fill-box; transform-origin: 100% 100%; }
+.on .domino .dom { animation: dfall .5s ease-in forwards; animation-delay: calc(var(--k) * .5s + .5s); }
+@keyframes dfall { to { transform: rotate(74deg); } }
+.plan2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.plan2 .card { flex-direction: row; align-items: center; gap: 24px; padding: 22px 28px; }
+.plan2 .card h3 { font-size: 34px; line-height: 1.4; }
+.plan2 .cap { margin: 0; }
+.plan2 .ico { width: 90px; height: 90px; font-size: 54px; flex: none; }
+.cal1 { width: 90px; height: 90px; flex: none; }
+.cal1 .cc { fill: var(--surface-2); }
+.on .cal1 .cc { animation: ccf .25s ease forwards; animation-delay: calc(var(--k) * .07s + .4s); }
+@keyframes ccf { to { fill: var(--accent); } }
+/* A-3 契約・手続き・外国人採用 */
+.p2-ill { width: 100%; height: 100px; flex: none; }
+.card:has(> .p2-ill) { padding: 24px 28px; gap: 10px; }
+.card:has(> .p2-ill) .points li > div { font-size: 28px; line-height: 1.45; }
+.card:has(> .p2-ill) .points { gap: 8px; }
+.chk { fill: none; stroke: var(--ok); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 40; }
+.on .chk { animation: chkd .35s ease forwards; animation-delay: calc(var(--k) * .6s + .5s); }
+@keyframes chkd { to { stroke-dashoffset: 0; } }
+.flip-f, .flip-b { transform-box: fill-box; transform-origin: center; }
+.flip-b { transform: scaleX(0); }
+.on .flip-f { animation: flipf 1s ease .4s both; }
+.on .flip-b { animation: flipb 1s ease .4s both; }
+@keyframes flipf { 0% { transform: none; } 50%, 100% { transform: scaleX(0); } }
+@keyframes flipb { 0%, 50% { transform: scaleX(0); } 100% { transform: none; } }
+/* A-4 有給カレンダー */
+.yr { width: 100%; height: 56px; }
+.yr .yc { fill: none; stroke: var(--accent); stroke-width: 4; stroke-dasharray: 90; stroke-dashoffset: 90; }
+.on .yr .yc { animation: chkd .4s ease forwards; animation-delay: calc(var(--k) * .35s + .4s); }
+.leave-ng { width: 120px; height: 72px; flex: none; }
+/* A-5 時計とハンコ */
+.dates .card > .ill { width: 70px; height: 70px; flex: none; }
+.alarm-clock { transform-box: fill-box; transform-origin: 50% 60%; }
+.dates.on .alarm-clock { animation: ring .45s ease-in-out .5s 2; }
+@keyframes ring { 0%, 100% { transform: none; } 25% { transform: rotate(-12deg); } 75% { transform: rotate(12deg); } }
+.dates .stamp-pop { --sd: 1s; }
+/* A-6 禁忌のアイコンと×スタンプ */
+#ng-slide .xlist li { grid-template-columns: 64px 1fr; }
+#ng-slide .xlist li::before { content: none; }
+.ng-ic { position: relative; width: 64px; height: 64px; }
+.ng-ic .ill { width: 64px; height: 64px; }
+.x-stamp { position: absolute; right: -10px; bottom: -8px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--danger); color: #fff; font-size: 26px; font-weight: 900; line-height: 1; opacity: 0; }
+.xlist li.on .x-stamp { animation: xst .4s cubic-bezier(.3,1.6,.5,1) .4s both; }
+@keyframes xst { from { opacity: 0; transform: scale(2); } to { opacity: 1; transform: rotate(-12deg); } }
+/* A-7 記録の食い違い */
+.ev-rows, .ev-real { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.ev-lens { position: absolute; right: 2px; top: 0; width: 52px; height: 52px; z-index: 2; opacity: 0; pointer-events: none; }
+.evid.on .ev-lens { animation: lens 2s linear .4s both; }
+@keyframes lens { 0% { top: 0; opacity: 1; } 92% { top: calc(100% - 52px); opacity: 1; } 100% { top: calc(100% - 52px); opacity: 0; } }
+.ev-line { position: absolute; right: -20px; top: 26px; bottom: 26px; width: 5px; border-radius: 3px; background: var(--accent); transform: scaleY(0); transform-origin: top; transition: transform .6s ease; }
+.evid.on .ev-line { transform: none; transition-delay: 2.5s; }
+.ev-tag { position: absolute; right: -58px; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; font-size: 20px; font-weight: 900; color: var(--accent-ink); opacity: 0; transition: opacity .4s ease; }
+.evid.on .ev-tag { opacity: 1; transition-delay: 3s; }
+.evid .row2.tc2 { position: relative; }
+.evid.on .row2.tc2 { animation: evblink .5s ease 3.4s 2; }
+@keyframes evblink { 50% { background: var(--danger); color: #fff; } }
+.ev-stamp { position: absolute; right: 150px; top: 50%; margin-top: -22px; font-style: normal; font-size: 24px; font-weight: 900; color: var(--danger); border: 4px solid var(--danger); border-radius: 10px; padding: 2px 12px; background: #fff; opacity: 0; transform: rotate(-8deg); }
+.evid.on .ev-stamp { animation: evst .4s cubic-bezier(.3,1.6,.5,1) 4.5s both; }
+@keyframes evst { from { opacity: 0; transform: scale(1.8) rotate(-8deg); } to { opacity: 1; transform: rotate(-8deg); } }
+/* A-8 事後対応 */
+#post-slide .card.pi { position: relative; padding-right: 190px; }
+#post-slide .card { padding-top: 18px; padding-bottom: 18px; gap: 8px; }
+#post-slide .card .badge { font-size: 48px; }
+.chain.mf { display: inline-flex; align-self: flex-start; margin-top: 30px; }
+.post-ill { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); width: 150px; height: 106px; }
+.file3 { opacity: 0; transform: translateY(-30px); }
+.on .file3 { animation: fdrop .4s cubic-bezier(.3,1.3,.5,1) both; animation-delay: calc(var(--k) * .35s + .4s); }
+@keyframes fdrop { to { opacity: 1; transform: none; } }
+.ghost { opacity: 0; }
+.on .ghost { animation: fdrop .5s ease 1.6s both; }
+.chain.mf { position: relative; }
+.mail-flow { position: absolute; left: 0; top: -38px; width: 46px; height: 34px; animation: mflow 5s ease-in-out infinite; }
+@keyframes mflow { 0% { left: 0; opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { left: calc(100% - 46px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .stamp-pop, .x-stamp, .file3, .ghost, .ev-stamp, .ev-tag { animation: none !important; opacity: 1 !important; transform: none; }
+  .x-stamp, .ev-stamp { transform: rotate(-8deg) !important; }
+  .pillar-roof .pl[data-step], .pillar-roof .roof[data-step], .pillar-roof .roof-in, .alarm-clock, .mail-flow, .ev-lens, .evid .row2.tc2 { animation: none !important; transition: none !important; }
+  .pillar-roof:has(.crack.on) .roof-in { transform: rotate(1.8deg); }
+  .on .domino .dom { animation: none; transform: rotate(74deg); }
+  .on .cal1 .cc { animation: none; fill: var(--accent); }
+  .on .chk, .on .yr .yc { animation: none; stroke-dashoffset: 0; }
+  .on .flip-f { animation: none; transform: scaleX(0); } .on .flip-b { animation: none; transform: none; }
+  .ev-lens { display: none; } .ev-line { transition: none; }
+  .mail-flow { left: 50%; }
+}
 </style>
 
 <div class="deck" data-chapter="第3章　労務管理" data-accent="violet">
@@ -221,6 +332,11 @@ A、正しく把握する・基準を守る・正しく支払う。B、残業を
   <section class="slide" data-min="3">
     <div class="eyebrow" data-in>労務管理の3原則</div>
     <h2 class="title" data-in style="--d:1">1つでも崩れれば、違法状態になる</h2>
+    <svg class="ill pillar-roof" viewBox="0 0 1664 164" aria-hidden="true">
+      <rect class="s2" x="110" y="128" width="1444" height="8" rx="4"/><text class="ink" x="268" y="158" font-size="22" text-anchor="middle">把握</text><text class="ink" x="832" y="158" font-size="22" text-anchor="middle">基準</text><text class="ink" x="1396" y="158" font-size="22" text-anchor="middle">支払い</text><g class="pl" data-step="1"><rect class="ac" x="222" y="66" width="92" height="12" rx="4"/><rect class="ac" x="236" y="76" width="64" height="54" rx="6"/></g><g class="pl" data-step="2"><rect class="ac" x="786" y="66" width="92" height="12" rx="4"/><rect class="ac" x="800" y="76" width="64" height="54" rx="6"/></g><g class="pl" data-step="3"><rect class="ac" x="1350" y="66" width="92" height="12" rx="4"/><rect class="ac" x="1364" y="76" width="64" height="54" rx="6"/></g>
+      <g class="roof" data-step="3"><g class="roof-in"><polygon class="acs" points="140,58 832,4 1524,58" style="stroke:var(--accent);stroke-width:5;stroke-linejoin:round"/><rect class="ac" x="120" y="52" width="1424" height="16" rx="6"/><text x="832" y="44" font-size="28" text-anchor="middle" style="fill:var(--accent-ink)">店</text></g></g>
+      <path class="crack" data-step="4" d="M1390 80l12 12-14 12 14 12-10 12"/>
+    </svg>
     <div class="cols cols-3">
       <div class="card pillar" data-step="1" style="padding:30px 32px"><span class="ico"><svg class="i"><use href="#i-search"/></svg></span><span class="n">1</span><h3 style="font-size:48px">正しく把握する</h3><p style="font-size:26px">実労働時間の1分単位の記録、外国人の週28時間、特別条項の回数、契約時間、有給の取得状況</p></div>
       <div class="card pillar" data-step="2" style="padding:30px 32px"><span class="ico"><svg class="i"><use href="#i-shield"/></svg></span><span class="n">2</span><h3 style="font-size:48px">基準を守る</h3><p style="font-size:26px">36協定の上限（原則月45時間／特別条項月75時間）、法定の休憩時間</p></div>
@@ -305,17 +421,20 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
       <h2 class="title">シフトは、年間・月間で計画して組む</h2>
       <div class="card" data-step="1">
         <h3><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span>36協定・特別条項の枠を踏まえて、年間と1ヶ月のシフトイメージを持つ</h3>
-        <div class="chain" style="margin-top:10px"><span style="font-size:28px">その場しのぎのシフト</span><i class="grow"></i><span style="font-size:28px">月の途中で管理不能</span><i class="grow"></i><span style="font-size:28px;color:var(--danger)">改ざんへ追い込まれる</span></div>
+        <svg class="ill domino" viewBox="0 0 1400 196" role="img" aria-label="その場しのぎのシフト、月の途中で管理不能、改ざんへ追い込まれる、の3枚のドミノが順に倒れる"><rect class="s2" x="60" y="142" width="1280" height="6" rx="3"/><g class="dom" style="--k:0"><rect class="ac" x="150" y="24" width="50" height="118" rx="8"/><rect class="wt" x="158" y="81" width="34" height="4"/><circle class="wt" cx="175" cy="52" r="6"/><circle class="wt" cx="175" cy="112" r="6"/></g><text x="175" y="182" font-size="28" text-anchor="middle" style="fill:var(--ink)">その場しのぎのシフト</text><g class="dom" style="--k:1"><rect class="ac" x="620" y="24" width="50" height="118" rx="8"/><rect class="wt" x="628" y="81" width="34" height="4"/><circle class="wt" cx="645" cy="52" r="6"/><circle class="wt" cx="645" cy="112" r="6"/></g><text x="645" y="182" font-size="28" text-anchor="middle" style="fill:var(--ink)">月の途中で管理不能</text><g class="dom" style="--k:2"><rect class="dg" x="1090" y="24" width="50" height="118" rx="8"/><rect class="wt" x="1098" y="81" width="34" height="4"/><circle class="wt" cx="1115" cy="52" r="6"/><circle class="wt" cx="1115" cy="112" r="6"/></g><text x="1115" y="182" font-size="28" text-anchor="middle" style="fill:var(--danger)">改ざんへ追い込まれる</text></svg>
         <p class="cap">冒頭の事例が、まさにこの流れでした</p>
       </div>
-      <div class="alert is-info" data-step="2"><svg class="i"><use href="#i-alert"/></svg><p>1ヶ月単位の変形労働時間制では、<b>1ヶ月単位でシフトを提出・確定するのが本来のルール</b>です。現状は1〜2週間単位の提出になっています。予約状況や天候によって、1ヶ月単位のシフトが現実的でない面もありますが、本来はそれがルールです。そのため、リスクをなくすために、<b>1日8時間・週40時間を超えた分は残業代として支払う運用</b>としています。</p></div>
+      <div class="plan2" data-step="2">
+        <div class="card"><svg class="ill cal1" viewBox="0 0 90 90" aria-hidden="true"><rect class="sf bda" x="6" y="8" width="78" height="76" rx="9"/><rect class="ac" x="6" y="8" width="78" height="20" rx="9"/><rect class="ac" x="6" y="20" width="78" height="8"/><rect class="cc" style="--k:0" x="14" y="36" width="10" height="8" rx="2"/><rect class="cc" style="--k:1" x="27" y="36" width="10" height="8" rx="2"/><rect class="cc" style="--k:2" x="40" y="36" width="10" height="8" rx="2"/><rect class="cc" style="--k:3" x="53" y="36" width="10" height="8" rx="2"/><rect class="cc" style="--k:4" x="66" y="36" width="10" height="8" rx="2"/><rect class="cc" style="--k:5" x="14" y="47" width="10" height="8" rx="2"/><rect class="cc" style="--k:6" x="27" y="47" width="10" height="8" rx="2"/><rect class="cc" style="--k:7" x="40" y="47" width="10" height="8" rx="2"/><rect class="cc" style="--k:8" x="53" y="47" width="10" height="8" rx="2"/><rect class="cc" style="--k:9" x="66" y="47" width="10" height="8" rx="2"/><rect class="cc" style="--k:10" x="14" y="58" width="10" height="8" rx="2"/><rect class="cc" style="--k:11" x="27" y="58" width="10" height="8" rx="2"/><rect class="cc" style="--k:12" x="40" y="58" width="10" height="8" rx="2"/><rect class="cc" style="--k:13" x="53" y="58" width="10" height="8" rx="2"/><rect class="cc" style="--k:14" x="66" y="58" width="10" height="8" rx="2"/><rect class="cc" style="--k:15" x="14" y="69" width="10" height="8" rx="2"/><rect class="cc" style="--k:16" x="27" y="69" width="10" height="8" rx="2"/><rect class="cc" style="--k:17" x="40" y="69" width="10" height="8" rx="2"/><rect class="cc" style="--k:18" x="53" y="69" width="10" height="8" rx="2"/><rect class="cc" style="--k:19" x="66" y="69" width="10" height="8" rx="2"/></svg><div><p class="cap">本来のルール</p><h3>1ヶ月分のシフトを、先に確定する</h3></div></div>
+        <div class="card"><span class="ico"><svg class="i"><use href="#i-yen"/></svg></span><div><p class="cap">いまの運用</p><h3>1日8時間・週40時間を超えた分は、残業代を支払う</h3></div></div>
+      </div>
     </div>
     <div class="phase" data-step="3" style="top:200px">
       <h2 class="title">雇用契約と、入社前の手続き</h2>
       <div class="cols cols-3" style="flex:1">
-        <div class="card" data-step="3"><h3><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span>アルバイト契約</h3><ul class="points plain"><li><div>「週40時間以内・1日8時間以内」で記載</div></li><li><div>「週2日・30時間」のような契約は違法</div></li><li><div>契約日数を大幅に下回るシフトは、休業補償（平均賃金の60%以上）のリスク</div></li></ul></div>
-        <div class="card" data-step="4"><h3><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span>入社手続き</h3><ul class="points plain"><li><div>初出勤日までに<b>ガルフネット登録</b>と<b>SmartHR</b>を完了</div></li><li><div>未登録での労働は禁止</div></li></ul></div>
-        <div class="card is-accent" data-step="5"><h3><span class="ico"><svg class="i"><use href="#i-search"/></svg></span>外国人採用の2段階確認</h3>
+        <div class="card" data-step="3"><h3><span class="ico"><svg class="i"><use href="#i-doc"/></svg></span>アルバイト契約</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="契約書に「週40時間・日8時間以内」のハンコ"><rect class="sf bd" x="76" y="4" width="148" height="122" rx="8"/><path class="ln" d="M96 26h108M96 42h108M96 108h60" style="stroke:var(--line);stroke-width:5"/><g class="stamp-pop"><g transform="rotate(-8 150 76)"><rect class="bdd" x="58" y="52" width="184" height="48" rx="10" style="fill:#fff"/><text class="dg" x="150" y="85" font-size="23" text-anchor="middle">週40h・日8h以内</text></g></g></svg><ul class="points plain"><li><div>「週2日・30時間」のような契約は違法</div></li><li><div>契約より大幅に少ないシフトは、休業補償のリスク</div></li></ul></div>
+        <div class="card" data-step="4"><h3><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span>入社手続き</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="初出勤日までに、ガルフネットとSmartHRにチェック"><rect class="sf bd" x="6" y="30" width="112" height="96" rx="8"/><rect class="ac" x="6" y="30" width="112" height="22" rx="8"/><rect class="ac" x="6" y="44" width="112" height="8"/><text class="ac" x="62" y="98" font-size="20" text-anchor="middle">初出勤日</text><path class="ln" d="M96 4v46"/><polygon class="dg" points="98,6 132,16 98,26"/><rect class="sf bd" x="140" y="30" width="32" height="32" rx="6"/><path class="chk" style="--k:0" d="M147 46l7 8 13-16"/><text x="182" y="55" font-size="22" style="fill:var(--ink)">ガルフネット</text><rect class="sf bd" x="140" y="80" width="32" height="32" rx="6"/><path class="chk" style="--k:1" d="M147 96l7 8 13-16"/><text x="182" y="105" font-size="22" style="fill:var(--ink)">SmartHR</text></svg><ul class="points plain"><li><div>未登録のまま働かせない</div></li></ul></div>
+        <div class="card is-accent" data-step="5"><h3><span class="ico"><svg class="i"><use href="#i-search"/></svg></span>外国人採用の2段階確認</h3><svg class="ill p2-ill" viewBox="0 0 300 130" role="img" aria-label="在留カードの表と裏を確認し、LRに確認してOK"><g class="flip-f"><rect class="sf bda" x="6" y="24" width="120" height="80" rx="9"/><rect class="acs" x="16" y="36" width="30" height="38" rx="3"/><text x="88" y="54" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留資格</text><text x="88" y="78" font-size="15" text-anchor="middle" style="fill:var(--ink)">在留期間</text></g><g class="flip-b"><rect class="acs bda" x="6" y="24" width="120" height="80" rx="9"/><text x="66" y="62" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">資格外</text><text x="66" y="82" font-size="15" text-anchor="middle" style="fill:var(--accent-ink)">活動許可</text></g><path class="ln" d="M136 64h34m-10-10 10 10-10 10"/><circle class="ac" cx="204" cy="64" r="26"/><text class="wt" x="204" y="72" font-size="22" text-anchor="middle">LR</text><g class="stamp-pop" style="--sd:1.8s"><circle class="bdo" cx="268" cy="64" r="25" style="fill:#fff"/><text class="okf" x="268" y="72" font-size="21" text-anchor="middle">OK</text></g></svg>
           <ol class="points plain"><li><div>面接時に<b>在留カードの現物</b>を確認。他社とのダブルワークも確認</div></li><li><div>内定を伝える前に、パスポート・ビザを添えて<b>LR部へ確認</b></div></li><li><div>LR部の確認を受けて、初めて内定を伝える</div></li></ol></div>
       </div>
     </div>
@@ -396,7 +515,7 @@ A、36協定の特別条項を従業員と結んでいるから。B、繁忙期�
           </div>
           <p class="cap" data-step="5">シフトを組む段階で、余裕を持った休憩を設定しておく</p>
         </div>
-        <div class="card" data-step="6" style="flex:1"><h3><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span>有給休暇</h3><p>年10日以上付与される全スタッフに、<b class="hl">年5日の取得</b>が義務</p><div class="alert" style="padding:16px 20px;font-size:26px"><svg class="i"><use href="#i-alert"/></svg><p>台風休業などへの勝手な充当は違法。<b>必ず本人の意思を確認</b><small style="display:block;font-size:22px">有給は、公休8日を取得したうえで</small></p></div><p class="cap" style="font-size:22px;margin-top:0">アルバイトを<b>シフト確定後に会社都合で休ませる＝休業補償の対象</b>（交通機関の停止・外出自粛の呼びかけ時は除く）。<b>一人ひとりに確認してから休ませる</b></p></div>
+        <div class="card" data-step="6" style="flex:1"><h3><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span>有給休暇</h3><svg class="ill yr" viewBox="0 0 480 58" role="img" aria-label="1年のうち5日に丸がつく"><rect class="s2" x="3" y="12" width="34" height="34" rx="6"/><text class="ink" x="20" y="35" font-size="15" text-anchor="middle">4</text><rect class="s2" x="43" y="12" width="34" height="34" rx="6"/><text class="ink" x="60" y="35" font-size="15" text-anchor="middle">5</text><rect class="s2" x="83" y="12" width="34" height="34" rx="6"/><text class="ink" x="100" y="35" font-size="15" text-anchor="middle">6</text><rect class="s2" x="123" y="12" width="34" height="34" rx="6"/><text class="ink" x="140" y="35" font-size="15" text-anchor="middle">7</text><rect class="s2" x="163" y="12" width="34" height="34" rx="6"/><text class="ink" x="180" y="35" font-size="15" text-anchor="middle">8</text><rect class="s2" x="203" y="12" width="34" height="34" rx="6"/><text class="ink" x="220" y="35" font-size="15" text-anchor="middle">9</text><rect class="s2" x="243" y="12" width="34" height="34" rx="6"/><text class="ink" x="260" y="35" font-size="15" text-anchor="middle">10</text><rect class="s2" x="283" y="12" width="34" height="34" rx="6"/><text class="ink" x="300" y="35" font-size="15" text-anchor="middle">11</text><rect class="s2" x="323" y="12" width="34" height="34" rx="6"/><text class="ink" x="340" y="35" font-size="15" text-anchor="middle">12</text><rect class="s2" x="363" y="12" width="34" height="34" rx="6"/><text class="ink" x="380" y="35" font-size="15" text-anchor="middle">1</text><rect class="s2" x="403" y="12" width="34" height="34" rx="6"/><text class="ink" x="420" y="35" font-size="15" text-anchor="middle">2</text><rect class="s2" x="443" y="12" width="34" height="34" rx="6"/><text class="ink" x="460" y="35" font-size="15" text-anchor="middle">3</text><circle class="yc" style="--k:0" cx="60" cy="29" r="14"/><circle class="yc" style="--k:1" cx="140" cy="29" r="14"/><circle class="yc" style="--k:2" cx="260" cy="29" r="14"/><circle class="yc" style="--k:3" cx="340" cy="29" r="14"/><circle class="yc" style="--k:4" cx="460" cy="29" r="14"/></svg><p>年10日以上付与される全スタッフに、<b class="hl">年5日の取得</b>が義務</p><div class="alert" style="padding:16px 20px;font-size:26px;align-items:center"><svg class="ill leave-ng" viewBox="0 0 120 72" role="img" aria-label="台風の日に、カレンダーへ有給と書かない"><path class="ln" d="M24 14a20 20 0 1 1-18 13M24 58a20 20 0 1 1 18-13"/><circle class="ink" cx="24" cy="36" r="6"/><rect class="sf bd" x="56" y="16" width="46" height="46" rx="6" style="stroke-width:3"/><rect class="dg" x="56" y="16" width="46" height="12" rx="4"/><text class="ink" x="79" y="52" font-size="14" text-anchor="middle">有給</text><path class="acs bd" d="M92 4l16 16-24 24-9 3 3-9z" style="stroke-width:3"/><g class="stamp-pop" style="--sd:.8s"><circle class="dg" cx="104" cy="44" r="13"/><path d="M98 38l12 12M110 38l-12 12" style="stroke:#fff;stroke-width:4;stroke-linecap:round"/></g></svg><p>台風休業などへの勝手な充当は違法。<b>必ず本人の意思を確認</b><small style="display:block;font-size:22px">有給は、公休8日を取得したうえで</small></p></div><p class="cap" style="font-size:22px;margin-top:0"><b>シフト確定後に会社都合で休ませる＝休業補償の対象</b><br>一人ひとりに確認してから休ませる</p></div>
       </div>
     </div>
     <aside class="notes">次に、キープ。日々の労働時間や休憩を管理・維持する段階です。
@@ -439,8 +558,8 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
       <h2 class="title">適正に打刻し、期日までに確定する</h2>
       <div class="card" data-step="1"><h3><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span>日々の打刻確認（1分単位）</h3><p>実労働時間を正確に打刻しているかを、毎日確認する。<b class="hl">退勤打刻後の残作業・出勤前の作業は、絶対にさせない</b></p></div>
       <div class="dates" data-step="2">
-        <div class="card"><span class="day">1日<small>9:00</small></span><div><h3 style="font-size:32px">月次勤怠（ガルフネット）の締め切り</h3><p class="cap">毎月1日の午前9時まで（修正は<b>本人の合意を得たうえで</b>）</p></div></div>
-        <div class="card"><span class="day">6日</span><div><h3 style="font-size:32px">タイムカードの全員承認</h3><p class="cap">毎月6日まで（「店長に伝えていた」等の漏れを防ぐ）</p></div></div>
+        <div class="card"><span class="day">1日<small>9:00</small></span><svg class="ill alarm-clock" viewBox="0 0 80 80" role="img" aria-label="9時を指す目覚まし時計"><circle class="ac" cx="17" cy="16" r="10"/><circle class="ac" cx="63" cy="16" r="10"/><circle class="sf" cx="40" cy="44" r="28" style="stroke:var(--accent);stroke-width:5"/><path class="ln" d="M40 44H23M40 44V24M22 72l6-6M58 72l-6-6" style="stroke-width:5"/><circle class="ink" cx="40" cy="44" r="4"/></svg><div><h3 style="font-size:32px">月次勤怠（ガルフネット）の締め切り</h3><p class="cap">毎月1日の午前9時まで（修正は<b>本人の合意を得たうえで</b>）</p></div></div>
+        <div class="card"><span class="day">6日</span><svg class="ill" viewBox="0 0 80 80" role="img" aria-label="承認のハンコ"><g class="stamp-pop"><circle class="bdd" cx="40" cy="40" r="31" style="fill:#fff"/><path class="bdd" d="M24 41l11 12 22-25" style="stroke-width:7;stroke-linecap:round;stroke-linejoin:round"/></g></svg><div><h3 style="font-size:32px">タイムカードの全員承認</h3><p class="cap">毎月6日まで（「店長に伝えていた」等の漏れを防ぐ）</p></div></div>
       </div>
     </div>
     <div class="phase" data-step="3" style="top:200px">
@@ -479,11 +598,11 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
     <h2 class="title" data-in style="--d:1">絶対にやってはいけない、5つのこと</h2>
     <div class="row" style="gap:32px;flex:1;align-items:flex-start">
       <ul class="xlist" style="flex:1;gap:10px">
-        <li data-step="1" class="slide-in"><div><b>打刻データの恣意的な手修正</b><small>残業隠しや推測での書き換えは「データの改ざん」</small></div></li>
-        <li data-step="2" class="slide-in"><div><b>外国人スタッフの「週28時間」超過</b><small>どこを切り取っても7日間で28時間以内。ダブルワークも合算</small></div></li>
-        <li data-step="3" class="slide-in"><div><b>スポットワークの店舗都合キャンセル</b><small>マッチング成立後は、休業補償（平均賃金の60%以上）</small><span class="poll" data-q="Q4" style="font-size:22px;margin-top:6px">確認書を全員からもらえていない <b contenteditable="true">◯</b>%</span></div></li>
-        <li data-step="4" class="slide-in"><div><b>本人の同意なき有給の充当</b><small>店都合の休業や欠勤への勝手な有給処理は違法</small></div></li>
-        <li data-step="5" class="slide-in"><div><b>変形労働時間制の思い込み</b><small>現在は「1日8時間・週40時間」超を残業代として支払う運用</small></div></li>
+        <li data-step="1" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="10" y="4" width="34" height="50" rx="4" style="stroke-width:3"/><path class="ln" d="M17 16h20M17 26h20M17 36h14" style="stroke-width:3"/><g transform="rotate(-35 46 46)"><rect class="dgs" x="34" y="38" width="26" height="14" rx="3" style="stroke:var(--danger);stroke-width:3"/></g></svg><span class="x-stamp">×</span></span><div><b>打刻データの恣意的な手修正</b><small>残業隠しや推測での書き換えは「データの改ざん」</small></div></li>
+        <li data-step="2" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="acs bda" x="4" y="14" width="56" height="38" rx="5" style="stroke-width:3"/><rect class="sf" x="10" y="21" width="14" height="20" rx="2"/><path d="M30 25h22M30 33h22M30 41h14" style="stroke:var(--accent);stroke-width:3;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>外国人スタッフの「週28時間」超過</b><small>どこを切り取っても7日間で28時間以内。ダブルワークも合算</small></div></li>
+        <li data-step="3" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="18" y="4" width="28" height="56" rx="6" style="stroke-width:3"/><rect class="acs" x="22" y="12" width="20" height="36" rx="2"/><circle class="ink" cx="32" cy="54" r="2.5"/></svg><span class="x-stamp">×</span></span><div><b>スポットワークの店舗都合キャンセル</b><small>マッチング成立後は、休業補償（平均賃金の60%以上）</small><span class="poll" data-q="Q4" style="font-size:22px;margin-top:6px">確認書を全員からもらえていない <b contenteditable="true">◯</b>%</span></div></li>
+        <li data-step="4" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><path d="M16 32h6M29 32h6M42 32h6M16 44h6M29 44h6M42 44h6" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>本人の同意なき有給の充当</b><small>店都合の休業や欠勤への勝手な有給処理は違法</small></div></li>
+        <li data-step="5" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><text class="ac" x="32" y="51" font-size="26" text-anchor="middle">？</text></svg><span class="x-stamp">×</span></span><div><b>変形労働時間制の思い込み</b><small>現在は「1日8時間・週40時間」超を残業代として支払う運用</small></div></li>
       </ul>
       <div class="win" id="win" data-step="2" style="width:720px">
         <p style="display:flex;align-items:center;gap:12px;font-size:28px;font-weight:900">任意の7日間を切り取る<span class="ex-tag">例</span></p>
@@ -516,11 +635,16 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
       </ol>
       <div class="evid" data-step="2" style="width:640px">
         <p style="display:flex;align-items:center;gap:12px;font-size:26px;font-weight:900">ある日の記録を照らし合わせると<span class="ex-tag">例</span></p>
-        <div class="row2 tc2"><span>タイムカードの退勤</span><b>20:40</b></div>
+        <div class="ev-rows">
+        <svg class="ill ev-lens" viewBox="0 0 52 52" aria-hidden="true"><circle cx="21" cy="21" r="15" style="fill:rgba(255,255,255,.35);stroke:var(--accent-ink);stroke-width:5"/><path d="M32 32l14 14" style="stroke:var(--accent-ink);stroke-width:7;stroke-linecap:round"/></svg>
+        <div class="row2 tc2"><span>タイムカードの退勤</span><b>20:40</b><em class="ev-stamp">食い違い</em></div>
+        <div class="ev-real"><i class="ev-line"></i><span class="ev-tag">23時台で一致</span>
         <div class="row2 real"><span>POSレジの精算ログ</span><b>23:12</b></div>
         <div class="row2 real"><span>防犯カメラの退店</span><b>23:35</b></div>
         <div class="row2 real"><span>LINEの業務指示</span><b>23:38</b></div>
         <div class="row2 real"><span>メールの送信</span><b>23:41</b></div>
+        </div>
+        </div>
       </div>
     </div>
     <div class="alert" data-step="5"><svg class="i"><use href="#i-alert"/></svg><p><b>独断の対応・自己判断での回答は絶対禁止。</b>その場での交渉や過去データの修正は、悪質性を跳ね上げます。直ちに本部（LR・法務）へ報告してください。</p></div>
@@ -540,11 +664,11 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
     <div class="eyebrow" data-in>それでも起きたら：事後対応</div>
     <h2 class="title" data-in style="--d:1">是正勧告が入った後</h2>
     <div class="cols cols-2">
-      <div class="card" data-step="1"><span class="badge">1</span><h3>是正勧告への対応と「是正報告書」</h3><p>期限内に確実に改善し、労基署へ提出する。形式ではなく、運用の根本から改善する</p></div>
-      <div class="card" data-step="2"><span class="badge">2</span><h3>過去データの全数調査と精算</h3><p>在籍者だけでなく<b>退職者も含めて</b>、過去の全データを調査し、未払い賃金を精算する</p></div>
+      <div class="card pi" data-step="1"><span class="badge">1</span><svg class="ill post-ill" viewBox="0 0 170 120" role="img" aria-label="書類に是正報告書のハンコ"><rect class="sf bd" x="34" y="4" width="96" height="112" rx="8" style="stroke-width:3"/><path d="M48 22h68M48 36h68M48 50h68M48 96h40" style="stroke:var(--line);stroke-width:5;stroke-linecap:round"/><g class="stamp-pop"><g transform="rotate(-10 84 74)"><rect class="bdd" x="26" y="56" width="116" height="36" rx="8" style="fill:#fff;stroke-width:4"/><text class="dg" x="84" y="81" font-size="18" text-anchor="middle">是正報告書</text></g></g></svg><h3>是正勧告への対応と「是正報告書」</h3><p>期限内に確実に改善し、労基署へ提出する。形式ではなく、運用の根本から改善する</p></div>
+      <div class="card pi" data-step="2"><span class="badge">2</span><svg class="ill post-ill" viewBox="0 0 170 120" role="img" aria-label="1年目から3年目のファイルの山と、退職者"><g class="file3" style="--k:0"><rect class="acs" x="8" y="86" width="100" height="26" rx="5" style="stroke:var(--accent);stroke-width:3"/><text x="58" y="105" font-size="16" text-anchor="middle" style="fill:var(--accent-ink)">1年目</text></g><g class="file3" style="--k:1"><rect class="acs" x="8" y="56" width="100" height="26" rx="5" style="stroke:var(--accent);stroke-width:3"/><text x="58" y="75" font-size="16" text-anchor="middle" style="fill:var(--accent-ink)">2年目</text></g><g class="file3" style="--k:2"><rect class="ac" x="8" y="26" width="100" height="26" rx="5" style="stroke:var(--accent);stroke-width:3"/><text x="58" y="45" font-size="16" text-anchor="middle" style="fill:#fff">3年目</text></g><g class="ghost" style="fill:none;stroke:var(--ink-2);stroke-width:3;stroke-dasharray:5 5"><circle cx="142" cy="44" r="12"/><path d="M122 112v-22a20 20 0 0 1 40 0v22"/></g></svg><h3>過去データの全数調査と精算</h3><p>在籍者だけでなく<b>退職者も含めて</b>、過去の全データを調査し、未払い賃金を精算する</p></div>
     </div>
     <div class="card is-accent" data-step="3"><span class="badge">3</span><h3>組織的な報告フローを徹底する</h3>
-      <div class="chain"><span>担当役員</span><i class="grow"></i><span>代表</span><i class="grow"></i><span>総務人事部</span></div>
+      <div class="chain mf"><svg class="ill mail-flow" viewBox="0 0 46 34" aria-hidden="true"><rect class="sf" x="2" y="2" width="42" height="30" rx="4" style="stroke:var(--accent);stroke-width:3"/><path d="M4 5l19 15L42 5" style="fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:round"/></svg><span>担当役員</span><i class="grow"></i><span>代表</span><i class="grow"></i><span>総務人事部</span></div>
       <p class="cap">現場で抱え込む・隠蔽する行為は、被害を決定的に拡大させる</p></div>
     <aside class="notes">労基署からの是正勧告が入った後の対応です。
 ［クリック］一つ目、是正勧告への対応と「是正報告書」の提出。指摘された違法事項や管理不備について、期限内に確実に改善を実行し、労基署へ「是正報告書」を提出します。形式的な報告ではなく、現場での運用の根底からの改善が求められます。
