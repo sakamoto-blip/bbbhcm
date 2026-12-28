@@ -327,6 +327,8 @@
 #cut-slide .cut-c h3 { font-size: 30px; line-height: 1.4; text-wrap: pretty; }
 #cut-slide .cut-c p { font-size: 24px; color: var(--ink-2); text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) { .on .cut-tbl > li:not(.hd) { animation: none; opacity: 1; transform: none; } }
+.slide[data-ref]::after { content: "参照：" attr(data-ref); position: absolute; top: 44px; right: 128px; font-size: 22px; font-weight: 700; color: var(--ink-2); }
+.drill { font-size: 27px; } .drill .dr { display: inline-block; white-space: nowrap; padding: 6px 16px; border-radius: 10px; font-weight: 900; } .drill .dr.ng { background: var(--danger-soft); color: var(--danger); } .drill .dr.warn { background: var(--accent-soft); color: var(--accent-ink); } .drill-timer { flex: none; height: auto; }
 /* 開始前のお願い（キックオフと共通） */
 .k-pre { gap: 22px; padding-top: 70px; padding-bottom: 130px; }
 .k-pre-hd { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
@@ -402,11 +404,11 @@ html.op-on .d-footer, html.op-on .d-progress { visibility: hidden; }
   <section class="slide glow cover" data-ticks data-min="2" data-no-footer>
     <div class="chapter" data-in style="--d:0">第3章</div>
     <h1 data-in style="--d:1">労務管理</h1>
-    <p class="sub" data-in style="--d:2">正しく把握、<br>正しく記録</p>
+    <p class="sub" data-in style="--d:2">ルールを知り、自店を把握する。<br>それが責任者の責任</p>
     <aside class="notes">本日はお集まりいただきありがとうございます。第3章、労務管理です。
 店舗責任者である皆さんには、2つの役割があります。1つは従業員の雇用と生活を守る役割、もう1つは労働法を守る役割です。
 労働基準監督署の立ち入り調査で重大な違法行為が発覚した場合、単なる指導や是正勧告では終わりません。書類送検や、企業名の公表に直結します。
-今日はその前提で、話を進めていきます。</aside>
+今日お伝えしたいことは、一つです。ルールを知り、自店を把握する。それが、責任者の責任です。</aside>
   </section>
 
   <!-- 02 まず、お答えください -->
@@ -490,7 +492,8 @@ html.op-on .d-footer, html.op-on .d-progress { visibility: hidden; }
 ［クリック］さらに実際の退勤時間よりも数時間早く退勤したかのようにデータを手修正して、
 ［クリック］上限の75時間以内に収まるよう辻褄を合わせたのです。
 ［クリック］本部が本人と他のスタッフにヒアリング調査を行ったところ、この改ざんが発覚し、他のスタッフのデータも同様に書き換えられていたことが判明しました。
-［クリック］最終的に会社は3年間遡り、数百万円の未払い賃金を支払いました。そして何より、スタッフとの信頼関係は完全に崩壊し、一斉に多数の退職者を出す事態となりました。</aside>
+［クリック］最終的に会社は3年間遡り、数百万円の未払い賃金を支払いました。そして何より、スタッフとの信頼関係は完全に崩壊し、一斉に多数の退職者を出す事態となりました。
+改ざんは、当然NGです。今日お話しするのは、その手前。ここまで追い込まれないための話です。</aside>
   </section>
 
   <!-- クイズ① -->
@@ -532,7 +535,8 @@ A、正しく把握する・基準を守る・正しく支払う。B、残業を
 ［クリック］二つ目、基準を守る。36協定の上限、そして法定の休憩時間を確実に守ります。
 ［クリック］三つ目、正しく支払う。働いた時間に対する賃金を、1分単位で正しく支払います。
 ［クリック］この3つのうち、1つでも崩れれば違法状態となり、巨額のリスクが発生します。
-この3原則を現場で機能させるための具体的な行動が、これからお話しするプラン・キープ・アクトです。</aside>
+この3原則を、現場の行動にしたのが、プラン・キープ・アクトです。プランで、正しく把握する。キープで、基準を守る。アクトで、記録を確定して、正しく支払う。この順番で見ていきます。
+その前に、守れなかったとき、何を失うのかを見ておきましょう。</aside>
   </section>
 
   <!-- 06 何を失うか -->
@@ -562,7 +566,7 @@ A、正しく把握する・基準を守る・正しく支払う。B、残業を
         <li data-n="1"><h3>勤怠管理の怠慢</h3><p>複数の店舗で繰り返し、役員報酬の減額（5〜30%・1〜3ヶ月）</p></li>
         <li data-n="2"><h3>直近：労務・店舗管理の怠慢</h3><p>代表取締役・常務取締役全員の報酬減額（10%・3ヶ月）</p></li>
       </ul>
-      <div class="alert" data-step="6"><svg class="i"><use href="#i-alert"/></svg><p>現場の勤怠管理の緩みが、最終的に<b>経営層の責任として跳ね返ってくる。</b></p></div>
+      <div class="alert" data-step="6"><svg class="i"><use href="#i-alert"/></svg><p>現場の勤怠管理の緩みは、経営層の責任にもなる。でも、<b>知って、把握していれば、防げます。</b></p></div>
     </div>
     <aside class="notes">では、不適切な勤怠管理があった場合、何を失うのか。
 ［クリック］まず会社です。打刻漏れの放置や恣意的な手修正が「データの改ざん」とみなされた場合、最長3年間に遡って、全スタッフを対象に割増賃金等を全額支払う必要があります。1名の訴えから全スタッフへ波及し、数千万円から億単位の民事債務が発生します。
@@ -573,21 +577,22 @@ A、正しく把握する・基準を守る・正しく支払う。B、残業を
 ［クリック］そして、これは他社の話ではありません。
 勤怠管理の怠慢は、複数の店舗で繰り返し処分対象になっています。役員報酬の減額、5〜30%を1〜3ヶ月という形で、店舗の管理不備が経営陣の処分に直結しています。
 そして直近では、労務管理と店舗管理の怠慢を理由に、代表取締役・常務取締役全員の報酬減額、10%を3ヶ月という重い処分が下されました。
-［クリック］現場の勤怠管理の緩みが、最終的に経営層の責任として跳ね返ってくる。これが現実です。</aside>
+［クリック］現場の勤怠管理の緩みが、最終的に経営層の責任として跳ね返ってくる。これが現実です。
+でも、知って、把握していれば、防げます。ここからは、その方法です。</aside>
   </section>
 
   <!-- クイズ② -->
   <section class="slide" data-min="1">
     <div class="quiz">
       <div class="qz-top" data-in><span class="qz-no">クイズ ②</span><span class="qz-how">Zoomの投票で回答</span><span class="qz-timer" data-until="1"><small class="hint" data-until="0">クリックでスタート</small><span class="go" data-step="1" style="--qt:30s"><span class="bar"><i></i></span><b data-countdown="30" data-fmt="mmss">0:30</b><em class="up">時間です</em></span></span></div>
-      <h2 class="qz-q" data-in style="--d:1">外国人スタッフを採用する際に、法律上必ず確認しなければならないものは？</h2>
-      <div class="qz-opts"><div class="opt ok"><span class="k">A</span><span>在留カード（在留資格・資格外活動許可の有無）</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">B</span><span>本人の自己申告のみで足りる</span></div><div class="opt"><span class="k">C</span><span>日本語能力試験の合格証明書</span></div></div>
+      <h2 class="qz-q" data-in style="--d:1">外国人の応募者と面接します。必ず確認するものは？</h2>
+      <div class="qz-opts"><div class="opt ok"><span class="k">A</span><span>在留カードの現物（在留資格・資格外活動許可の有無）</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">B</span><span>在留カードの写真（現物は、入社日に確認する）</span></div><div class="opt"><span class="k">C</span><span>前の勤務先の給与明細（働けていた証拠になる）</span></div></div>
       <i class="reveal" data-step="2"></i>
       <div class="qz-after" data-step="2"><p>このあと、詳しく見ていきます</p></div>
       <span class="qz-mark" aria-hidden="true">?</span>
     </div>
-    <aside class="notes">ここで一問、お聞きします。外国人スタッフを採用する際に、法律上必ず確認しなければならないものは、どれでしょうか。
-A、在留カード（在留資格・資格外活動許可の有無）。B、本人の自己申告のみで足りる。C、日本語能力試験の合格証明書。
+    <aside class="notes">ここで一問、お聞きします。外国人の応募者と面接します。必ず確認するものは、どれでしょうか。
+A、在留カードの現物。在留資格と、資格外活動許可の有無を見ます。B、在留カードの写真。現物は、入社日に確認する。C、前の勤務先の給与明細。働けていた証拠になる。
 （進行役：Zoomの投票を起動）
 ［クリック］（30秒のカウントダウンが始まる。0:00で「時間です」と表示）
 （投票を締め切り、結果を共有）
@@ -595,8 +600,8 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 07 プラン -->
-  <section class="slide" data-min="3">
-    <div class="tracker" data-in><span class="on">P</span><em></em><span>K</span><em></em><span>A</span><b>プラン（計画）</b></div>
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="3">
+    <div class="tracker" data-in><span class="on">P</span><em></em><span>K</span><em></em><span>A</span><b>プラン（計画）＝正しく把握する</b></div>
     <div class="phase" data-until="2" style="top:200px">
       <h2 class="title">シフトは、年間・月間で計画して組む</h2>
       <div class="card" data-step="1">
@@ -630,7 +635,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 採用前後① -->
-  <section class="slide" data-min="2" id="hire1-slide" style="gap:22px">
+  <section class="slide" data-ref="ガイドブック03-3 求人・採用ルール" data-min="2" id="hire1-slide" style="gap:22px">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ①</div>
     <h2 class="title" data-in style="--d:1">面接〜内定：口約束にしない</h2>
     <div class="cols cols-2" style="flex:1">
@@ -645,7 +650,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 採用前後：健康チェックシート -->
-  <section class="slide" data-min="2" id="hcs-slide">
+  <section class="slide" data-ref="ガイドブック03-3 求人・採用ルール" data-min="2" id="hcs-slide">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接で</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">健康チェックシート：合否ではなく「配慮」を確認する</h2>
     <div class="phase" data-step="1" data-until="1">
@@ -680,7 +685,7 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
   </section>
 
   <!-- 採用前後：面接で必ず伝える -->
-  <section class="slide" data-min="3" id="tell-slide">
+  <section class="slide" data-ref="ガイドブック03-3 求人・採用ルール" data-min="2" id="tell-slide">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ｜面接で</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">面接で必ず伝える：契約・時間・給与</h2>
     <div class="phase" data-step="1" data-until="1">
@@ -688,14 +693,12 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
       <ol class="tell-list">
         <li style="--k:0"><span class="n">1</span><div><b>入社時点は、2ヶ月の有期雇用契約から</b><span class="hc-sub">（必ず口頭で。3ヶ月目から正社員も可能）</span></div></li>
         <li style="--k:1"><span class="n">2</span><div><b>2ヶ月は「お互いのお見合い期間」</b></div></li>
-        <li style="--k:2"><span class="n">3</span><div><b>契約期間中の待遇を明確に</b>
-          <div class="cols cols-2 tell-box"><div class="card is-soft"><p class="cap">契約期間中から</p><p>社会保険・交通費・住宅手当など</p></div><div class="card"><p class="cap">正社員転換後から</p><p>インセンティブ・研修制度など</p></div></div></div></li>
       </ol>
     </div>
     <div class="phase" data-step="2" data-until="2">
       <h3 class="h2-sub">労働時間・残業</h3>
       <ol class="tell-list">
-        <li style="--k:0"><span class="n">1</span><div><b>シフトにより労働時間が変動</b><span class="hc-sub">（1ヶ月単位の変形労働時間制。5時間の日も、10時間の日も）</span></div></li>
+        <li style="--k:0"><span class="n">1</span><div><b>シフトにより労働時間が変動</b><span class="hc-sub">（5時間の日も、10時間の日も。シフトは1〜2週間ごとに決める）</span></div></li>
         <li style="--k:1"><span class="n">2</span><div><b>残業代は、法定どおり支給</b><span class="hc-sub">（1日8時間・週40時間を超えた分）</span></div></li>
         <li style="--k:2"><span class="n">3</span><div><b>36協定の特別条項を使う月がある</b><span class="hc-sub">（月45時間超・最大年6回）</span></div></li>
       </ol>
@@ -709,25 +712,24 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
         <svg class="ill ot-arw" viewBox="0 0 60 60" aria-hidden="true"><path class="ln" d="M6 30h44m-14-14 14 14-14 14" style="stroke:var(--accent);stroke-width:6"/></svg>
         <div class="card"><span class="tag-b sub">次に伝える</span><h3>残業がなくても、支払われます</h3><p class="hc-sub">残業が少ない月も支給 → 毎月の手取りが安定</p></div>
       </div>
-      <p class="cap">「見込み残業時間」は、その時間働いてください、という意味ではない（36協定で働けない）</p>
+      <p class="cap">残業代や深夜手当に充てるお金。発生しない月も支払う。36協定・特別条項の時間を超える勤務は、させない</p>
       <div class="alert is-ok"><svg class="i"><use href="#i-check"/></svg><div><b>順番が大事。</b>先に「超えた分は別に支払う」で、不安を取り除く</div></div>
     </div>
     <aside class="notes">いま、当社は「正社員」として募集しています。だからこそ、面接で実態を丁寧に伝えることが、信頼関係の出発点になります。Indeedの求人の書き方のルールも厳しくなっています。入社してから「聞いていない」とならないよう、伝える中身をそろえます。
 ［クリック］一つ目、雇用契約です。入社時点は、2ヶ月の有期雇用契約からスタートします。正社員前提の採用ですが、入社初日は契約社員から。これを必ず口頭で伝えてください。通常は、そのあと6ヶ月の有期雇用契約を経て正社員になりますが、3ヶ月目から正社員での雇用も可能です。
 そして、この2ヶ月は「お互いのお見合い期間」です。候補者も、会社も、お互いを見極める期間。この背景とセットで伝えると、納得感が生まれます。
-契約期間中の待遇も、はっきり伝えます。社会保険、交通費、住宅手当などは、契約期間中から。インセンティブや研修制度などは、正社員になってから。ここを正直に伝えてください。
-［クリック］二つ目、労働時間と残業です。1ヶ月単位の変形労働時間制なので、シフトによって労働時間が変わります。5時間の日もあれば、10時間の日もあります。
-残業代は、法律どおり支給します。1日8時間、週40時間を超えた分です。
+［クリック］二つ目、労働時間と残業です。シフトによって、労働時間が変わります。5時間の日もあれば、10時間の日もあります。シフトは、1〜2週間ごとに決めています。
+残業代は、法律どおり支給します。通常の契約と同じルールで、1日8時間、週40時間を超えた分です。
 そして、繁忙期などには、36協定の特別条項を使って、月45時間を超える残業が発生する月があります。最大で年6回です。
 シフトの変動と残業の実態を、隠さず正直に伝えてください。
 ［クリック］三つ目、見込み残業代です。候補者から、一番質問が多いところです。2つを必ずセットで、この順番で伝えてください。
 先に、「超えた分は、別に支払います」。見込み残業時間を超えて働いた分は、別に残業代を支給します。見込み残業代に含まれているから、上限なく働かせる、ということは一切ありません。先にこれを伝えて、不安をまず取り除きます。
 次に、「残業がなくても、支払われます」。残業が少ない月でも、見込み残業代は支給されます。毎月の手取りが安定するので、生活の安定につながります。
-しくみも、正しく説明できるようにしておいてください。当社の給与は、今、「基本給」と「職務給」で構成されていて、職務給を、見込み残業代として充当しています。所定の残業代や深夜手当などが、ここに充当されます。求人に書いてある「見込み残業時間」は、その時間働いてください、という意味ではありません。そもそも、36協定があるので、その時間は働けません。</aside>
+見込み残業代は、残業代はもちろん、深夜手当などが発生したときにも充てられます。発生しない月でも、支払います。そして、36協定と特別条項で決められた時間を超える勤務をさせることは、ありません。ここまで伝えてください。くわしくは、ガイドブックの「求人・採用ルール」にあります。</aside>
   </section>
 
   <!-- 採用前後② -->
-  <section class="slide" data-min="3" id="hire2-slide">
+  <section class="slide" data-ref="ガイドブック03-3 求人・採用ルール" data-min="2" id="hire2-slide">
     <div class="eyebrow" data-in>採用前後のトラブルを防ぐ②</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">契約〜入社後：言葉と期限を正しく</h2>
     <div class="phase" data-step="1" data-until="1">
@@ -740,16 +742,15 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
     </div>
     <div class="phase" data-step="2" data-until="2">
       <svg class="ill tl2" viewBox="0 0 1664 300" role="img" aria-label="最初の契約2ヶ月、6ヶ月で再契約も可能、満了の1ヶ月前に判断して伝える"><rect class="s2" x="20" y="200" width="1624" height="10" rx="5"/><rect class="ac tl-bar" x="20" y="200" width="1624" height="10" rx="5"/><g class="tl-pt" style="--k:0"><circle class="ac" cx="60" cy="205" r="20"/><rect class="acs" x="60" y="232" width="380" height="60" rx="12"/><text class="ac" x="250" y="273" font-size="34" text-anchor="middle">最初の契約 2ヶ月</text></g><g class="tl-pt" style="--k:1"><circle class="ac" cx="520" cy="205" r="20"/><rect class="acs" x="480" y="232" width="520" height="60" rx="12"/><text class="ac" x="740" y="273" font-size="34" text-anchor="middle">6ヶ月で再契約も可能</text></g><g class="tl-pt" style="--k:2"><circle class="dg" cx="1420" cy="205" r="20"/><text class="dg" x="1420" y="273" font-size="34" text-anchor="middle">満了の1ヶ月前</text></g><g class="tl-flag"><path class="ln" d="M1420 190V60"/><polygon class="dg" points="1424,62 1500,84 1424,106"/></g><g class="tl-bub"><rect class="sf bdd" x="920" y="8" width="460" height="130" rx="16" style="fill:var(--surface)"/><text x="1150" y="60" font-size="32" text-anchor="middle" style="fill:var(--ink)">「契約延長」か「正社員」か</text><text x="1150" y="106" font-size="32" text-anchor="middle" style="fill:var(--ink)">を判断し、本人に伝える</text></g></svg>
-      <p class="cap">通算5年を超えると、無期雇用への転換を申し込める</p>
     </div>
     <div class="phase" data-step="3">
       <div class="cols cols-3 st3">
         <div class="card hc3" style="--k:0"><div class="hc3-h"><svg class="ill tr-ill" viewBox="0 0 160 160" aria-hidden="true"><g class="tr-move"><rect class="ac" x="22" y="18" width="116" height="104" rx="22"/><rect class="wt" x="36" y="34" width="38" height="34" rx="6"/><rect class="wt" x="86" y="34" width="38" height="34" rx="6"/><circle class="wt" cx="48" cy="96" r="9"/><circle class="wt" cx="112" cy="96" r="9"/><path class="ln" d="M46 122l-16 26m84-26 16 26"/></g><path class="ln" d="M10 150h140"/></svg><h3>交通費は、規定内</h3></div>
           <ul class="points plain"><li><div>社員＝<b>月3万円まで</b></div></li><li><div>アルバイト＝<b>1日1,500円・月3万円まで</b></div></li><li><div>車・バイク通勤は、淡路・出雲・北海道の店舗のみ</div></li></ul>
-          <p class="ng-line">「全額出ます」と言わない</p><p class="cap sm">経路・住所の変更は、SmartHRで申請</p></div>
+          <p class="ng-line">「全額出ます」と言わない</p></div>
         <div class="card hc3" style="--k:1"><div class="hc3-h"><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span><h3>入社後</h3></div>
           <ul class="points plain"><li><div><b>SmartHRが終わるまで、働かせない</b></div></li><li><div><b>契約とシフトがずれたら、契約を見直す</b></div></li></ul></div>
-        <div class="card hc3 is-accent" style="--k:2"><span class="badge">2026.10〜</span><h3>待遇の違いの説明を求められたら</h3><p class="lead2">その場で答えず、<b>LRへ</b></p></div>
+        <div class="card hc3 is-accent" style="--k:2"><span class="badge">会社に説明の義務</span><h3>待遇の違いの説明を求められたら</h3><p class="lead2">その場で答えず、<b>LRへ</b></p></div>
       </div>
     </div>
     <aside class="notes">［クリック］まず、言葉の使い分けです。「有期雇用契約」と「試用期間」を、混ぜて使っている方がいます。この2つは、まったく別のものです。
@@ -758,11 +759,10 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
 「試用期間です」と伝えて有期雇用契約を結んだり、その逆をしたりすると、本人の受け止め方とずれて、トラブルになります。正しい言葉で説明してください。
 ［クリック］有期雇用契約の流れです。最初の契約は2ヶ月です。その後、6ヶ月での再契約も可能です。
 そして、契約が満了する1ヶ月前までに、「契約延長」か「正社員」かを判断して、本人に伝えてください。
-なお、有期雇用契約が通算5年を超えると、本人は無期雇用への転換を申し込めるようになります。
-［クリック］交通費です。社員は月3万円まで。アルバイトは規定内支給で、1日1,500円、月3万円までです。車やバイクでの通勤は、淡路・出雲・北海道の店舗だけです。面接で「交通費は全額出ます」とは言わないでください。経路や住所が変わったときは、SmartHRで変更を申請してもらいます。
+［クリック］交通費は、上限があります。面接で「全額出ます」とは言わないでください。金額は、画面とガイドブックで確認してください。
 入社後です。SmartHRの手続きが終わるまで、働かせてはいけません。労働条件の明示義務の違反になります。
 そして、契約とシフトがずれていないか。契約より大幅に少なければ、休業手当を請求されるおそれがあります。多すぎれば、週40時間や社会保険の加入に関わります。ずれたら、契約を見直してください。
-最後に、2026年10月から、アルバイトから「正社員との待遇の違い」について説明を求められたら、会社に説明する義務があります。その場で答えずに、LRへつないでください。</aside>
+最後に、アルバイトや契約社員から「正社員との待遇の違い」の説明を求められたら、会社には説明する義務があります。2026年10月からは、雇い入れのときに「説明を求めることができる」と明示することも、必要になりました。聞かれることが増えるかもしれません。その場で答えずに、LRへつないでください。</aside>
   </section>
 
   <!-- クイズ③ -->
@@ -770,22 +770,23 @@ A、在留カード（在留資格・資格外活動許可の有無）。B、本
     <div class="quiz">
       <div class="qz-top" data-in><span class="qz-no">クイズ ③</span><span class="qz-how">Zoomの投票で回答</span><span class="qz-timer" data-until="1"><small class="hint" data-until="0">クリックでスタート</small><span class="go" data-step="1" style="--qt:30s"><span class="bar"><i></i></span><b data-countdown="30" data-fmt="mmss">0:30</b><em class="up">時間です</em></span></span></div>
       <h2 class="qz-q" data-in style="--d:1">月45時間を超える残業が許されるのは、なぜ？</h2>
-      <div class="qz-opts"><div class="opt ok"><span class="k">A</span><span>36協定の特別条項を従業員と結んでいるから</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">B</span><span>繁忙期は、労働基準法の残業時間の上限が適用されないから</span></div><div class="opt"><span class="k">C</span><span>店長の判断で、一時的になら残業時間を増やしてよいという慣例があるから</span></div></div>
+      <div class="qz-opts"><div class="opt ok"><span class="k">A</span><span>会社が、過半数組合または過半数代表者と、36協定の特別条項を結んでいるから</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">B</span><span>本人が、残業に同意しているから</span></div><div class="opt"><span class="k">C</span><span>残業代を、1分単位で全額支払っているから</span></div></div>
       <i class="reveal" data-step="2"></i>
       <div class="qz-after" data-step="2"><p>このあと、詳しく見ていきます</p></div>
       <span class="qz-mark" aria-hidden="true">?</span>
     </div>
-    <aside class="notes">もう一問、お聞きします。月45時間を超える残業が許されるのは、なぜでしょうか。
-A、36協定の特別条項を従業員と結んでいるから。B、繁忙期は、労働基準法の残業時間の上限が適用されないから。C、店長の判断で、一時的になら残業時間を増やしてよいという慣例があるから。
+    <aside class="notes">ここまでが、採用と契約の話でした。ここからは、毎日のシフトと残業の話に入ります。
+もう一問、お聞きします。月45時間を超える残業が許されるのは、なぜでしょうか。
+A、会社が、過半数組合または過半数代表者と、36協定の特別条項を結んでいるから。B、本人が、残業に同意しているから。C、残業代を、1分単位で全額支払っているから。
 （進行役：Zoomの投票を起動）
 ［クリック］（30秒のカウントダウンが始まる。0:00で「時間です」と表示）
 （投票を締め切り、結果を共有）
-［クリック］正解は、Aです。では、上限・休憩・有休の管理の話に入ります。</aside>
+［クリック］正解は、Aです。本人が同意していても、残業代を全額払っていても、特別条項がなければ、月45時間は超えられません。では、上限・休憩・有休の管理の話に入ります。</aside>
   </section>
 
   <!-- 08 キープ -->
-  <section class="slide" data-min="4">
-    <div class="tracker" data-in><span>P</span><em></em><span class="on">K</span><em></em><span>A</span><b>キープ（維持）</b></div>
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="4">
+    <div class="tracker" data-in><span>P</span><em></em><span class="on">K</span><em></em><span>A</span><b>キープ（維持）＝基準を守る</b></div>
     <div class="phase" data-until="3" style="top:200px">
       <h2 class="title">残業の上限を、通常月と延長月で管理する</h2>
       <div class="row" style="gap:36px;flex:1;align-items:stretch">
@@ -809,7 +810,7 @@ A、36協定の特別条項を従業員と結んでいるから。B、繁忙期�
               <g font-size="20" fill="#4f5661" text-anchor="middle"><text x="107" y="328">4月</text><text x="184" y="328">5月</text><text x="261" y="328">6月</text><text x="338" y="328">7月</text><text x="415" y="328">8月</text><text x="492" y="328">9月</text><text x="569" y="328">10月</text><text x="646" y="328">11月</text><text x="723" y="328">12月</text><text x="800" y="328">1月</text><text x="877" y="328">2月</text><text x="954" y="328">3月</text></g>
             </g>
           </svg>
-          <p class="cap">原則「月45時間以内」。特別条項でも「月75時間以内・年6回まで」</p>
+          <p class="cap">原則「月45時間以内」。特別条項でも「月75時間以内・年6回まで」<br><b>臨時の事情があるときだけ。慢性的な人手不足を補う枠ではない</b></p>
         </div>
         <div style="flex:1;display:flex;flex-direction:column;gap:18px">
           <div class="card" data-step="2"><p class="cap">45時間を超えた月（特別条項の使用）</p><div class="counter"><b data-count="5">5</b>/ 6回</div><p style="font-size:28px"><b class="hl">回数は、スタッフ一人ひとりで数えます。</b>店舗単位ではありません</p></div>
@@ -833,7 +834,7 @@ A、36協定の特別条項を従業員と結んでいるから。B、繁忙期�
       </div>
     </div>
     <aside class="notes">次に、キープ。日々の労働時間や休憩を管理・維持する段階です。
-［クリック］残業時間の上限は、原則「月45時間以内」を厳守します。特別条項を使う場合でも「月75時間以内・年6回まで」です。この、通常月と延長月の回数管理を「ハイロー管理」と呼びます。
+［クリック］残業時間の上限は、原則「月45時間以内」を厳守します。特別条項を使う場合でも「月75時間以内・年6回まで」です。しかも、特別条項は、臨時の事情があるときのものです。慢性的な人手不足を補うための枠ではありません。この、通常月と延長月の回数管理を「ハイロー管理」と呼びます。
 ［クリック］この年6回は、店舗単位ではなく、スタッフ一人ひとりで数えます。
 ［クリック］ここで、大きな変更点があります。
 店長・シェフ・支配人・工場長も、上限管理の対象です。
@@ -847,7 +848,7 @@ A、36協定の特別条項を従業員と結んでいるから。B、繁忙期�
 台風のときの休業手当は、次のスライドで整理します。</aside>
   </section>
 
-  <section class="slide" data-min="3" id="cut-slide">
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="3" id="cut-slide">
     <div class="eyebrow" data-in>キープ｜シフトを削るとき</div>
     <h2 class="title" data-in style="--d:1;margin-top:18px">シフトを削ると、休業手当の支払いが必要な場合がある</h2>
     <div class="phase" data-step="1" data-until="1">
@@ -891,23 +892,24 @@ A、36協定の特別条項を従業員と結んでいるから。B、繁忙期�
   <section class="slide" data-min="1">
     <div class="quiz">
       <div class="qz-top" data-in><span class="qz-no">クイズ ④</span><span class="qz-how">Zoomの投票で回答</span><span class="qz-timer" data-until="1"><small class="hint" data-until="0">クリックでスタート</small><span class="go" data-step="1" style="--qt:30s"><span class="bar"><i></i></span><b data-countdown="30" data-fmt="mmss">0:30</b><em class="up">時間です</em></span></span></div>
-      <h2 class="qz-q" data-in style="--d:1">打刻データの扱いとして、「改ざん」にあたるものはどれか？</h2>
-      <div class="qz-opts"><div class="opt"><span class="k">A</span><span>打刻忘れに気づいた本人からの申告を受けて、本人確認のうえ修正する</span></div><div class="opt ok"><span class="k">B</span><span>特別条項の上限に近づいたため、責任者の判断で退勤時刻を早める修正をする</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">C</span><span>月末に、本人と一緒に勤怠情報を確認し、合意のうえで確定する</span></div></div>
+      <h2 class="qz-q" data-in style="--d:1">「改ざん」とみなされるおそれがあるのは、どれ？</h2>
+      <div class="qz-opts"><div class="opt"><span class="k">A</span><span>打刻漏れを、本人にLINE WORKSで時刻を聞いてから直す</span></div><div class="opt ok"><span class="k">B</span><span>打刻漏れを、シフトの終了時刻に合わせて直し、本人には言わない</span><span class=ok-tag>正解</span></div><div class="opt"><span class="k">C</span><span>実際より長く残っていた打刻を、本人と一緒に確認して直す</span></div></div>
       <i class="reveal" data-step="2"></i>
       <div class="qz-after" data-step="2"><p>このあと、詳しく見ていきます</p></div>
       <span class="qz-mark" aria-hidden="true">?</span>
     </div>
-    <aside class="notes">最後にもう一問です。打刻データの扱いとして、「改ざん」にあたるものは、どれでしょうか。
-A、打刻忘れに気づいた本人からの申告を受けて、本人確認のうえ修正する。B、特別条項の上限に近づいたため、責任者の判断で退勤時刻を早める修正をする。C、月末に、本人と一緒に勤怠情報を確認し、合意のうえで確定する。
+    <aside class="notes">シフトを決めて、守る。最後に残るのは、働いた時間の記録です。
+最後にもう一問です。「改ざん」とみなされるおそれがあるのは、どれでしょうか。
+A、打刻漏れを、本人にLINE WORKSで時刻を聞いてから直す。B、打刻漏れを、シフトの終了時刻に合わせて直し、本人には言わない。C、実際より長く残っていた打刻を、本人と一緒に確認して直す。
 （進行役：Zoomの投票を起動）
 ［クリック］（30秒のカウントダウンが始まる。0:00で「時間です」と表示）
 （投票を締め切り、結果を共有）
-［クリック］正解は、Bです。では、適正打刻と月末確認の話に入ります。</aside>
+［クリック］正解は、Bです。悪気がなくても、本人に確認しない修正は、改ざんとみなされるおそれがあります。では、適正打刻と月末確認の話に入ります。</aside>
   </section>
 
   <!-- 09 アクト -->
-  <section class="slide" data-min="4">
-    <div class="tracker" data-in><span>P</span><em></em><span>K</span><em></em><span class="on">A</span><b>アクト（実行）</b></div>
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="4">
+    <div class="tracker" data-in><span>P</span><em></em><span>K</span><em></em><span class="on">A</span><b>アクト（実行）＝正しく支払う</b></div>
     <div class="phase" data-until="2" style="top:200px">
       <h2 class="title">適正に打刻し、期日までに確定する</h2>
       <div class="card" data-step="1"><h3><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span>日々の打刻確認（1分単位）</h3><p>実労働時間を正確に打刻しているかを、毎日確認する。<b class="hl">退勤打刻後の残作業・出勤前の作業は、絶対にさせない</b></p></div>
@@ -947,12 +949,12 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
   </section>
 
   <!-- 10 禁忌事項 -->
-  <section class="slide" data-min="3" id="ng-slide">
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="3" id="ng-slide">
     <div class="eyebrow" data-in>実務で陥りやすい法的リスクと禁忌事項</div>
     <h2 class="title" data-in style="--d:1">絶対にやってはいけない、3つのこと</h2>
     <div class="row" style="gap:32px;flex:1;align-items:flex-start">
       <ul class="xlist" style="flex:1;gap:10px">
-        <li data-step="1" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="acs bda" x="4" y="14" width="56" height="38" rx="5" style="stroke-width:3"/><rect class="sf" x="10" y="21" width="14" height="20" rx="2"/><path d="M30 25h22M30 33h22M30 41h14" style="stroke:var(--accent);stroke-width:3;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>外国人スタッフの「週28時間」超過</b><small>どこを切り取っても7日間で28時間以内。ダブルワークも合算</small></div></li>
+        <li data-step="1" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="acs bda" x="4" y="14" width="56" height="38" rx="5" style="stroke-width:3"/><rect class="sf" x="10" y="21" width="14" height="20" rx="2"/><path d="M30 25h22M30 33h22M30 41h14" style="stroke:var(--accent);stroke-width:3;stroke-linecap:round"/></svg><span class="x-stamp">×</span></span><div><b>留学生などの「週28時間」超過</b><small>対象は、留学・家族滞在など制限がある人。どの7日間でも28時間以内（他社も合算）</small></div></li>
         <li data-step="2" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="18" y="4" width="28" height="56" rx="6" style="stroke-width:3"/><rect class="acs" x="22" y="12" width="20" height="36" rx="2"/><circle class="ink" cx="32" cy="54" r="2.5"/></svg><span class="x-stamp">×</span></span><div><b>スポットワークの店舗都合キャンセル</b><small>マッチング成立後は、休業手当（平均賃金の60%以上）を支払わないといけない場合がある</small><span class="poll" data-q="Q4" style="font-size:22px;margin-top:6px">確認書を全員からもらえていない <b contenteditable="true">◯</b>%</span></div></li>
         <li data-step="3" class="slide-in"><span class="ng-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect class="sf bd" x="8" y="10" width="48" height="46" rx="6" style="stroke-width:3"/><rect class="ac" x="8" y="10" width="48" height="13" rx="5"/><text class="ac" x="32" y="51" font-size="26" text-anchor="middle">？</text></svg><span class="x-stamp">×</span></span><div><b>変形労働時間制の思い込み</b><small>現在は「1日8時間・週40時間」超を残業代として支払う運用</small></div></li>
       </ul>
@@ -965,15 +967,38 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
       </div>
     </div>
     <aside class="notes">ここからは、現場で陥りやすい法的リスクと、絶対にやってはいけないことを3つお伝えします。
-［クリック］一つ目、外国人スタッフの「どこを切り取っても週28時間以内」。「留学」等の資格を持つスタッフの労働時間は、カレンダー上のどの7日間を切り取っても、累計28時間を超えてはいけません。店舗の締め枠、月曜から日曜といった区切りだけで管理していると、見落とします。（右の例：枠が1日ずつ動き、ある7日間で28時間を超えた瞬間に赤くなる）他社とのダブルワークも含めて合算管理が必要です。1分の超過も違法です。
+［クリック］一つ目、「どこを切り取っても週28時間以内」。対象は、外国人スタッフ全員ではありません。「留学」や「家族滞在」など、働ける時間に制限がある人です。その人の労働時間は、カレンダー上のどの7日間を切り取っても、累計28時間を超えてはいけません。店舗の締め枠、月曜から日曜といった区切りだけで管理していると、見落とします。（右の例：枠が1日ずつ動き、ある7日間で28時間を超えた瞬間に赤くなる）他社とのダブルワークも含めて合算管理が必要です。1分の超過も違法です。
 ［クリック］二つ目、スポットワークの利用責任。タイミー等でマッチングが成立した後、店舗都合で勝手にキャンセルした場合、休業手当（平均賃金の60%以上）を支払わないといけない場合があります。「単発だから」と安易にキャンセルすることはできません。
 冒頭の投票で、スポットワークの「就業・営利ルール確認書」を、全員からはもらえていないという回答が◯％ありました（利用していない店舗を除いた割合）。打刻前の署名も含めて、受け入れの手順を確認してください。
-［クリック］三つ目、変形労働時間制の運用実態。本来は1ヶ月分のシフトを事前確定させる必要がありますが、現状は1〜2週間単位での組み立てのため、変形労働時間制が無効と判定されるリスクがあります。
-そのため会社としては、「1日8時間・週40時間」を超えた分について、原則通り残業代を支払う運用としています。この前提を正しく理解して、日々の残業を管理してください。</aside>
+［クリック］三つ目、変形労働時間制の運用実態。本来は、1ヶ月単位の変形労働時間制です。1ヶ月分のシフトを、先に確定させる必要があります。でも、現場の実態は、1〜2週間単位です。このままでは、変形労働時間制が無効と判定されるリスクがあります。
+そのため会社としては、通常の契約と同じルールで、「1日8時間・週40時間」を超えた分の残業代を支払っています。逆に言えば、1ヶ月のシフトを先に組めれば、発生しない残業代もあります。この前提を理解して、日々の残業を管理してください。</aside>
+  </section>
+
+  <!-- 実践：シフト表 -->
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="3" id="drill-slide" style="gap:20px">
+    <div class="eyebrow" data-in>実践｜60秒</div>
+    <h2 class="title" data-in style="--d:1">来週のシフト。このままでは違反になるのは、誰？</h2>
+    <table class="table drill" data-in style="--d:2">
+      <tr><th>スタッフ</th><th>来週のシフト</th><th>わかっていること</th><th>判定と直し方</th></tr>
+      <tr><td>A 社員</td><td>10:00〜22:00（休憩1時間）が1日。ほかは8時間</td><td>今月の残業は、すでに44時間。特別条項は6回使用済み</td><td><span class="dr ng" data-step="2">違反　その日を8時間にする</span></td></tr>
+      <tr><td>B アルバイト</td><td>17:00〜23:00（休憩なし）</td><td>閉店作業で、よく延びる</td><td><span class="dr warn" data-step="3">危ない　45分の休憩を入れる</span></td></tr>
+      <tr><td>C 留学生</td><td>7日間で20時間</td><td>同じ7日間に、他社で10時間</td><td><span class="dr ng" data-step="4">違反　自店は18時間までにする</span></td></tr>
+      <tr><td>D アルバイト</td><td>10:00〜19:00（休憩45分）</td><td>予定どおりに終わる</td><td><span class="dr ng" data-step="5">違反　休憩を1時間にする</span></td></tr>
+    </table>
+    <div class="quiz drill-timer"><span class="qz-timer"><span class="go" data-step="1" style="--qt:60s"><span class="bar"><i></i></span><b data-countdown="60" data-fmt="mmss">1:00</b><em class="up">時間です</em></span></span></div>
+    <aside class="notes">ここで、実際のシフト表で練習します。来週のシフトです。このままだと違反になる人は、誰でしょうか。どう直すかも、考えてください。
+（進行役：チャットに、記号と直し方を書いてもらう。例「A 8時間にする」）
+［クリック］では、60秒です。どうぞ。
+（時間になったら、チャットを1〜2件拾う）
+［クリック］Aさん。特別条項を6回使い切っているので、今月の上限は45時間です。すでに44時間。11時間働く日があると、残業が3時間増えて、47時間になります。その日を8時間にします。
+［クリック］Bさん。ちょうど6時間なので、このままなら違反ではありません。でも、1分でも延びたら、45分の休憩が必要です。よく延びるなら、最初から休憩を入れておきます。
+［クリック］Cさん。自店の20時間と、他社の10時間で、30時間。28時間を超えます。自店は、18時間までです。
+［クリック］Dさん。9時間のうち、休憩が45分なので、働く時間は8時間15分。8時間を超えたら、休憩は1時間必要です。
+店に戻ったら、自店のシフト表で、同じことをやってみてください。</aside>
   </section>
 
   <!-- 11 初動対応 -->
-  <section class="slide" data-min="5">
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="4">
     <div class="eyebrow" data-in>それでも起きたら：初動対応</div>
     <h2 class="title" data-in style="--d:1">手修正や架空の休憩は、一瞬で見破られる</h2>
     <div class="row" style="gap:32px;flex:1;align-items:flex-start">
@@ -997,7 +1022,7 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
         </div>
       </div>
     </div>
-    <div class="alert" data-step="5"><svg class="i"><use href="#i-alert"/></svg><p><b>独断の対応・自己判断での回答は絶対禁止。</b>その場での交渉や過去データの修正は、悪質性を跳ね上げます。直ちに本部（LR・法務）へ報告してください。</p></div>
+    <div class="alert" data-step="5"><svg class="i"><use href="#i-alert"/></svg><p><b>「調査に協力します」と伝え、すぐ本部（LR・法務）へ連絡。指示を受けて対応する。</b>その場での交渉や自己判断の回答、過去データの修正はしない。</p></div>
     <aside class="notes">もし、打刻管理の不備や残業隠蔽について、スタッフが労働基準監督署や弁護士に相談・提訴した場合、どうなるか。
 ［クリック］一つ目、突然の弁護士通知や、労基署の臨検です。ある日突然、弁護士から「未払い残業代の請求書」が届く。あるいは労基署の調査官が、事前連絡なしに店舗へ立ち入り調査にやってきます。
 ［クリック］二つ目、打刻データと実態の照合です。調査では、タイムカードのデータだけでなく、POSレジの精算ログ、防犯カメラの映像、LINEの業務指示履歴、電子メールの発信時刻など、あらゆる客観的証拠が照合されます。
@@ -1005,12 +1030,13 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
 ［クリック］三つ目、1人の訴えから、全スタッフ・退職者への波及です。1人のスタッフの訴えから、過去に遡って店舗全体、さらには他店舗や退職者にまで調査が拡大します。最長3年分、将来的には5年分の未払い残業代、遅延損害金、そして悪質と判定された場合の付加金が重なり、数千万円から億単位の支払いに直結します。
 ［クリック］四つ目、責任者個人への追及です。改ざんを指示・実行した店長やシェフ自身も、労基署からの取調べ対象となり、刑事責任や社内での厳しい処分を免れません。
 ［クリック］では、実際に起きたらどうするか。
-独断での対応、自己判断での回答は絶対禁止です。その場で一人で交渉したり、言い訳をしたり、過去のデータを後から修正しようとすることは、絶対にしてはいけません。悪質性を跳ね上げるだけです。
-直ちに本部（LR・法務）へ報告し、指示に従ってください。</aside>
+調査には、当然、協力します。まず、そのことを相手に伝えてください。そして、すぐに本部、LRと法務へ連絡し、指示を受けて対応します。
+独断での対応、自己判断での回答はしません。その場で一人で交渉したり、言い訳をしたり、過去のデータを後から修正しようとすることは、絶対にしてはいけません。悪質性を跳ね上げるだけです。
+「調査には協力します。本部に連絡しますので、少しお待ちください」。まず、この一言です。</aside>
   </section>
 
   <!-- 12 事後対応 -->
-  <section class="slide" data-min="4" id="post-slide" style="gap:22px">
+  <section class="slide" data-ref="ガイドブック03 労務管理" data-min="4" id="post-slide" style="gap:22px">
     <div class="eyebrow" data-in>それでも起きたら：事後対応</div>
     <h2 class="title" data-in style="--d:1">是正勧告が入った後</h2>
     <div class="cols cols-2">
@@ -1035,38 +1061,38 @@ A、打刻忘れに気づいた本人からの申告を受けて、本人確認�
       <div class="report-cards">
         <div class="card"><span class="ico"><svg class="i"><use href="#i-clipboard"/></svg></span><div><p class="cap">提出方法</p><p class="lead"><b>フォームに回答</b></p></div></div>
         <div class="card is-accent pulse"><span class="ico"><svg class="i"><use href="#i-calendar"/></svg></span><div><p class="cap">提出期限</p><p class="lead"><b>研修実施日から<span class="hl">3日以内</span></b></p></div></div>
-        <div class="card"><span class="ico"><svg class="i"><use href="#i-store"/></svg></span><div><p class="cap">記入方法</p><p class="lead"><b>勤怠データを確認しながら記入</b></p></div></div>
+        <div class="card"><span class="ico"><svg class="i"><use href="#i-store"/></svg></span><div><p class="cap">記入方法</p><p class="lead"><b>復習10問＋自店の実践10問</b></p></div></div>
       </div>
       <div class="report-qr"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNzAiIGhlaWdodD0iMzcwIiBjbGFzcz0ic2Vnbm8iPjxwYXRoIHRyYW5zZm9ybT0ic2NhbGUoMTApIiBjbGFzcz0icXJsaW5lIiBzdHJva2U9IiMwMDAiIGQ9Ik00IDQuNWg3bTIgMGgxbTIgMGgzbTEgMGgxbTIgMGgxbTIgMGg3bS0yOSAxaDFtNSAwaDFtMSAwaDJtNCAwaDJtMSAwaDFtMSAwaDJtMSAwaDFtNSAwaDFtLTI5IDFoMW0xIDBoM20xIDBoMW0yIDBoMW0zIDBoMm0xIDBoMW01IDBoMW0xIDBoM20xIDBoMW0tMjkgMWgxbTEgMGgzbTEgMGgxbTMgMGgxbTIgMGgzbTIgMGgybTIgMGgxbTEgMGgzbTEgMGgxbS0yOSAxaDFtMSAwaDNtMSAwaDFtMSAwaDJtMiAwaDFtMSAwaDFtMSAwaDNtMyAwaDFtMSAwaDNtMSAwaDFtLTI5IDFoMW01IDBoMW02IDBoMW0xIDBoNW0yIDBoMW01IDBoMW0tMjkgMWg3bTEgMGgxbTEgMGgxbTEgMGgxbTEgMGgxbTEgMGgxbTEgMGgxbTEgMGgxbTEgMGg3bS0xOCAxaDVtMSAwaDJtLTE5IDFoMW0xIDBoMW0xIDBoMW0xIDBoMW0yIDBoMW0yIDBoMW0xIDBoMm0zIDBoMm0zIDBoMW0yIDBoMW0tMjggMWgxbTIgMGgxbTEgMGgxbTIgMGgybTEgMGgybTEgMGgxbTIgMGg0bTEgMGgxbTIgMGgxbTIgMGgxbS0yOCAxaDNtMSAwaDRtMiAwaDNtNCAwaDFtMyAwaDNtMSAwaDNtLTI4IDFoNW0xIDBoNG0xIDBoMW00IDBoNG0xIDBoMW0xIDBoMW0yIDBoMW0tMjcgMWgxbTIgMGg0bTEgMGgxbTEgMGgybTMgMGg1bTEgMGgxbTIgMGgxbTEgMGgybS0yOCAxaDJtNyAwaDFtMiAwaDFtMiAwaDFtMSAwaDFtMSAwaDNtMiAwaDFtMiAwaDFtLTI1IDFoM20xIDBoNG0yIDBoMW0xIDBoMW0xIDBoMW0yIDBoMW0zIDBoMW0xIDBoMm0tMjkgMWgxbTEgMGgybTQgMGgxbTEgMGgxbTIgMGgybTIgMGgybTEgMGg0bTEgMGgxbTEgMGgxbS0yNiAxaDJtMiAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDNtNCAwaDNtMSAwaDFtMSAwaDJtLTI3IDFoMW0xIDBoMm0xIDBoMW0zIDBoMm0xIDBoMW0xIDBoMW00IDBoMm0yIDBoMm0xIDBoMW0tMjkgMWgxbTEgMGgxbTEgMGgxbTEgMGgybTEgMGgxbTEgMGgzbTIgMGgzbTIgMGgzbTMgMGgybS0yOCAxaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDRtNCAwaDFtMiAwaDFtMSAwaDFtMSAwaDJtMSAwaDFtLTI4IDFoMW0xIDBoMW0yIDBoMm0xIDBoMW0xIDBoMm0zIDBoMm0yIDBoNm0tMTcgMWgybTEgMGgxbTEgMGgxbTEgMGgybTIgMGgybTMgMGgxbTEgMGgzbS0yOSAxaDdtNyAwaDFtMyAwaDNtMSAwaDFtMSAwaDJtMSAwaDJtLTI5IDFoMW01IDBoMW0yIDBoM20xIDBoM20xIDBoMW0xIDBoMm0zIDBoMm0yIDBoMW0tMjkgMWgxbTEgMGgzbTEgMGgxbTEgMGgxbTUgMGgxbTUgMGg1bTMgMGgxbS0yOSAxaDFtMSAwaDNtMSAwaDFtMiAwaDZtMSAwaDJtNSAwaDJtMSAwaDNtLTI5IDFoMW0xIDBoM20xIDBoMW0xIDBoMW0yIDBoMm0zIDBoMW0yIDBoMm0yIDBoM20yIDBoMW0tMjkgMWgxbTUgMGgxbTIgMGgybTEgMGgxbTEgMGgxbTIgMGgxbTEgMGgybTEgMGgzbTIgMGgxbS0yOCAxaDdtMSAwaDRtMSAwaDFtMSAwaDJtMiAwaDJtMSAwaDNtMiAwaDIiLz48L3N2Zz4K" alt="修了レポートのフォームのQRコード" style="width:320px;height:320px;display:block;background:#fff;border-radius:18px"><p class="cap">URLはチャットにも貼ります</p></div>
     </div>
     <div class="row" data-step="1">
       <div class="alert" style="flex:1"><svg class="i"><use href="#i-alert"/></svg><p>未提出の場合、<b>受講済みとして記録されません</b></p></div>
-      <div class="alert is-ok" style="flex:1"><svg class="i"><use href="#i-check"/></svg><p>該当しないものは「なし」で構いません</p></div>
+      <div class="alert is-ok" style="flex:1"><svg class="i"><use href="#i-check"/></svg><p>該当しないものは「なし」と、<b>確認した日</b>を書く</p></div>
     </div>
     <aside class="notes">本日の研修は、レポートの提出をもって「受講完了」となります。
 （進行役：フォームのURL・QRコードを画面に表示し、チャットにも貼る）
 提出期限は、研修実施日から3日以内です。未提出の場合、受講済みとして記録されませんので、ご注意ください。
 このレポートは、実際に自店の勤怠データを確認しながら記入してください。記憶で書くのではなく、データを見て書いていただくことが大事です。
-特別条項を個人ごとに何回使っているか、残業・休憩・有給の状況、打刻の手修正が起きる場面などを書いていただきます。
-［クリック］最後に、店に戻って、実際に確認したこと・対応したことを書いていただきます。
-自店に該当しないものは「なし」で構いません。確認して気づいたことがあれば、あわせて書いてください。書き終えたレポートは、そのまま店舗のチェックリストとして使えます。</aside>
+前半は、今日の復習が10問。3択です。後半は、自店での実践が10問。先月の残業、打刻の手修正、休憩と有給、週28時間、契約の満了日などを、データを見て書きます。全部で30分ほどです。ガイドブックを見ながら答えてかまいません。
+［クリック］最後に、店で直すことを2つ、「どの場面で、誰が、何を、いつから」まで書いていただきます。回答を送ると、正解と解説がメールで届きます。できていないことも、そのまま書いてください。責めることはありません。
+自店に該当しないものは、「なし」と、確認した日を書いてください。</aside>
   </section>
 
   <!-- 14 クロージング -->
   <section class="slide glow center" data-ticks data-min="2">
     <div class="eyebrow" data-in>最後に</div>
-    <p class="lead" data-step="1">打刻のズレ、休憩の不足、推測による手修正。<br>日々の曖昧な運用が、最終的に大きな労務トラブルや未払い請求につながります。</p>
+    <p class="lead" data-step="1"><b>店に戻って、まず見ること</b><br>① 残業時間と、特別条項の回数<br>② 休憩と、有給の取得<br>③ 週28時間と、契約の満了日</p>
     <div class="chips" data-step="2" style="gap:24px">
       <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく把握し</span>
       <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">基準を守り</span>
       <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく支払う</span>
     </div>
-    <p class="quote" data-step="3">その基本が、働く仲間を守り、店舗を守り、<br><span class="hl2">皆さん自身のキャリア</span>を守ります。</p>
+    <p class="quote" data-step="3" style="font-size:60px">ルールを知り、自店を把握する。<br><span class="hl2">それが責任者の責任</span></p>
     <aside class="notes">労務管理は、単なる事務処理ではありません。店舗とスタッフを守るための、基本的な取り組みです。
-［クリック］打刻のズレ、休憩の不足、推測による手修正。日々の曖昧な運用が、最終的に大きな労務トラブルや未払い請求へとつながります。
+［クリック］店に戻ったら、まず3つを見てください。一つ目、残業時間と、特別条項の回数。二つ目、休憩と、有給の取得。三つ目、週28時間と、契約の満了日です。
 ［クリック］正しく把握し、基準を守り、正しく支払う。
 ［クリック］この基本を徹底することが、働いているスタッフを守り、店舗を守り、そして責任者である皆さん自身のキャリアを守ることにつながります。
-今日確認した内容を、自店の管理体制の確認・改善に活かしてください。
+ルールを知り、自店を把握する。それが、責任者の責任です。
 本日は以上です。ありがとうございました。</aside>
   </section>
 
