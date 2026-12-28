@@ -154,11 +154,25 @@
 .kcards .card { padding: 22px 28px; gap: 10px; }
 .kcards .card h3 { font-size: 32px; }
 .kcards .card p { font-size: 25px; line-height: 1.5; }
+/* オープニング動画 */
+.op-slide { padding: 0; background: #fff; }
+.op-slide .op-t { display: none; }
+.op-v, .op-p { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.op-p { transition: opacity .3s ease; } .op-slide.playing .op-p { opacity: 0; }
+html.op-on .d-footer, html.op-on .d-progress { visibility: hidden; }
 </style>
 
 <div class="deck" data-chapter="第6章　情報管理・SNS運用" data-accent="rose">
 
   <!-- 01 タイトル -->
+  <!-- オープニング動画 -->
+  <section class="slide op-slide" data-min="0" data-no-footer>
+    <h2 class="op-t">オープニング動画</h2>
+    <video class="op-v" src="assets/video/opening.mp4" playsinline preload="auto"></video>
+    <img class="op-p" src="assets/img/opening_poster.png" alt="">
+    <aside class="notes">（オープニング動画。このスライドに来ると再生が始まり、終わると自動で表紙に進む。再生が始まらないときは、→かクリックで再生。音声が出るので、Zoomの画面共有で「音声を共有」をオンにしておく）</aside>
+  </section>
+
   <section class="slide glow cover" data-min="3" data-no-footer>
     <div class="split" style="align-items:center;grid-template-columns:1fr 700px">
       <div style="display:flex;flex-direction:column;gap:30px">
@@ -890,3 +904,29 @@ NDA違反等で相手企業に迷惑をかけた場合も、店舗の判断で�
 
 </div>
 <script src="assets/deck.js"></script>
+<script>
+/* オープニング動画：このスライドに来たら再生し、終わったら表紙へ進む（再生が止められたときは、→かクリックで再生） */
+(function () {
+  var s = document.querySelector('.op-slide'); if (!s) return;
+  var v = s.querySelector('video'), here = false;
+  function play() {
+    v.currentTime = 0; s.classList.add('playing');
+    var p = v.play(); if (p) p.catch(function () { s.classList.remove('playing'); });
+  }
+  function set(on) {
+    here = on; document.documentElement.classList.toggle('op-on', on);
+    if (on) play(); else { v.pause(); s.classList.remove('playing'); }
+  }
+  document.querySelector('.deck').addEventListener('slidechange', function (e) { var on = e.detail.slide === s; if (on !== here) set(on); });
+  function waiting() { return here && v.paused && !v.ended; }
+  function trap(e) { if (waiting()) { e.preventDefault(); e.stopImmediatePropagation(); play(); } }
+  window.addEventListener('keydown', function (e) {
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].indexOf(e.key) >= 0) trap(e);
+  }, true);
+  window.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.d-viewport') && e.clientX >= window.innerWidth / 3) trap(e);
+  }, true);
+  v.addEventListener('ended', function () { if (here) document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight' })); });
+  if (s.classList.contains('active')) set(true);
+})();
+</script>

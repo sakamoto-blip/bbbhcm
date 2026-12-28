@@ -18,7 +18,7 @@ NAMES = {
 }
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, 'dist', '研修スライド')
-MIME = {'png': 'image/png', 'jpg': 'image/jpeg', 'jpeg': 'image/jpeg', 'svg': 'image/svg+xml', 'webp': 'image/webp'}
+MIME = {'png': 'image/png', 'jpg': 'image/jpeg', 'jpeg': 'image/jpeg', 'svg': 'image/svg+xml', 'webp': 'image/webp', 'mp4': 'video/mp4'}
 
 def b64(p): return base64.b64encode(open(os.path.join(ROOT, p), 'rb').read()).decode()
 
@@ -27,7 +27,7 @@ def build(src):
     s = s.replace('<link rel="stylesheet" href="assets/deck.css">', '<style>\n' + open(os.path.join(ROOT, 'assets/deck.css'), encoding='utf-8').read() + '\n</style>', 1)
     s = s.replace('<script src="assets/deck.js"></script>', '<script>\n' + open(os.path.join(ROOT, 'assets/deck.js'), encoding='utf-8').read() + '\n</script>', 1)
     s = s.replace('<div class="deck" ', '<div class="deck" data-logo="data:image/svg+xml;base64,' + b64('assets/logo.svg') + '" ', 1)
-    s = re.sub(r'src="(assets/img/[^"]+\.(png|jpe?g|svg|webp))"', lambda m: 'src="data:%s;base64,%s"' % (MIME[m.group(2)], b64(m.group(1))), s)
+    s = re.sub(r'src="(assets/(?:img|video)/[^"]+\.(png|jpe?g|svg|webp|mp4))"', lambda m: 'src="data:%s;base64,%s"' % (MIME[m.group(2)], b64(m.group(1))), s)
     if not s.lstrip().lower().startswith('<!doctype'): s = '<!doctype html>\n<html lang="ja">\n' + s
     os.makedirs(os.path.join(D, '編集用データ'), exist_ok=True)
     out = os.path.join(D, NAMES[src] + '.html')
