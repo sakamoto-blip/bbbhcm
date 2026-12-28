@@ -7,7 +7,7 @@
 import base64, re, os, sys, shutil
 NAMES = {
   'ch00_kickoff.html': '00_キックオフ_コンプライアンス・ガバナンス研修',
-  'ch01_bosai.html': '第1章_防災管理',
+  'ch01_bosai.html': '第1章_防火管理',
   'ch02_eisei.html': '第2章_衛生・安全管理',
   'ch03_roumu.html': '第3章_労務管理',
   'ch03-2_harassment.html': '第3-2章_ハラスメントからアジャストメントへ',
