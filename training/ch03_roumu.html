@@ -328,6 +328,15 @@
 #cut-slide .cut-c p { font-size: 24px; color: var(--ink-2); text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) { .on .cut-tbl > li:not(.hd) { animation: none; opacity: 1; transform: none; } }
 .slide[data-ref]::after { content: "参照：" attr(data-ref); position: absolute; top: 44px; right: 128px; font-size: 22px; font-weight: 700; color: var(--ink-2); }
+[id^="pa"][id$="-slide"] { --accent: #0f766e; --accent-ink: #0b5c56; --accent-soft: #d9f0ec; background: #eef7f5; }
+#pa1-slide { background: #12403d; color: #fff; justify-content: center; }
+#pa1-slide .eyebrow { color: #a7e3d8; font-size: 40px; } #pa1-slide .eyebrow::before { background: #a7e3d8; }
+#pa1-slide .title { color: #fff; font-size: 96px; } #pa1-slide .lead { color: #d9f0ec; font-size: 36px; }
+.pa-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 20px; }
+.pa-list li { background: rgba(255,255,255,.1); border-radius: 18px; padding: 26px 30px; font-size: 36px; font-weight: 900; line-height: 1.4; }
+.pa-list b { color: #a7e3d8; margin-right: 16px; } .pa-list small { display: block; font-size: 26px; font-weight: 500; color: #d9f0ec; }
+.d-stage:has(#pa1-slide.active) .d-footer { filter: brightness(0) invert(1); opacity: .75; }
+.pa-say td { padding: 14px 24px; } .pa-say td:last-child { width: 480px; } .drill .dr.ok { background: var(--ok-soft); color: var(--ok); }
 .drill { font-size: 27px; } .drill .dr { display: inline-block; white-space: nowrap; padding: 6px 16px; border-radius: 10px; font-weight: 900; } .drill .dr.ng { background: var(--danger-soft); color: var(--danger); } .drill .dr.warn { background: var(--accent-soft); color: var(--accent-ink); } .drill-timer { flex: none; height: auto; }
 /* 開始前のお願い（キックオフと共通） */
 .k-pre { gap: 22px; padding-top: 70px; padding-bottom: 130px; }
@@ -1053,6 +1062,162 @@ A、打刻漏れを、本人にLINE WORKSで時刻を聞いてから直す。B�
 現場で抱え込んだり、隠蔽しようとする行為は、被害を決定的に拡大させます。必ず組織として連携して対処してください。</aside>
   </section>
 
+  <!-- 14 クロージング -->
+  <section class="slide glow center" data-ticks data-min="2">
+    <div class="eyebrow" data-in>第3章のまとめ</div>
+    <p class="lead" data-step="1"><b>店に戻って、まず見ること</b><br>① 残業時間と、特別条項の回数<br>② 休憩と、有給の取得<br>③ 週28時間と、契約の満了日</p>
+    <div class="chips" data-step="2" style="gap:24px">
+      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく把握し</span>
+      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">基準を守り</span>
+      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく支払う</span>
+    </div>
+    <p class="quote" data-step="3" style="font-size:60px">ルールを知り、自店を把握する。<br><span class="hl2">それが責任者の責任</span></p>
+    <aside class="notes">労務管理は、単なる事務処理ではありません。店舗とスタッフを守るための、基本的な取り組みです。
+［クリック］店に戻ったら、まず3つを見てください。一つ目、残業時間と、特別条項の回数。二つ目、休憩と、有給の取得。三つ目、週28時間と、契約の満了日です。
+［クリック］正しく把握し、基準を守り、正しく支払う。
+［クリック］この基本を徹底することが、働いているスタッフを守り、店舗を守り、そして責任者である皆さん自身のキャリアを守ることにつながります。
+ルールを知り、自店を把握する。それが、責任者の責任です。
+ここまでが、第3章、労務管理の研修です。ありがとうございました。
+このあと、アルバイトの契約の変更点を説明します。修了レポートのQRコードは、その最後に出します。もう少しだけ、お付き合いください。</aside>
+  </section>
+
+  <!-- 追加：アルバイトの契約が変わりました（9枚・20分） -->
+  <section class="slide" data-min="1" id="pa1-slide">
+    <div class="eyebrow" data-in>ここからは、変更点の説明です</div>
+    <h2 class="title" data-in style="--d:1">アルバイトの契約が、<br>変わりました</h2>
+    <p class="lead" data-in style="--d:2">会社が新しく決めたルールです。お店でも、動いていただくことがあります</p>
+    <ul class="pa-list" data-step="1">
+      <li><b>1</b>新しく入る人<small>1年ごとの有期雇用契約に</small></li>
+      <li><b>2</b>いま働いている人<small>労働条件通知書を、もう一度渡す</small></li>
+      <li><b>3</b>無期で働いている人<small>契約と実態を見直す</small></li>
+    </ul>
+    <aside class="notes">（ひと呼吸おいてから、始める）
+ここからは、変更点の説明です。
+ここまでの話は、もともと法律や会社で決まっていて、守らないといけないルールでした。ここからは、会社が新しく決めたことです。20分ほどで説明します。
+［クリック］変わることは、3つです。新しく入る人の契約。いま働いている人に、もう一度渡す労働条件通知書。そして、無期で働いている人の見直しです。</aside>
+  </section>
+
+  <section class="slide" data-min="3" id="pa2-slide">
+    <div class="eyebrow" data-in>変更点1｜新しく入る人</div>
+    <h2 class="title" data-in style="--d:1">無期雇用をやめて、4月にそろえて更新する</h2>
+    <table class="table" data-in style="--d:2">
+      <tr><th>項目</th><th>これまで</th><th>これから</th></tr>
+      <tr data-step="1"><td>契約</td><td>無期雇用</td><td><b class="hl">1年ごとの有期雇用契約</b></td></tr>
+      <tr data-step="2"><td>更新</td><td>なし</td><td><b class="hl">毎年4月に、一斉に更新</b></td></tr>
+      <tr data-step="3"><td>対象</td><td>－</td><td><b class="hl">2026年8月1日以降に入社した人</b></td></tr>
+    </table>
+    <div class="alert" data-step="4"><p>前半の「2ヶ月 → 6ヶ月」は、<b>社員として採用する人</b>の流れ。社会保険に入るアルバイトの契約は、<b>先にLRへ確認</b></p></div>
+    <aside class="notes">一つ目、新しく入るアルバイトの契約です。
+［クリック］これまでは、期間を決めない無期雇用でした。これからは、1年ごとの有期雇用契約です。
+［クリック］更新は、毎年4月に、全員そろえて行います。年度の途中で入った人も、4月にそろえます。
+［クリック］対象は、2026年8月1日以降に入社した人です。すでに始まっているルールなので、面接で「期間の決まりはありません」と言わないようにしてください。
+［クリック］一つ、混同しやすいところがあります。前半でお話しした「最初は2ヶ月、そのあと6ヶ月」は、社員として採用する人の流れです。アルバイトは、いまお話しした1年ごとの契約です。
+それから、週20時間以上働くなど、社会保険に入るアルバイトを採用するときは、契約の前に、LRへ確認してください。</aside>
+  </section>
+
+  <section class="slide" data-min="2" id="pa3-slide">
+    <div class="eyebrow" data-in>変更点2｜いま働いている人</div>
+    <h2 class="title" data-in style="--d:1">労働条件通知書を、もう一度渡します</h2>
+    <div class="card is-accent" data-step="1"><h3>待遇やシフトの条件が、悪くなるわけではありません</h3><p>労基署の助言を受けて、書き方を具体的にするための再発行です</p></div>
+    <div class="cols cols-3" data-step="2">
+      <div class="card"><span class="badge">1</span><h3>シフトのパターン</h3><p>代表的な時刻を書く</p></div>
+      <div class="card"><span class="badge">2</span><h3>休憩のルール</h3><p>6時間超は45分、8時間超は1時間</p></div>
+      <div class="card"><span class="badge">3</span><h3>日数・時間は目安</h3><p>増えたり減ったりすることを書く</p></div>
+    </div>
+    <aside class="notes">二つ目、いま働いている人です。労働条件通知書を、もう一度渡します。
+［クリック］スタッフから「条件が悪くなるんですか」と聞かれると思います。答えは、「いいえ」です。待遇やシフトの条件を、悪くするものではありません。労基署から助言を受けて、書き方を具体的にするための再発行です。
+［クリック］変わるのは、「勤務時間及び休憩」の欄の3つです。シフトのパターン、休憩のルール、そして、日数と時間が目安であること。順番に見ていきます。</aside>
+  </section>
+
+  <section class="slide" data-min="2" id="pa4-slide">
+    <div class="eyebrow" data-in>変更点2｜いま働いている人</div>
+    <h2 class="title" data-in style="--d:1">シフトのパターンと、休憩を書く</h2>
+    <div class="cols cols-2">
+      <div class="card" data-step="1"><h3>始業・終業の時刻（例）</h3><ul class="points plain"><li><div>7:00〜15:00</div></li><li><div>10:00〜17:00</div></li><li><div>17:00〜24:00</div></li></ul><p class="cap">代表的なパターンを書く</p></div>
+      <div class="card" data-step="2"><h3>休憩</h3><ul class="points plain"><li><div>6時間を超えたら、<b>45分以上</b></div></li><li><div>8時間を超えたら、<b>1時間以上</b></div></li></ul><p class="cap">分けて取ってもよい</p></div>
+    </div>
+    <div class="alert is-ok" data-step="3"><p>通知書は、<b>SmartHR</b>で本人に届く。時期は、総務人事本部から連絡</p></div>
+    <aside class="notes">［クリック］まず、始業と終業の時刻です。お店の代表的なパターンを書きます。画面は、その例です。
+［クリック］次に、休憩です。6時間を超えたら45分以上。8時間を超えたら1時間以上。前半でお話しした基準と同じです。分けて取ってもかまいません。
+［クリック］通知書は、SmartHRで本人に届きます。送る時期は、総務人事本部から改めて連絡します。届いたら、スタッフに確認するよう、声をかけてください。</aside>
+  </section>
+
+  <section class="slide" data-min="3" id="pa5-slide">
+    <div class="eyebrow" data-in>変更点2｜いま働いている人</div>
+    <h2 class="title" data-in style="--d:1">日数と時間は、「目安」と書く</h2>
+    <div class="cols cols-2">
+      <div class="card" data-step="1"><p class="cap" style="margin-top:0">これまで</p><h3>週3日・15時間</h3><p>詳細は、職場の勤務シフトによる</p></div>
+      <div class="card is-accent" data-step="2"><p class="cap" style="margin-top:0">これから</p><h3>週3日程度・15時間程度</h3><p>採用時の目安。本人の希望と、お店の状況を考えて作るシフト表で決めるので、<b>増えたり減ったりすることがある</b></p></div>
+    </div>
+    <div class="alert" data-step="3"><p>「目安」と書いても、<b>確定したシフトは、お店の都合で削れない</b>。休業手当の話は、そのまま</p></div>
+    <aside class="notes">3つ目の変更が、いちばん大事です。週の日数と時間の書き方です。
+［クリック］これまでは、「週3日、15時間」と言い切っていました。実際のシフトと違うと、「契約と違う」という誤解が生まれます。労基署からも、実態に合った書き方にするよう、助言を受けました。
+［クリック］これからは、「週3日程度、15時間程度」と書きます。採用時の目安であって、実際は、本人の希望と、お店の営業状況を考えて作るシフト表で決める。だから、増えたり減ったりすることがある、という書き方です。
+［クリック］ここで、誤解しないでください。「目安」と書いたから、自由に削ってよい、ではありません。シフトが確定したあとに、お店の都合で削れば、休業手当を支払わないといけない場合があります。前半でお話ししたとおりです。
+契約と実態が大きくずれているときは、契約を見直します。それが、次の話です。</aside>
+  </section>
+
+  <section class="slide" data-min="2" id="pa6-slide">
+    <div class="eyebrow" data-in>変更点3｜無期で働いている人</div>
+    <h2 class="title" data-in style="--d:1">実態を見直し、1年契約への変更を相談する</h2>
+    <div class="cols cols-2">
+      <div class="card" data-step="1"><h3>契約と実態を合わせる</h3><p>契約の日数・時間と、実際のシフトのずれをなくす</p></div>
+      <div class="card" data-step="2"><h3>1年契約への変更を相談する</h3><p>無期から有期に変えるかどうかは、<b class="hl">本人が自由に決める</b></p></div>
+    </div>
+    <div class="alert" data-step="3"><p>1年契約には、<b>期間の満了がある</b>。隠さずに伝えたうえで、選んでもらう</p></div>
+    <aside class="notes">三つ目、すでに無期で働いているアルバイトです。することは、2つあります。
+［クリック］一つは、契約と実態を合わせること。これは、全員が対象です。
+［クリック］もう一つは、1年契約への変更を相談することです。こちらは、「相談」です。無期から有期に変えるかどうかは、本人が自由に決めます。断っても、かまいません。
+［クリック］本人にとっては、大事な変更です。無期の契約には、終わりの日がありません。1年契約には、期間の満了があります。そこを隠さずに伝えたうえで、選んでもらってください。</aside>
+  </section>
+
+  <section class="slide" data-min="3" id="pa7-slide">
+    <div class="eyebrow" data-in>変更点3｜無期で働いている人</div>
+    <h2 class="title" data-in style="--d:1">店長・シェフがすること：3ステップ</h2>
+    <ul class="flow">
+      <li data-step="1"><span class="n">1</span><h3>契約と実態を比べる</h3><p>いまの契約と、直近のシフトを並べて見る</p></li>
+      <li data-step="2"><span class="n">2</span><h3>一人ずつ面談する</h3><p>条件を確認し、変更は「任意」と伝えて相談する</p></li>
+      <li data-step="3"><span class="n">3</span><h3>書面で交わす</h3><p>合意した人だけ、1年契約に切り替える</p></li>
+    </ul>
+    <div class="alert is-ok" data-step="4"><p>合意しない人は、<b>無期のまま</b>。働く日数・時間だけを、実態に合わせる</p></div>
+    <aside class="notes">店長、シェフにお願いしたいことは、3つのステップです。
+［クリック］ステップ1、契約と実態を比べます。いまの契約と、直近のシフトを並べてください。週3日の契約なのに、実際は週5日。そういう人がいないかを見ます。
+［クリック］ステップ2、一人ずつ面談します。まず、いまの条件が実態と合っているかを、本人と確認します。そのうえで、1年契約への変更は任意だと伝えて、相談します。ほかのスタッフがいる前では話さないでください。その場で返事を求めず、考える時間を取ってください。
+［クリック］ステップ3、書面で交わします。1年契約に切り替えるのは、合意した人だけです。
+［クリック］合意しない人は、無期のままです。それで問題ありません。働く日数と時間だけを、実態に合わせます。</aside>
+  </section>
+
+  <section class="slide" data-min="3" id="pa8-slide" style="gap:18px">
+    <div class="eyebrow" data-in>実践｜30秒</div>
+    <h2 class="title" data-in style="--d:1">面談で言ってはいけないのは、どれ？</h2>
+    <table class="table drill pa-say" data-in style="--d:2">
+      <tr><td>A</td><td>「全員、1年契約にサインしてください」</td><td><span class="dr ng" data-step="2">✕　強制になる</span></td></tr>
+      <tr><td>B</td><td>「強制ではありません。無期のままでも大丈夫です」</td><td><span class="dr ok" data-step="3">◯　本人が選べる</span></td></tr>
+      <tr><td>C</td><td>「形式だけなので、ずっと働けますよ」</td><td><span class="dr ng" data-step="2">✕　誤解を招く</span></td></tr>
+      <tr><td>D</td><td>「これまでどおりなら、原則は更新の想定です」</td><td><span class="dr ok" data-step="3">◯　「必ず」とは言わない</span></td></tr>
+      <tr><td>E</td><td>「断るなら、シフトを減らすかもしれません」</td><td><span class="dr ng" data-step="2">✕　おどしになる</span></td></tr>
+      <tr><td>F</td><td>「無期のまま、日数だけ実態に合わせることもできます」</td><td><span class="dr ok" data-step="3">◯　別の選び方を示す</span></td></tr>
+    </table>
+    <div class="quiz drill-timer"><span class="qz-timer"><span class="go" data-step="1" style="--qt:30s"><span class="bar"><i></i></span><b data-countdown="30" data-fmt="mmss">0:30</b><em class="up">時間です</em></span></span></div>
+    <aside class="notes">面談での言い方を、練習します。AからFの中で、言ってはいけないのは、どれでしょうか。
+（進行役：チャットに記号を書いてもらう）
+［クリック］30秒です。どうぞ。
+（時間になったら、チャットを1〜2件拾う）
+［クリック］言ってはいけないのは、A、C、Eです。Aは、強制になります。Cは、うそになります。1年契約には、期間の満了があるからです。Eは、断ると損をすると思わせる、おどしです。こういう言い方で取ったサインは、あとで無効だと言われるおそれがあります。
+［クリック］言ってよいのは、B、D、Fです。強制ではないと伝える。更新は、「原則」と伝えて、「必ず」とは約束しない。そして、無期のまま、条件だけを実態に合わせる方法もある、と示します。</aside>
+  </section>
+
+  <section class="slide" data-min="1" id="pa9-slide">
+    <div class="eyebrow" data-in>相談先</div>
+    <h2 class="title" data-in style="--d:1">迷ったら、面談の前に相談する</h2>
+    <div class="cols cols-2" data-in style="--d:2">
+      <div class="card is-accent"><h3>レイバーリレーションズ部（LR）</h3><p>一人ひとりの契約の区分、無期・有期の相談</p></div>
+      <div class="card"><h3>総務人事本部</h3><p>soumu@garb.co.jp</p></div>
+    </div>
+    <aside class="notes">迷ったときは、面談をしてからではなく、面談の前に相談してください。契約の区分や、無期、有期の相談は、LRへ。そのほかは、総務人事本部のメールへお願いします。
+変更点の説明は、以上です。最後に、修了レポートのご案内です。</aside>
+  </section>
+
   <!-- 13 修了レポート -->
   <section class="slide light" data-min="2">
     <div class="eyebrow" data-in>研修修了レポートについて</div>
@@ -1075,24 +1240,8 @@ A、打刻漏れを、本人にLINE WORKSで時刻を聞いてから直す。B�
 このレポートは、実際に自店の勤怠データを確認しながら記入してください。記憶で書くのではなく、データを見て書いていただくことが大事です。
 前半は、今日の復習が10問。3択です。後半は、自店での実践が10問。先月の残業、打刻の手修正、休憩と有給、週28時間、契約の満了日などを、データを見て書きます。全部で30分ほどです。ガイドブックを見ながら答えてかまいません。
 ［クリック］最後に、店で直すことを2つ、「どの場面で、誰が、何を、いつから」まで書いていただきます。回答を送ると、正解と解説がメールで届きます。できていないことも、そのまま書いてください。責めることはありません。
-自店に該当しないものは、「なし」と、確認した日を書いてください。</aside>
-  </section>
-
-  <!-- 14 クロージング -->
-  <section class="slide glow center" data-ticks data-min="2">
-    <div class="eyebrow" data-in>最後に</div>
-    <p class="lead" data-step="1"><b>店に戻って、まず見ること</b><br>① 残業時間と、特別条項の回数<br>② 休憩と、有給の取得<br>③ 週28時間と、契約の満了日</p>
-    <div class="chips" data-step="2" style="gap:24px">
-      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく把握し</span>
-      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">基準を守り</span>
-      <span style="font-size:40px;font-weight:900;color:var(--ink);padding:14px 36px">正しく支払う</span>
-    </div>
-    <p class="quote" data-step="3" style="font-size:60px">ルールを知り、自店を把握する。<br><span class="hl2">それが責任者の責任</span></p>
-    <aside class="notes">労務管理は、単なる事務処理ではありません。店舗とスタッフを守るための、基本的な取り組みです。
-［クリック］店に戻ったら、まず3つを見てください。一つ目、残業時間と、特別条項の回数。二つ目、休憩と、有給の取得。三つ目、週28時間と、契約の満了日です。
-［クリック］正しく把握し、基準を守り、正しく支払う。
-［クリック］この基本を徹底することが、働いているスタッフを守り、店舗を守り、そして責任者である皆さん自身のキャリアを守ることにつながります。
-ルールを知り、自店を把握する。それが、責任者の責任です。
+自店に該当しないものは、「なし」と、確認した日を書いてください。
+このQRコードを、しばらく表示しておきます。いま、スマートフォンで開けるか、確認してください。
 本日は以上です。ありがとうございました。</aside>
   </section>
 
