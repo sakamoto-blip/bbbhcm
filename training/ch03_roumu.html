@@ -1258,7 +1258,7 @@ A、打刻漏れを、本人にLINE WORKSで時刻を聞いてから直す。B�
   }
   function set(on) {
     here = on; document.documentElement.classList.toggle('op-on', on);
-    if (on) play(); else { v.pause(); s.classList.remove('playing'); }
+    if (on) play(); else v.pause();
   }
   document.querySelector('.deck').addEventListener('slidechange', function (e) { var on = e.detail.slide === s; if (on !== here) set(on); });
   function waiting() { return here && v.paused && !v.ended; }

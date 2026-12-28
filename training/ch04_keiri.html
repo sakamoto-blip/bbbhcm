@@ -823,7 +823,7 @@ A、レジ金点検を1日3回、決まったタイミングで行う。B、ス�
   }
   function set(on) {
     here = on; document.documentElement.classList.toggle('op-on', on);
-    if (on) play(); else { v.pause(); s.classList.remove('playing'); }
+    if (on) play(); else v.pause();
   }
   document.querySelector('.deck').addEventListener('slidechange', function (e) { var on = e.detail.slide === s; if (on !== here) set(on); });
   function waiting() { return here && v.paused && !v.ended; }

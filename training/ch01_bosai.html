@@ -965,7 +965,7 @@ C火災、電気火災。コンセント、厨房機器、配線、分電盤な�
   }
   function set(on) {
     here = on; document.documentElement.classList.toggle('op-on', on);
-    if (on) play(); else { v.pause(); s.classList.remove('playing'); }
+    if (on) play(); else v.pause();
   }
   document.querySelector('.deck').addEventListener('slidechange', function (e) { var on = e.detail.slide === s; if (on !== here) set(on); });
   function waiting() { return here && v.paused && !v.ended; }
